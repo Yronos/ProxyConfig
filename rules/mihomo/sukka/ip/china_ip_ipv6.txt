@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Mainland China IPv6 CIDR
-# Last Updated: 2026-11-28T14:14:30.319Z
-# Size: 3451
+# Last Updated: 2026-11-29T14:17:42.416Z
+# Size: 3444
 # License: CC BY-SA 2.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -12,7 +12,7 @@
 # This file contains data from:
 #   - https://github.com/gaoyifan/china-operator-ip
 #
-# $content-hash-v1$:cu45fWkFt0OifxIqhLVqflMUlTVuqD5mRLmVIDeCvVI$
+# $content-hash-v1$:OovaGVJkVzLhOKNRncp0HwK5ozEsKCCJKHN-BszQQJM$
 #########################################
 2001:250::/30
 2001:254::/33
@@ -2016,7 +2016,6 @@
 2406:840:560::/43
 2406:840:580::/41
 2406:840:600::/41
-2406:840:681::/48
 2406:840:682::/47
 2406:840:684::/46
 2406:840:688::/45
@@ -2492,13 +2491,7 @@
 2406:840:f600::/42
 2406:840:f640::/43
 2406:840:f670::/44
-2406:840:f680::/47
-2406:840:f682::/48
-2406:840:f684::/46
-2406:840:f688::/45
-2406:840:f690::/44
-2406:840:f6a0::/43
-2406:840:f6c0::/42
+2406:840:f680::/41
 2406:840:f700::/40
 2406:840:f800::/42
 2406:840:f840::/43
