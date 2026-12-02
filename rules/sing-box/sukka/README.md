@@ -1,8 +1,8 @@
 # Sukka Sing-Box Rules
 
 > Auto-synced from [SukkaLab/ruleset.skk.moe](https://github.com/SukkaLab/ruleset.skk.moe)
-> Last updated: 2026-12-01 03:35:23 UTC
-> Compiled with: sing-box vv1.14.6
+> Last updated: 2026-12-02 11:36:12 UTC
+> Compiled with: sing-box vv1.14.7
 
 **Total: 68 rules**
 
