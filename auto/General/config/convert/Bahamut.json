@@ -1,0 +1,10 @@
+{
+  "source": {
+    "path": "rules/Bahamut.list",
+    "format": "rules"
+  },
+  "outputs": {
+    "mihomo": "rules/mihomo/Bahamut",
+    "sing-box": "rules/sing-box/Bahamut"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "reject-black",
+  "legacy": "auto/filter_reject_black.py",
+  "enabled": false,
+  "sources": [
+    {
+      "url": "https://ruleset.skk.moe/List/domainset/reject.conf",
+      "format": "domainset"
+    }
+  ],
+  "output": "rules/variants/reject-black.list"
+}

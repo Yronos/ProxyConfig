@@ -1,0 +1,10 @@
+{
+  "id": "non-ip-amazon",
+  "sources": [
+    {
+      "job": "regional-surge-amazon"
+    }
+  ],
+  "output": "rules/non_ip/Amazon.list",
+  "targets": []
+}

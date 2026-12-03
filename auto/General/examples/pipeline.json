@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "description": "可独立离线运行的新增应用示例，不会被默认流水线扫描。",
+  "recipe_dirs": ["new-app"],
+  "output_root": "auto/General/.build/example",
+  "cache_dir": "auto/General/.cache/sources",
+  "targets": ["mihomo", "sing-box"],
+  "unsupported": "error"
+}

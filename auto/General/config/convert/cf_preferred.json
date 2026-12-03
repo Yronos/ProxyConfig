@@ -1,0 +1,10 @@
+{
+  "source": {
+    "path": "rules/cf_preferred.list",
+    "format": "rules"
+  },
+  "outputs": {
+    "mihomo": "rules/mihomo/cf_preferred",
+    "sing-box": "rules/sing-box/cf_preferred"
+  }
+}

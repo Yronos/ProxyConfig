@@ -1,0 +1,8 @@
+{
+  "description": "源路径自动使用 job.json 的 output，输出填写不带扩展名的路径。",
+  "local": false,
+  "outputs": {
+    "mihomo": "rules/mihomo/examples/ExampleApp",
+    "sing-box": "rules/sing-box/examples/ExampleApp"
+  }
+}

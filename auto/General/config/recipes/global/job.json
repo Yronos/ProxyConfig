@@ -1,0 +1,45 @@
+{
+  "id": "global",
+  "legacy": "auto/filter_global.py",
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/refs/heads/master/List/non_ip/global.conf",
+      "format": "rules"
+    }
+  ],
+  "references": [
+    {
+      "path": "rules/lite/Google.list",
+      "format": "rules"
+    },
+    {
+      "path": "rules/lite/Twitter.list",
+      "format": "rules"
+    },
+    {
+      "path": "rules/lite/Meta.list",
+      "format": "rules"
+    },
+    {
+      "path": "rules/lite/GitHub.list",
+      "format": "rules"
+    },
+    {
+      "path": "rules/surge/Amazon.list",
+      "format": "rules"
+    },
+    {
+      "path": "rules/surge/Cloudflare.list",
+      "format": "rules"
+    },
+    {
+      "path": "rules/lite/Discord.list",
+      "format": "rules"
+    },
+    {
+      "path": "rules/ProxyForum.list",
+      "format": "rules"
+    }
+  ],
+  "output": "rules/lite/Global.list"
+}

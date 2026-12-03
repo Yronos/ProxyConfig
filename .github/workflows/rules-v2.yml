@@ -1,0 +1,144 @@
+# 对比阶段只测试和上传产物，不写 Git，不与旧工作流争抢分支。
+name: Rules v2 (preview)
+
+on:
+  workflow_dispatch:
+    inputs:
+      profile:
+        description: 'full 重新过滤远程规则；local 仅转换现有规则'
+        type: choice
+        options: [full, local]
+        default: full
+      compile:
+        description: '编译 MRS 和 SRS'
+        type: boolean
+        default: true
+      upstream:
+        description: '同时转换 Sukka 原生规则目录'
+        type: boolean
+        default: false
+  pull_request:
+    paths:
+      - 'auto/build.py'
+      - 'auto/General/**'
+      - 'auto/mihomo/**'
+      - 'auto/sing-box/**'
+      - '.github/workflows/rules-v2.yml'
+  push:
+    paths:
+      - 'auto/build.py'
+      - 'auto/General/**'
+      - 'auto/mihomo/**'
+      - 'auto/sing-box/**'
+      - '.github/workflows/rules-v2.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: rules-v2-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: auto/General/rulekit/filter/cidr/package-lock.json
+      - name: Install isolated CIDR dependencies
+        run: npm ci --prefix auto/General/rulekit/filter/cidr --ignore-scripts --no-audit --no-fund
+      - name: Validate configuration and test semantics
+        run: |
+          python auto/build.py --plan
+          python -m unittest discover -s auto/General/tests -v
+          node --test auto/General/rulekit/filter/cidr/operate.test.mjs
+      - name: Convert repository fixtures
+        run: python auto/build.py --profile local --offline
+
+  build:
+    if: github.event_name == 'workflow_dispatch'
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: auto/General/rulekit/filter/cidr/package-lock.json
+      - name: Install isolated CIDR dependencies
+        run: npm ci --prefix auto/General/rulekit/filter/cidr --ignore-scripts --no-audit --no-fund
+      - name: Restore source cache
+        uses: actions/cache@v4
+        with:
+          path: auto/General/.cache/sources
+          # 每轮可保存新缓存；Python 按原 mtime 检查 TTL。
+          key: rules-v2-sources-${{ runner.os }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: rules-v2-sources-${{ runner.os }}-
+      # 每轮先查询正式版，再恢复对应版本的缓存；不能先 cache-hit 就跳过查询。
+      - name: Resolve latest stable compilers
+        if: inputs.compile
+        id: versions
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python auto/General/tools/install_compilers.py --resolve-only --lock auto/General/.build/compiler-lock.json --github-output "$GITHUB_OUTPUT"
+      - name: Cache resolved compilers
+        if: inputs.compile
+        id: compilers
+        uses: actions/cache@v4
+        with:
+          path: auto/General/.build/bin
+          key: rules-v2-compilers-${{ runner.os }}-${{ steps.versions.outputs.cache_key }}-${{ hashFiles('auto/General/tools/install_compilers.py') }}
+      - name: Install or verify resolved compilers
+        if: inputs.compile
+        run: python auto/General/tools/install_compilers.py --resolved auto/General/.build/compiler-lock.json --output auto/General/.build/bin
+      - name: Checkout upstream once
+        if: inputs.upstream
+        uses: actions/checkout@v4
+        with:
+          repository: SukkaLab/ruleset.skk.moe
+          ref: master
+          path: auto/General/.build/upstream
+          persist-credentials: false
+      - name: Build all dependent stages
+        env:
+          BUILD_PROFILE: ${{ inputs.profile }}
+          COMPILE_RULES: ${{ inputs.compile }}
+          INCLUDE_UPSTREAM: ${{ inputs.upstream }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          args=(--profile "$BUILD_PROFILE")
+          if [[ "$COMPILE_RULES" == true ]]; then
+            args+=(--compile --mihomo-bin "$GITHUB_WORKSPACE/auto/General/.build/bin/mihomo" --sing-box-bin "$GITHUB_WORKSPACE/auto/General/.build/bin/sing-box")
+          fi
+          if [[ "$INCLUDE_UPSTREAM" == true ]]; then
+            args+=(--sukka-dir "$GITHUB_WORKSPACE/auto/General/.build/upstream")
+          fi
+          python auto/build.py "${args[@]}"
+          if [[ "$COMPILE_RULES" == true ]]; then
+            cp auto/General/.build/compiler-lock.json auto/General/.build/current/compiler-lock.json
+          fi
+      - name: Upload complete comparison output
+        uses: actions/upload-artifact@v4
+        with:
+          name: rules-v2-${{ github.run_id }}-${{ github.run_attempt }}
+          path: auto/General/.build/current/
+          if-no-files-found: error
+          retention-days: 14

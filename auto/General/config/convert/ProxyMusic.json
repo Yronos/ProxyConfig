@@ -1,0 +1,10 @@
+{
+  "source": {
+    "path": "rules/ProxyMusic.list",
+    "format": "rules"
+  },
+  "outputs": {
+    "mihomo": "rules/mihomo/ProxyMusic",
+    "sing-box": "rules/sing-box/ProxyMusic"
+  }
+}

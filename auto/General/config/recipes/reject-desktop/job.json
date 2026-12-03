@@ -1,0 +1,33 @@
+{
+  "id": "reject-desktop",
+  "legacy": "auto/filter_reject_desktop.py",
+  "sources": [
+    {
+      "url": "https://ruleset.skk.moe/List/domainset/reject.conf",
+      "format": "domainset"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/GitHub/GitHub.list",
+      "format": "rules"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/Microsoft/Microsoft.list",
+      "format": "rules"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/Google/Google.list",
+      "format": "rules"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/Steam/Steam.list",
+      "format": "rules"
+    },
+    {
+      "url": "https://ruleset.skk.moe/List/non_ip/domestic.conf",
+      "format": "rules"
+    }
+  ],
+  "output": "rules/RejectDesktop.list"
+}

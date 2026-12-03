@@ -1,0 +1,23 @@
+{
+  "id": "cloudip-bytedance",
+  "kind": "cidr",
+  "sources": [
+    {
+      "url": "https://metowolf.github.io/iplist/data/isp/bytedance.txt",
+      "format": "cidr"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/refs/heads/master/Clash/ip/china_ip.txt",
+      "format": "cidr"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/refs/heads/master/Clash/ip/china_ip_ipv6.txt",
+      "format": "cidr"
+    }
+  ],
+  "operation": "difference",
+  "output": "rules/CloudIP/bytedance_non_china.txt",
+  "split_ipv6": true
+}

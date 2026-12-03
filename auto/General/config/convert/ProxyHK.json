@@ -1,0 +1,10 @@
+{
+  "source": {
+    "path": "rules/ProxyHK.list",
+    "format": "rules"
+  },
+  "outputs": {
+    "mihomo": "rules/mihomo/ProxyHK",
+    "sing-box": "rules/sing-box/ProxyHK"
+  }
+}

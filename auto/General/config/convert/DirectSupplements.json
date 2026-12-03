@@ -1,0 +1,10 @@
+{
+  "source": {
+    "path": "rules/DirectSupplements.list",
+    "format": "rules"
+  },
+  "outputs": {
+    "mihomo": "rules/mihomo/DirectSupplements",
+    "sing-box": "rules/sing-box/DirectSupplements"
+  }
+}

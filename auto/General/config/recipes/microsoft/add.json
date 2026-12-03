@@ -1,0 +1,12 @@
+{
+  "rules": [
+    "DOMAIN-SUFFIX,microsoftpersonalcontent.com",
+    "DOMAIN-SUFFIX,microsoftonline.com",
+    "DOMAIN-SUFFIX,microsoft.com",
+    "DOMAIN-SUFFIX,microsoftapp.net",
+    "DOMAIN-SUFFIX,microsoftemail.com",
+    "DOMAIN-SUFFIX,hotmail.com",
+    "DOMAIN-SUFFIX,1drv.com"
+  ],
+  "overrides_exclude": true
+}

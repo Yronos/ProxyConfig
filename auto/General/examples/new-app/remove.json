@@ -1,0 +1,7 @@
+{
+  "description": "types 删除本配方中指定类型的全部规则；rules 删除指定规则；contains 按子串删除。",
+  "types": ["IP-CIDR", "IP-CIDR6", "USER-AGENT"],
+  "rules": ["DOMAIN,obsolete.example"],
+  "contains": ["tracking.example"],
+  "markers": []
+}

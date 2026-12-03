@@ -1,0 +1,12 @@
+{
+  "id": "lan",
+  "legacy": "auto/filter_lan.py",
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/refs/heads/master/List/non_ip/lan.conf",
+      "format": "rules"
+    }
+  ],
+  "references": [],
+  "output": "rules/lite/Lan.list"
+}

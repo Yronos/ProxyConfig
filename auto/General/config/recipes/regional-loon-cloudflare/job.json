@@ -1,0 +1,11 @@
+{
+  "id": "regional-loon-cloudflare",
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Loon/Cloudflare/Cloudflare.list",
+      "format": "rules"
+    }
+  ],
+  "output": "rules/loon/Cloudflare.list",
+  "targets": []
+}

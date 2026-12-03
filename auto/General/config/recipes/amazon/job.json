@@ -1,0 +1,12 @@
+{
+  "id": "amazon",
+  "legacy": "auto/filter_amazon.py",
+  "sources": [
+    {
+      "path": "rules/non_ip/Amazon.list",
+      "format": "rules"
+    }
+  ],
+  "references": [],
+  "output": "rules/lite/Amazon.list"
+}

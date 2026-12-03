@@ -1,0 +1,12 @@
+{
+  "id": "discord",
+  "legacy": "auto/filter_discord.py",
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/Discord/Discord.list",
+      "format": "rules"
+    }
+  ],
+  "references": [],
+  "output": "rules/lite/Discord.list"
+}

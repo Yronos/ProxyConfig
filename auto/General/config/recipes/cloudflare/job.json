@@ -1,0 +1,12 @@
+{
+  "id": "cloudflare",
+  "legacy": "auto/filter_cloudflare.py",
+  "sources": [
+    {
+      "path": "rules/non_ip/Cloudflare.list",
+      "format": "rules"
+    }
+  ],
+  "references": [],
+  "output": "rules/lite/Cloudflare.list"
+}

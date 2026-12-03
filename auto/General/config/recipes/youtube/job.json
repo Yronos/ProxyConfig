@@ -1,0 +1,12 @@
+{
+  "id": "youtube",
+  "legacy": "auto/filter_youtube.py",
+  "sources": [
+    {
+      "path": "rules/surge/YouTube.list",
+      "format": "rules"
+    }
+  ],
+  "references": [],
+  "output": "rules/lite/YouTube.list"
+}

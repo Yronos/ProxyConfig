@@ -1,0 +1,12 @@
+{
+  "id": "facebook",
+  "legacy": "auto/filter_facebook.py",
+  "sources": [
+    {
+      "path": "rules/surge/Facebook.list",
+      "format": "rules"
+    }
+  ],
+  "references": [],
+  "output": "rules/lite/Meta.list"
+}

@@ -1,0 +1,10 @@
+{
+  "source": {
+    "path": "rules/ForceDirect.list",
+    "format": "rules"
+  },
+  "outputs": {
+    "mihomo": "rules/mihomo/ForceDirect",
+    "sing-box": "rules/sing-box/ForceDirect"
+  }
+}

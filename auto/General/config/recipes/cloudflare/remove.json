@@ -1,0 +1,10 @@
+{
+  "rules": [
+    "DOMAIN-SUFFIX,cloudflare-cn.com",
+    "DOMAIN-SUFFIX,cloudflareinsights-cn.com",
+    "DOMAIN-SUFFIX,cloudflarecn.net"
+  ],
+  "contains": [
+    ".cn"
+  ]
+}

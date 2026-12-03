@@ -1,0 +1,12 @@
+{
+  "id": "connectivity-check",
+  "legacy": "auto/filter_connectivity_check.py",
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/classical/connectivity-check.list",
+      "format": "rules"
+    }
+  ],
+  "references": [],
+  "output": "rules/lite/connectivity_check.list"
+}

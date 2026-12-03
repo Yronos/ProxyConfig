@@ -1,0 +1,8 @@
+# 无网络的演示输入
+DOMAIN,keep.example
+DOMAIN,obsolete.example
+DOMAIN,tracking.example
+DOMAIN-SUFFIX,service.example
+IP-CIDR,192.0.2.0/24
+IP-CIDR6,2001:db8::/32
+USER-AGENT,ExampleAgent

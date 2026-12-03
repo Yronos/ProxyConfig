@@ -1,0 +1,10 @@
+{
+  "source": {
+    "path": "rules/lite/Bilibili.list",
+    "format": "rules"
+  },
+  "outputs": {
+    "mihomo": "rules/mihomo/lite/Bilibili",
+    "sing-box": "rules/sing-box/lite/Bilibili"
+  }
+}

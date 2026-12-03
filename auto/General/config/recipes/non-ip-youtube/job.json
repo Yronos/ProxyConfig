@@ -1,0 +1,10 @@
+{
+  "id": "non-ip-youtube",
+  "sources": [
+    {
+      "job": "regional-surge-youtube"
+    }
+  ],
+  "output": "rules/non_ip/YouTube.list",
+  "targets": []
+}

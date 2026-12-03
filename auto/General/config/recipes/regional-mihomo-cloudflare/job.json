@@ -1,0 +1,11 @@
+{
+  "id": "regional-mihomo-cloudflare",
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Cloudflare/Cloudflare.list",
+      "format": "rules"
+    }
+  ],
+  "output": "rules/mihomo/Cloudflare.list",
+  "targets": []
+}

@@ -1,0 +1,10 @@
+{
+  "source": {
+    "path": "rules/ProxyJP.list",
+    "format": "rules"
+  },
+  "outputs": {
+    "mihomo": "rules/mihomo/ProxyJP",
+    "sing-box": "rules/sing-box/ProxyJP"
+  }
+}

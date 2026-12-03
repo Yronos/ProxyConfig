@@ -1,0 +1,12 @@
+{
+  "id": "github",
+  "legacy": "auto/filter_github.py",
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/GitHub/GitHub.list",
+      "format": "rules"
+    }
+  ],
+  "references": [],
+  "output": "rules/lite/GitHub.list"
+}

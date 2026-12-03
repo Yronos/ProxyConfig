@@ -1,0 +1,56 @@
+{
+  "version": 2,
+  "description": "新版构建配置。相对输入路径以仓库根目录为基准；输出位于独立构建目录。",
+  "output_root": "auto/General/.build/current",
+  "cache_dir": "auto/General/.cache/sources",
+  "workers": 6,
+  "network": {
+    "timeout": 30,
+    "retries": 3,
+    "cache_ttl_seconds": 21600,
+    "max_bytes": 134217728
+  },
+  "targets": [
+    "mihomo",
+    "sing-box"
+  ],
+  "unsupported": "report",
+  "manual": [
+    {
+      "glob": "rules/sing-box/manual/*.json",
+      "app": "sing-box"
+    },
+    {
+      "glob": "rules/mihomo/manual/*.yaml",
+      "app": "mihomo",
+      "behavior": "domain"
+    }
+  ],
+  "upstream": {
+    "mihomo": {
+      "directory": "Clash",
+      "pattern": "**/*.txt",
+      "filter": {
+        "remove_markers": [
+          "7h1s_rul35et_i5_mad3_by_5ukk4w",
+          "this_ruleset_is_made_by_sukkaw",
+          "thisrulesetismadebysukka",
+          "th1s_rule5et_1s_m4d3_by_5ukk4w_ruleset",
+          "7h15_ru1353t_1s_m4d3_by_5ukk4w",
+          "7h15.ru1353t.1s.m4d3.by.5ukk4w"
+        ]
+      }
+    },
+    "sing-box": {
+      "directory": "sing-box",
+      "pattern": "**/*.json"
+    }
+  },
+  "policy_file": "policies.json",
+  "recipe_dirs": [
+    "recipes"
+  ],
+  "conversion_dirs": [
+    "convert"
+  ]
+}

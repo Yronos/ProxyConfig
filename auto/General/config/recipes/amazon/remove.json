@@ -1,0 +1,14 @@
+{
+  "types": ["USER-AGENT"],
+  "rules": [
+    "DOMAIN-SUFFIX,aboutamazon.eu",
+    "DOMAIN-SUFFIX,amazon.red",
+    "DOMAIN-SUFFIX,amazonpay.in",
+    "DOMAIN-SUFFIX,yamaxun",
+    "DOMAIN-SUFFIX,yamaxun.com",
+    "PROCESS-NAME,com.amazon.avod.thirdpartyclient"
+  ],
+  "contains": [
+    ".cn"
+  ]
+}

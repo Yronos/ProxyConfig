@@ -1,0 +1,10 @@
+{
+  "id": "non-ip-cloudflare",
+  "sources": [
+    {
+      "job": "regional-surge-cloudflare"
+    }
+  ],
+  "output": "rules/non_ip/Cloudflare.list",
+  "targets": []
+}
