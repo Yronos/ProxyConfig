@@ -1,5 +1,7 @@
 # GitHub 预览产物分析
 
+本文是早期预览产物的历史审计；所列上线阻碍已在正式版处理中修复或给出明确迁移方式，实际发布结果见 [DEPLOYMENT.md](DEPLOYMENT.md)。
+
 分析日期：2026-12-03（Asia/Shanghai）。用户提供的 artifact 名称：`rules-v2-47118578796-1`。
 分析目录：`auto/General/.build/github-output/`。
 
