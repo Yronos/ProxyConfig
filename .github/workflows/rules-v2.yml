@@ -1,11 +1,11 @@
-# 对比阶段只测试和上传产物，不写 Git，不与旧工作流争抢分支。
-name: Rules v2 (preview)
+# 正式流水线：只读构建 + 独立受限发布。rm 是默认分支时显式构建 main。
+name: Rules v2
 
 on:
   workflow_dispatch:
     inputs:
       profile:
-        description: 'full 重新过滤远程规则；local 仅转换现有规则'
+        description: 'full 重建全部规则；local 仅转换仓库已有文件'
         type: choice
         options: [full, local]
         default: full
@@ -14,9 +14,15 @@ on:
         type: boolean
         default: true
       upstream:
-        description: '同时转换 Sukka 原生规则目录'
+        description: '导入 Sukka 上游规则'
+        type: boolean
+        default: true
+      publish:
+        description: '正式发布到 main（必须 full + compile + upstream；开发分支禁止发布）'
         type: boolean
         default: false
+  schedule:
+    - cron: '17 18 * * *' # 北京时间次日 02:17，默认分支 rm 也会构建 main
   pull_request:
     paths:
       - 'auto/build.py'
@@ -30,23 +36,47 @@ on:
       - 'auto/General/**'
       - 'auto/mihomo/**'
       - 'auto/sing-box/**'
+      - 'rules/**/*.list'
+      - 'rules/mihomo/manual/**'
+      - 'rules/sing-box/manual/**'
       - '.github/workflows/rules-v2.yml'
 
 permissions:
   contents: read
 
+env:
+  SOURCE_REF: ${{ (github.event_name == 'schedule' || github.ref_name == 'rm') && 'main' || github.ref }}
+  BUILD_PROFILE: ${{ github.event_name == 'workflow_dispatch' && inputs.profile || 'full' }}
+  COMPILE_RULES: ${{ github.event_name != 'workflow_dispatch' || inputs.compile }}
+  INCLUDE_UPSTREAM: ${{ github.event_name != 'workflow_dispatch' || inputs.upstream }}
+  PUBLISH_RULES: ${{ github.event_name == 'schedule' || (github.event_name == 'push' && github.ref == 'refs/heads/main') || (github.event_name == 'workflow_dispatch' && inputs.publish) }}
+
+# 与保留的 GeoIP/Anywhere 写入者串行；正在发布的任务不被新任务中途取消。
 concurrency:
-  group: rules-v2-${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
+  group: ${{ (github.event_name == 'schedule' || github.ref == 'refs/heads/main' || inputs.publish) && 'rules-publish-main' || format('rules-v2-check-{0}', github.ref) }}
+  cancel-in-progress: false
 
 jobs:
   verify:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    outputs:
+      source_commit: ${{ steps.source.outputs.commit }}
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: ${{ env.SOURCE_REF }}
           persist-credentials: false
+      - name: Record exact source and validate publication request
+        id: source
+        shell: bash
+        run: |
+          set -euo pipefail
+          echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          if [[ "$PUBLISH_RULES" == true ]]; then
+            [[ "$SOURCE_REF" == main || "$SOURCE_REF" == refs/heads/main ]] || { echo 'Only main can publish'; exit 1; }
+            [[ "$BUILD_PROFILE" == full && "$COMPILE_RULES" == true && "$INCLUDE_UPSTREAM" == true ]] || { echo 'Publication requires full + compile + upstream'; exit 1; }
+          fi
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
@@ -62,17 +92,18 @@ jobs:
           python auto/build.py --plan
           python -m unittest discover -s auto/General/tests -v
           node --test auto/General/rulekit/filter/cidr/operate.test.mjs
-      - name: Convert repository fixtures
+      - name: Convert existing repository rules
         run: python auto/build.py --profile local --offline
 
   build:
-    if: github.event_name == 'workflow_dispatch'
+    if: github.event_name == 'workflow_dispatch' || github.event_name == 'schedule' || (github.event_name == 'push' && github.ref == 'refs/heads/main')
     needs: verify
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: ${{ needs.verify.outputs.source_commit }}
           persist-credentials: false
       - uses: actions/setup-python@v5
         with:
@@ -88,28 +119,25 @@ jobs:
         uses: actions/cache@v4
         with:
           path: auto/General/.cache/sources
-          # 每轮可保存新缓存；Python 按原 mtime 检查 TTL。
           key: rules-v2-sources-${{ runner.os }}-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: rules-v2-sources-${{ runner.os }}-
-      # 每轮先查询正式版，再恢复对应版本的缓存；不能先 cache-hit 就跳过查询。
       - name: Resolve latest stable compilers
-        if: inputs.compile
+        if: env.COMPILE_RULES == 'true'
         id: versions
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python auto/General/tools/install_compilers.py --resolve-only --lock auto/General/.build/compiler-lock.json --github-output "$GITHUB_OUTPUT"
       - name: Cache resolved compilers
-        if: inputs.compile
-        id: compilers
+        if: env.COMPILE_RULES == 'true'
         uses: actions/cache@v4
         with:
           path: auto/General/.build/bin
           key: rules-v2-compilers-${{ runner.os }}-${{ steps.versions.outputs.cache_key }}-${{ hashFiles('auto/General/tools/install_compilers.py') }}
       - name: Install or verify resolved compilers
-        if: inputs.compile
+        if: env.COMPILE_RULES == 'true'
         run: python auto/General/tools/install_compilers.py --resolved auto/General/.build/compiler-lock.json --output auto/General/.build/bin
       - name: Checkout upstream once
-        if: inputs.upstream
+        if: env.INCLUDE_UPSTREAM == 'true'
         uses: actions/checkout@v4
         with:
           repository: SukkaLab/ruleset.skk.moe
@@ -117,10 +145,6 @@ jobs:
           path: auto/General/.build/upstream
           persist-credentials: false
       - name: Build all dependent stages
-        env:
-          BUILD_PROFILE: ${{ inputs.profile }}
-          COMPILE_RULES: ${{ inputs.compile }}
-          INCLUDE_UPSTREAM: ${{ inputs.upstream }}
         shell: bash
         run: |
           set -euo pipefail
@@ -135,10 +159,39 @@ jobs:
           if [[ "$COMPILE_RULES" == true ]]; then
             cp auto/General/.build/compiler-lock.json auto/General/.build/current/compiler-lock.json
           fi
-      - name: Upload complete comparison output
+      - name: Validate publication without writing repository rules
+        if: env.BUILD_PROFILE == 'full' && env.COMPILE_RULES == 'true' && env.INCLUDE_UPSTREAM == 'true'
+        env:
+          SOURCE_COMMIT: ${{ needs.verify.outputs.source_commit }}
+        run: python auto/General/tools/publish_rules.py --generated auto/General/.build/current --expected-commit "$SOURCE_COMMIT"
+      - name: Upload complete output
         uses: actions/upload-artifact@v4
         with:
           name: rules-v2-${{ github.run_id }}-${{ github.run_attempt }}
           path: auto/General/.build/current/
           if-no-files-found: error
           retention-days: 14
+
+  publish:
+    if: github.event_name == 'schedule' || (github.event_name == 'push' && github.ref == 'refs/heads/main') || (github.event_name == 'workflow_dispatch' && inputs.publish)
+    needs: [verify, build]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.verify.outputs.source_commit }}
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          name: rules-v2-${{ github.run_id }}-${{ github.run_attempt }}
+          path: auto/General/.build/ready
+      - name: Publish verified owned files
+        env:
+          SOURCE_COMMIT: ${{ needs.verify.outputs.source_commit }}
+        run: python auto/General/tools/publish_rules.py --generated auto/General/.build/ready --expected-commit "$SOURCE_COMMIT" --apply

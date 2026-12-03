@@ -2,6 +2,7 @@ name: Build Anywhere Rules
 
 on:
   push:
+    branches: [main]
     paths:
       - "auto/Anywhere/**"
       #- "rules/**"
@@ -24,8 +25,8 @@ permissions:
   contents: write
 
 concurrency:
-  group: anywhere-build
-  cancel-in-progress: true
+  group: rules-publish-main
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -34,6 +35,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v5
+        with:
+          ref: main
 
       - name: Setup Python
         uses: actions/setup-python@v6
