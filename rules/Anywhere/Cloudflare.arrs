@@ -1,7 +1,7 @@
 # NAME: Cloudflare
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: lite Cloudflare rules
-# RULES: 38
+# RULES: 39
 # SKIPPED: 0
 # SOURCES:
 # - lite/Cloudflare.list
@@ -45,3 +45,4 @@ name = Cloudflare
 2,videodelivery.net
 2,warp.plus
 2,workers.dev
+2,cloudflare-gateway.com

@@ -1,7 +1,7 @@
 # NAME: ForceDirect
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: ForceDirect rules
-# RULES: 15
+# RULES: 18
 # SKIPPED: 0
 # SOURCES:
 # - mobile/ForceDirect.list
@@ -12,6 +12,8 @@ routing = 1
 2,bilivideo.com
 2,deepseek.com
 2,qwen.ai
+2,qwen.com
+2,ucweb.com
 2,fenbi.com
 2,huatu.com
 2,eoffcn.com
@@ -23,3 +25,4 @@ routing = 1
 2,lizhi.io
 2,lizhi.shop
 2,yylx.win
+2,1molchuan.top

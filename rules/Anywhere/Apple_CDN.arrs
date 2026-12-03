@@ -1,13 +1,14 @@
 # NAME: Apple_CDN
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: This file contains Apple's domains using their China mainland CDN servers.
-# RULES: 159
+# RULES: 160
 # SKIPPED: 0
 # SOURCES:
 # - https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/refs/heads/master/List/domainset/apple_cdn.conf
 
 name = Apple_CDN
 routing = 1
+2,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 2,xp.apple.com
 2,cds.apple.com
 2,cl1.apple.com

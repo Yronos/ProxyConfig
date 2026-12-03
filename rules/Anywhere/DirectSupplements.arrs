@@ -1,7 +1,7 @@
 # NAME: DirectSupplements
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: DirectSupplements rules
-# RULES: 55
+# RULES: 57
 # SKIPPED: 0
 # SOURCES:
 # - mobile/DirectSupplements.list
@@ -52,6 +52,8 @@ routing = 1
 2,ifanr.com
 2,geekpark.net
 2,appinn.com
+2,appinn.net
+2,appinn.me
 2,lovestu.com
 2,fanyu.com
 2,iplaysoft.com

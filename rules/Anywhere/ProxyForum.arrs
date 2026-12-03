@@ -1,7 +1,7 @@
 # NAME: ProxyForum
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: ProxyForum rules
-# RULES: 14
+# RULES: 16
 # SKIPPED: 0
 # SOURCES:
 # - mobile/ProxyForum.list
@@ -21,3 +21,5 @@ name = ProxyForum
 2,nodeimage.com
 2,archlinuxcn.org
 2,fog.22112211.xyz
+2,supertechfans.com
+2,linuxiac.com

@@ -1,16 +1,18 @@
 # NAME: AI
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: 常见 AI 服务
-# RULES: 50
+# RULES: 60
 # SKIPPED: 1
 # SKIPPED-TYPES: URL-REGEX=1
 # SOURCES:
 # - https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/refs/heads/master/List/non_ip/ai.conf
 
 name = AI
+2,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 2,g.ai
 2,x.ai
 2,ai.com
+2,clau.de
 2,dify.ai
 2,meta.ai
 2,poe.com
@@ -24,11 +26,14 @@ name = AI
 2,claude.com
 2,openart.ai
 2,chatgpt.com
+2,claude.site
 2,clipdrop.co
+2,opencode.ai
 2,chatgpt.site
 2,deepmind.com
 2,ai.google.dev
 2,anthropic.com
+2,cloud.zed.dev
 2,gemini.google
 2,oaistatic.com
 2,openrouter.ai
@@ -41,9 +46,11 @@ name = AI
 2,gemini.google.com
 2,notebooklm.google
 2,antigravity.google
+2,server.codeium.com
 2,aida.googleapis.com
 2,aistudio.google.com
 2,generativeai.google
+2,aicode.googleapis.com
 2,makersuite.google.com
 2,notebooklm.google.com
 2,antigravity-unleash.goog
@@ -51,10 +58,13 @@ name = AI
 2,gateway.ai.cloudflare.com
 2,aisandbox-pa.googleapis.com
 2,cloudcode-pa.googleapis.com
+2,bridge.claudeusercontent.com
+2,server.self-serve.windsurf.com
 2,robinfrontend-pa.googleapis.com
 2,alkalicore-pa.clients6.google.com
 2,daily-cloudcode-pa.googleapis.com
 2,generativelanguage.googleapis.com
 2,proactivebackend-pa.googleapis.com
+2,daily-cloudcode-pa.sandbox.googleapis.com
 3,openai
 3,alkalimakersuite-pa.clients6.google.com

@@ -1,13 +1,14 @@
 # NAME: Apple_CN
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: This file contains domains of Apple, Inc that have host service specific for the Mainland China.
-# RULES: 9
+# RULES: 10
 # SKIPPED: 0
 # SOURCES:
 # - https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/refs/heads/master/List/non_ip/apple_cn.conf
 
 name = Apple_CN
 routing = 1
+2,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 2,apple.com.cn
 2,cn.apple.com
 2,icloud.com.cn

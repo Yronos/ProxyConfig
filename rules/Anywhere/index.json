@@ -1,13 +1,13 @@
 {
   "generated_for": "Anywhere Routing Rule Set",
   "total_rule_sets": 24,
-  "total_rules": 10752,
+  "total_rules": 8595,
   "total_skipped": 15,
   "rule_sets": [
     {
       "name": "AI",
       "description": "常见 AI 服务",
-      "rules": 50,
+      "rules": 60,
       "skipped": 1,
       "unsupported_types": {
         "URL-REGEX": 1
@@ -19,7 +19,7 @@
     {
       "name": "Apple_CDN",
       "description": "This file contains Apple's domains using their China mainland CDN servers.",
-      "rules": 159,
+      "rules": 160,
       "skipped": 0,
       "unsupported_types": {},
       "sources": [
@@ -29,7 +29,7 @@
     {
       "name": "Apple_CN",
       "description": "This file contains domains of Apple, Inc that have host service specific for the Mainland China.",
-      "rules": 9,
+      "rules": 10,
       "skipped": 0,
       "unsupported_types": {},
       "sources": [
@@ -39,7 +39,7 @@
     {
       "name": "Apple_Services",
       "description": "This file contains domains of Apple, Inc.",
-      "rules": 17,
+      "rules": 18,
       "skipped": 8,
       "unsupported_types": {
         "PROCESS-NAME": 8
@@ -51,7 +51,7 @@
     {
       "name": "Global",
       "description": "常见国际服务",
-      "rules": 1269,
+      "rules": 1278,
       "skipped": 1,
       "unsupported_types": {
         "USER-AGENT": 1
@@ -63,7 +63,7 @@
     {
       "name": "ForceDirect",
       "description": "ForceDirect rules",
-      "rules": 15,
+      "rules": 18,
       "skipped": 0,
       "unsupported_types": {},
       "sources": [
@@ -73,7 +73,7 @@
     {
       "name": "DirectSupplements",
       "description": "DirectSupplements rules",
-      "rules": 55,
+      "rules": 57,
       "skipped": 0,
       "unsupported_types": {},
       "sources": [
@@ -83,7 +83,7 @@
     {
       "name": "ProxyForum",
       "description": "ProxyForum rules",
-      "rules": 14,
+      "rules": 16,
       "skipped": 0,
       "unsupported_types": {},
       "sources": [
@@ -93,7 +93,7 @@
     {
       "name": "ProxyHK",
       "description": "ProxyHK rules",
-      "rules": 34,
+      "rules": 35,
       "skipped": 0,
       "unsupported_types": {},
       "sources": [
@@ -113,7 +113,7 @@
     {
       "name": "ProxyUS",
       "description": "ProxyUS rules",
-      "rules": 31,
+      "rules": 32,
       "skipped": 0,
       "unsupported_types": {},
       "sources": [
@@ -133,7 +133,7 @@
     {
       "name": "CDN_lite",
       "description": "lite CDN rules",
-      "rules": 357,
+      "rules": 358,
       "skipped": 0,
       "unsupported_types": {},
       "sources": [
@@ -183,7 +183,7 @@
     {
       "name": "Cloudflare",
       "description": "lite Cloudflare rules",
-      "rules": 38,
+      "rules": 39,
       "skipped": 0,
       "unsupported_types": {},
       "sources": [
@@ -235,7 +235,7 @@
     {
       "name": "Domestic",
       "description": "中国大陆常见域名",
-      "rules": 864,
+      "rules": 875,
       "skipped": 4,
       "unsupported_types": {
         "DOMAIN-WILDCARD": 1,
@@ -248,7 +248,7 @@
     {
       "name": "IP_Domestic",
       "description": "中国大陆 IPv4 / IPv6 地址",
-      "rules": 7368,
+      "rules": 5167,
       "skipped": 0,
       "unsupported_types": {},
       "sources": [
