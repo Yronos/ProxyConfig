@@ -12,7 +12,9 @@ import tempfile
 
 from .config import plan, producer
 from .convert import load_adapter, render_list
+from .convert.compatibility import preserve_provider
 from .filter import apply
+from .filter.native import clean_markers
 from .model import parse
 from .sources import Sources, atomic_write, safe_path
 
@@ -70,6 +72,8 @@ class Builder:
         self.compile_tasks = []
         self.report = {"version": 2, "jobs": {}, "artifacts": [], "unsupported": {}, "inputs": {}, "compilers": {},
                        "config_sha256": hashlib.sha256(json.dumps(config, sort_keys=True).encode()).hexdigest()}
+        self.report.update(compile_requested=compile, allowed_unsupported={}, unexpected_unsupported={},
+                           native_filter={}, aliases={}, snapshots=[], targets=self.targets)
         self.adapters = {name: load_adapter(name) for name in self.targets}
 
     def read(self, source, use_jobs=True):
@@ -110,13 +114,27 @@ class Builder:
             artifacts, unsupported = adapter.convert(rules)
             if unsupported:
                 self.report["unsupported"][base] = unsupported
-                if self.config.get("unsupported") == "error":
-                    raise ValueError(f"{base}: {len(unsupported)} 条规则无法转换，详见目标应用支持范围")
+                allowance = self.config.get('allowed_unsupported', {}).get(base, {})
+                expected = allowance.get('rules', [])
+                accepted = [rule for rule in unsupported if rule in expected]
+                unexpected = [rule for rule in unsupported if rule not in expected]
+                if accepted:
+                    self.report['allowed_unsupported'][base] = {'rules': accepted, 'reason': allowance['reason']}
+                if unexpected:
+                    self.report['unexpected_unsupported'][base] = unexpected
+                if unexpected and self.config.get("unsupported") == "error":
+                    raise ValueError(f"{base}: {len(unexpected)} 条规则无法转换且未经显式允许")
+            if app == 'mihomo':
+                behavior = self.config.get('compatibility', {}).get('mihomo', {}).get(base)
+                artifacts = preserve_provider(artifacts, behavior)
             for artifact in artifacts:
                 relative = base + artifact["suffix"]
                 path = self.write(relative, artifact["content"])
                 info = {k: v for k, v in artifact.items() if k not in {"content", "suffix", "compile"}}
                 info.update({"path": relative, "app": app, "compiled": False})
+                info['compile_required'] = bool(artifact['compile'])
+                if info.get('complete_suffix'):
+                    info['complete'] = base + info.pop('complete_suffix')
                 self.report["artifacts"].append(info)
                 if self.compile and artifact["compile"]:
                     self.schedule_compile(app, path, info)
@@ -176,23 +194,44 @@ class Builder:
             self.write(job["output"], provenance + render_list(output))
         print(f"[filter] {job['id']}: {len(rules)} -> {len(output)}")
 
-    def native(self, source, relative, app, behavior=None):
+    def native(self, source, relative, app, behavior=None, markers=()):
         content = source.read_text(encoding="utf-8-sig")
         self.report["inputs"]["native:" + relative] = hashlib.sha256(content.encode()).hexdigest()
         if app == "sing-box":
             data = json.loads(content)
             if not isinstance(data.get("version"), int) or not isinstance(data.get("rules"), list):
                 raise ValueError(f"无效的原生 sing-box 规则集: {source}")
+            if markers:
+                data, removed = clean_markers(data, markers)
+                self.report['native_filter'][relative] = {'markers_removed': len(removed)}
+                content = json.dumps(data, ensure_ascii=False, indent=2) + '\n'
         path = self.write(relative, content)
         info = {"path": relative, "app": app, "native": True, "compiled": False}
         if behavior:
             info["behavior"] = behavior
+        # sing-box 支持真实的空 rules 数组，编译后保持旧 SRS 地址且不会匹配任何流量。
+        info['compile_required'] = True if app == 'sing-box' else behavior in {'domain', 'ipcidr'}
         self.report["artifacts"].append(info)
-        if self.compile and (app == "sing-box" or behavior in {"domain", "ipcidr"}):
+        if self.compile and info['compile_required']:
             self.schedule_compile(app, path, info)
 
     def build(self, stage, *, profile="full", selected=None, upstream=None):
         self.stage = Path(stage)
+        def revision(path):
+            try:
+                top = subprocess.run(['git', '-C', str(path), 'rev-parse', '--show-toplevel'],
+                                     capture_output=True, text=True, check=True).stdout.strip()
+                if Path(top).resolve() != Path(path).resolve():
+                    return None
+                return subprocess.run(['git', '-C', str(path), 'rev-parse', 'HEAD'],
+                                      capture_output=True, text=True, check=True).stdout.strip()
+            except (OSError, subprocess.SubprocessError):
+                return None
+        self.report['provenance'] = {'source_commit': revision(self.root),
+                                     'upstream_commit': revision(upstream) if upstream else None,
+                                     'github_run_id': os.environ.get('GITHUB_RUN_ID'),
+                                     'github_run_attempt': os.environ.get('GITHUB_RUN_ATTEMPT')}
+        self.report['complete'] = profile == 'full' and selected is None and bool(upstream)
         order = plan(self.config, selected) if profile == "full" else []
         self.report["profile"], self.report["order"] = profile, order
         locations = []
@@ -238,11 +277,36 @@ class Builder:
                         self.native(path, path.relative_to(self.root).as_posix(), entry["app"], entry.get("behavior"))
         if upstream:
             self.import_upstream(Path(upstream))
+        if profile == 'full' and selected is None:
+            for entry in self.config.get('snapshots', []):
+                location = entry['source']
+                content = self.sources.read(location)
+                self.report['inputs'][location] = hashlib.sha256(content.encode()).hexdigest()
+                self.write(entry['output'], content)
+                self.report['snapshots'].append(entry['output'])
         with ThreadPoolExecutor(max_workers=min(self.config.get("workers", 6), 4)) as pool:
             list(pool.map(self.compile_one, self.compile_tasks))
+        if selected is None:
+            for destination, source in self.config.get('compatibility', {}).get('aliases', {}).items():
+                if source not in self.written:
+                    # local/不编译模式没有相应产物时不制造过期副本。
+                    if profile != 'full' or (not self.compile and Path(source).suffix in {'.mrs', '.srs'}):
+                        continue
+                    raise ValueError(f'兼容别名的源未生成: {source}')
+                self.write(destination, safe_path(self.stage, source).read_bytes())
+                self.report['aliases'][destination] = source
+                original = next((x for x in self.report['artifacts'] if x['path'] == source), None)
+                if original:
+                    info = {**original, 'path': destination, 'alias_of': source}
+                    if info.get('binary'):
+                        info['binary'] = str(Path(destination).with_suffix(Path(info['binary']).suffix)).replace('\\', '/')
+                    self.report['artifacts'].append(info)
         self.report["files"] = {name: hashlib.sha256(safe_path(stage, name).read_bytes()).hexdigest() for name in sorted(self.written)}
         self.write("build-report.json", json.dumps(self.report, ensure_ascii=False, indent=2) + "\n")
-        self.write("mihomo-providers.json", json.dumps({x["path"]: {"behavior": x["behavior"], "mrs_subset": x.get("subset", False), "binary": x.get("binary")} for x in self.report["artifacts"] if x["app"] == "mihomo"}, ensure_ascii=False, indent=2) + "\n")
+        self.write("mihomo-providers.json", json.dumps({x["path"]: {
+            "behavior": x["behavior"], "mrs_subset": x.get("subset", False), "binary": x.get("binary"),
+            **{key: x[key] for key in ('complete', 'compatibility', 'previous_behavior', 'alias_of') if key in x}
+        } for x in self.report["artifacts"] if x["app"] == "mihomo"}, ensure_ascii=False, indent=2) + "\n")
         return self.report
 
     @staticmethod
@@ -265,10 +329,15 @@ class Builder:
             for path in files:
                 relative = path.relative_to(directory)
                 if app == "sing-box":
-                    self.native(path, f"rules/{app}/sukka/{relative.as_posix()}", app)
+                    self.native(path, f"rules/{app}/sukka/{relative.as_posix()}", app,
+                                markers=entry.get('remove_markers', []))
                 else:
                     content = path.read_text(encoding="utf-8-sig")
                     self.report["inputs"]["upstream:mihomo/" + relative.as_posix()] = hashlib.sha256(content.encode()).hexdigest()
+                    if entry.get('copy_original', False):
+                        snapshot = f'rules/{app}/sukka/{relative.as_posix()}'
+                        self.write(snapshot, content)
+                        self.report['snapshots'].append(snapshot)
                     rules = parse(content, "auto")
                     rules, _ = apply(rules, entry.get("filter", {}))
                     self.convert(rules, {app: f"rules/{app}/sukka/{relative.with_suffix('').as_posix()}"})

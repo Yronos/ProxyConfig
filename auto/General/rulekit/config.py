@@ -45,7 +45,7 @@ def discover(base, directories, pattern):
             if not match.resolve().is_relative_to(base):
                 raise ValueError(f"配置不能通过链接跳出根目录: {match}")
             found.add(match)
-    return sorted(found)
+    return sorted(found, key=lambda p: p.as_posix())
 
 
 def load_recipe(path):
@@ -96,6 +96,9 @@ def load(path):
         raise ValueError("配置 version 必须是 2")
     if "type_filter_file" in config or "type_filter" in config:
         raise ValueError("不支持全局类型剔除；请在对应配方的 remove.json 中配置 types")
+    for field, target in (("compatibility_file", "compatibility"), ("unsupported_file", "allowed_unsupported")):
+        if config.get(field):
+            config[target] = read_json(safe_path(path.parent, config[field]))
     policies = read_json(safe_path(path.parent, config["policy_file"])) if config.get("policy_file") else {}
     jobs, conversions = [], list(config.get("conversions", []))
     # 旧版 job_files/内联配置继续可读，默认目录已迁移为一配方一目录。

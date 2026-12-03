@@ -14,7 +14,7 @@ on:
   #    - main
 
 concurrency:
-  group: build-geoip-rules
+  group: rules-publish-main
   cancel-in-progress: false
 
 jobs:

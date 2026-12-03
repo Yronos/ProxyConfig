@@ -1,5 +1,6 @@
 """sing-box 输出适配器：每种字段一个规则对象，确保源列表各项之间保持 OR。"""
 import json
+import re
 
 FIELDS = {
     "DOMAIN": "domain", "DOMAIN-SUFFIX": "domain_suffix", "DOMAIN-KEYWORD": "domain_keyword",
@@ -14,10 +15,14 @@ def convert(rules):
     groups, unsupported = {}, []
     for rule in rules:
         field = FIELDS.get(rule.kind)
+        value = rule.value
+        # 单标签内 ? 精确匹配一个字符；不猜测 * 跨标签的语义。
+        if rule.kind == "DOMAIN-WILDCARD" and "?" in value and "*" not in value:
+            field = "domain_regex"
+            value = "(?i)^" + re.escape(value).replace(r"\?", "[^.]") + "$"
         if field is None:
             unsupported.append(rule.render())
             continue
-        value = rule.value
         if field in {"port", "source_port"}:
             if "-" in value or ":" in value:
                 parts = value.replace("-", ":").split(":")

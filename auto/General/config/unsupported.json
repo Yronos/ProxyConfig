@@ -1,0 +1,26 @@
+{
+  "rules/mihomo/lite/AI": {
+    "rules": [
+      "URL-REGEX,https://www\\.google\\.com/.*continue=https://gemini\\.google\\.com.+"
+    ],
+    "reason": "TLS URL 路径规则保留在源 LIST；当前两种路由规则集不做等价转换。仅允许这条历史例外，新规则必须审核。"
+  },
+  "rules/sing-box/lite/AI": {
+    "rules": [
+      "URL-REGEX,https://www\\.google\\.com/.*continue=https://gemini\\.google\\.com.+"
+    ],
+    "reason": "TLS URL 路径规则保留在源 LIST；当前两种路由规则集不做等价转换。仅允许这条历史例外，新规则必须审核。"
+  },
+  "rules/mihomo/lite/Amazon": {
+    "rules": [
+      "URL-REGEX,^https?:\\/\\/www\\.amazon\\.com\\/(Amazon-Video|gp\\/video)\\/"
+    ],
+    "reason": "TLS URL 路径规则保留在源 LIST；当前两种路由规则集不做等价转换。仅允许这条历史例外，新规则必须审核。"
+  },
+  "rules/sing-box/lite/Amazon": {
+    "rules": [
+      "URL-REGEX,^https?:\\/\\/www\\.amazon\\.com\\/(Amazon-Video|gp\\/video)\\/"
+    ],
+    "reason": "TLS URL 路径规则保留在源 LIST；当前两种路由规则集不做等价转换。仅允许这条历史例外，新规则必须审核。"
+  }
+}

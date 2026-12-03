@@ -1,8 +1,8 @@
 # 规则处理改写版
 
-本实现按照本目录原 `README.md` 的要求新增。旧脚本、旧工作流、现有 `rules/`、`auto/Anywhere/` 和原 General 文件均保留，用于并排比较。统一入口是仓库根目录下的 `python auto/build.py`，要求 Python 3.11+。
+本实现按照本目录原 `README.md` 的要求新增。旧脚本和原 General 文件保留用于查阅；正式版接管已覆盖的工作流，旧工作流归档至 `.github/legacy-workflows/`。`auto/Anywhere/` 和 GeoIP 继续独立维护。统一入口是仓库根目录下的 `python auto/build.py`，要求 Python 3.11+。
 
-新增规则、复制配置、GitHub 测试、正式发布前的差异与旧文件清理条件，见 [使用与迁移操作说明](MIGRATION.md)。当前工作流是只读预览，没有定时发布或自动更新仓库 rules/；完整构建测试通过后还需完成发布接管，才能移除对应旧实现。实际运行记录见 [VERIFICATION.md](VERIFICATION.md)。
+新增规则、复制配置、GitHub 测试、正式发布前的差异与旧文件清理条件，见 [使用与迁移操作说明](MIGRATION.md)。正式工作流、发布时间、发布保护、旧订阅兼容和回退步骤见 [PRODUCTION.md](PRODUCTION.md)。实际运行记录见 [VERIFICATION.md](VERIFICATION.md)。
 
 ## 目录与职责
 
@@ -28,12 +28,12 @@ auto/General/
   rulekit/config.py                   校验与依赖排序
   rulekit/pipeline.py                 组合各阶段，不保存业务过滤名单
   tests/                             离线回归测试
-  tools/                             最新正式版解析安装与只读产物比较
+  tools/                             内核安装、产物比较与校验发布
   .cache/                            HTTP 缓存（Git 忽略）
   .build/                            对比产物、下载工具（Git 忽略）
 auto/mihomo/convert.py                YAML 行为选择和 MRS 命令
 auto/sing-box/convert.py              JSON 字段映射和 SRS 命令
-.github/workflows/rules-v2.yml        新构建流程，对比阶段仅上传产物
+.github/workflows/rules-v2.yml        统一验证、构建、预览与独立发布
 ```
 
 现有 `General/io.py` 包含空字节，直接导入会产生语法错误。入口将 General 路径加入模块搜索路径后导入新的 `rulekit`，不经过旧 `General/__init__.py`。原文件留作对比；新实现的运行不依赖旧脚本。
@@ -179,7 +179,7 @@ CDN/RejectDesktop 使用 `covered`；AWAvenue 广告补充使用 `uncovered`，�
 
 支持 DOMAIN、DOMAIN-SUFFIX、DOMAIN-KEYWORD、DOMAIN-WILDCARD、IP-CIDR、IP-CIDR6、IP-ASN、GEOIP、USER-AGENT、URL-REGEX、PROCESS-NAME 等任意合法类型，包括未来新增的类型。类型名不区分大小写，HOST、IP6-CIDR 等别名会归一化。`"types": ["*"]` 删除该配方的全部类型；省略 `types` 或设为 `[]` 则保留原有逐条删除行为。
 
-类型删除同时约束该配方的类型改写和 `add.json` 新增规则，不能被 `overrides_exclude: true` 绕过。普通删除仍按原有优先级处理。CIDR 配方在集合运算后应用同一套删除条件；报告中的 `type_removed` 和 `add_type_removed` 分别记录来源规则与新增规则的删除数量。`AND/OR/NOT` 仅匹配顶层类型，不拆改其嵌套条件；原生 YAML/JSON 复制路径保持原样。
+类型删除同时约束该配方的类型改写和 `add.json` 新增规则，不能被 `overrides_exclude: true` 绕过。普通删除仍按原有优先级处理。CIDR 配方在集合运算后应用同一套删除条件；报告中的 `type_removed` 和 `add_type_removed` 分别记录来源规则与新增规则的删除数量。`AND/OR/NOT` 仅匹配顶层类型，不拆改其嵌套条件；按类型删除不处理原生 YAML/JSON；Sukka 原生 JSON 仅另行按 upstream.remove_markers 配置清理标记并保留逻辑结构。
 
 修改配方后用 full 模式运行，例如 `python auto/build.py --jobs amazon --output auto/General/.build/amazon`。`--profile local` 只转换现有文件，不执行配方的增删过滤。
 
@@ -208,16 +208,16 @@ CI 先 `--resolve-only --lock ...` 解析一次，再按解析版本/附件摘�
 
 - 纯域名输出 `behavior: domain`，纯 CIDR 输出 `behavior: ipcidr`。
 - 混合规则、关键词、进程规则以及带 `no-resolve` 的 CIDR 使用 `classical` 主 YAML；避免旧实现把域名/IP 混在同一个纯值 payload 中。
-- MRS 只对 domain/ipcidr 编译。混合文件另外生成 `.domain.yaml/.mrs` 与 `.ipcidr.yaml/.mrs`；这些文件是子集，**不能单独替代完整 classical 文件**。主文件以及子集在 manifest 中标明。
+- MRS 只对 domain/ipcidr 编译。混合文件另外生成 `.domain.yaml/.mrs` 与 `.ipcidr.yaml/.mrs`；这些文件是子集，**不能单独替代完整 classical 文件**。主文件以及子集在 manifest 中标明。历史路径由 `config/compatibility.json` 映射：旧子集继续占用原文件名，完整规则改为 `.full.yaml`；具体例外见 PRODUCTION.md。
 - 原先被丢弃的关键词等 mihomo 支持规则会进入 classical。使用新 YAML 前必须按 manifest 调整客户端 rule-provider 的 `behavior`。
 
 ### sing-box
 
 - 每类字段独立成规则对象，保留列表各行之间的 OR 关系，防止进程/端口等条件与域名发生意外 AND。
 - 生成 version 2 JSON；保留域名、CIDR、支持的进程字段、网络和端口/端口范围。
-- 不转换不等价的类型；完整清单进入报告。`unsupported: "report"` 是默认行为，改为 `"error"` 可要求遇到不能转换的规则立即失败。
+- 不转换不等价的类型；完整清单进入报告。默认 `unsupported: "error"`，仅 `config/unsupported.json` 内精确列出的规则可以报告后继续；新的遗漏立即失败。
 - `no-resolve` 保留于通用列表与 mihomo classical，但 sing-box headless rule 没有该逐条字段，JSON 只表达 IP 成员关系。正则和进程路径保持大小写，正则内的逗号不会被截断。
-- 空结果使用 `rules: []`，不会生成匹配所有流量的 `{}`，且跳过空集合二进制编译。
+- 文本转换的空结果使用 `rules: []` 并跳过编译；原生上游空集合则编译为真实空 SRS 以延续旧地址，均不会产生匹配所有流量的 `{}`。
 
 ### IP 集合组件
 
@@ -234,24 +234,17 @@ git clone --depth 1 --branch master https://github.com/SukkaLab/ruleset.skk.moe.
 python auto/build.py --profile local --sukka-dir auto/General/.build/upstream --compile --output auto/General/.build/upstream-output
 ```
 
-`pipeline.json.upstream` 指定两个应用的目录与 glob：mihomo 从 Clash 文本生成 YAML/MRS；sing-box 保留上游原生 JSON 逻辑结构并编译。目录为空或布局改变时明确失败，由配置调整路径。默认工作流可选开启这一步。
+`pipeline.json.upstream` 指定两个应用的目录与 glob：mihomo 从 Clash 文本生成 YAML/MRS；sing-box 保留上游原生 JSON 逻辑结构并编译。目录为空或布局改变时明确失败，由配置调整路径。正式发布必须开启这一步；同时恢复原始 TXT 和区域 original 快照。
 
 `manual` 配置仅复制匹配文件到隔离输出并编译，不修改源文件。mihomo 手写 YAML 必须显式配置其 `behavior`，不尝试“先 domain 失败再 ipcidr”猜测格式。当前配置的 mihomo manual 行为为 domain；若新增其他行为，拆分 glob 并分别配置。
 
 ## 新工作流与迁移
 
-`Rules v2 (preview)` 在 push/PR 时运行离线测试和现有规则转换；手动运行时选择 full/local、是否编译、是否导入上游。构建链在同一 job 内顺序执行，输入并发下载、二进制并发编译；同分支重复预览可取消。内核安装到 `.build/bin`，每次启用编译的构建跟随官方最新正式版，并保存本轮版本清单。仓库中的 version 4 手写 sing-box JSON 保留原生结构，公共转换器生成的 JSON 仍保持 version 2。
+**Rules v2** 在开发分支 push/PR 时离线验证；手动完整预览生成 artifact 并验证可发布性。main 的相关修改及每天北京时间 02:17 的定时事件执行完整构建和独立发布，手动发布需设置 publish=true。从默认分支 rm 启动时明确检出 main。生产运行共享并发组，不取消正在执行的发布。
 
-此阶段只有 `contents: read`，成功后上传完整 artifact，没有 git commit/push。这样可以与旧任务同时验证，也符合先新建、再对比的要求。原工作流仍运行时，它们相互之间原有的提交竞争不会被新工作流自动消除。
+内核安装到 `.build/bin`，每轮锁定当次解析的正式版。version 4 手写 sing-box JSON 保持原生结构；文本转换输出 version 2。所有编译、输入及产物摘要通过后才更新所有权清单内的文件，源提交过时则终止并要求完整重建。
 
-正式切换顺序：
-
-1. 比较新旧规则，确认报告中的不支持项、mihomo behavior 与 MRS 子集的使用方式。
-2. 停用旧 filter、convert、Sukka sync 的定时任务，再给统一工作流配置所需 schedule。
-3. 如仍需提交回仓库，只在所有阶段成功后增加一个发布 job，使用统一 concurrency group。并行构建分支只上传 artifact，不分别推送；提交前验证源分支没有变化，变化后重新构建，不盲目 rebase 旧产物。
-4. 最后再替换旧脚本与输出路径。
-
-`auto/Anywhere/`、GeoIP 的 MMDB/DAT 下载与 v2dat 提取、工作流镜像同步属于独立流程，本轮保持原样。新的公共 cidr 解析及客户端转换函数可供之后的 GeoIP 重构调用。
+使用指南、main/rm 分工、旧流程归档、9 个退役 MRS 和 10 个改为 ipcidr 的旧 provider，见 [PRODUCTION.md](PRODUCTION.md)。其他混合规则仍可能只有 MRS 子集；完整规则使用清单中的 complete YAML。不要删除整个 rules 目录。
 
 ## 检查与对比
 
