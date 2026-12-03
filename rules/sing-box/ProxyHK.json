@@ -2,9 +2,6 @@
   "version": 2,
   "rules": [
     {
-      "domain": [
-        "translate-pa.googleapis.com"
-      ],
       "domain_suffix": [
         "tampermonkey.net",
         "greasyfork.org",
@@ -70,7 +67,14 @@
         "100xlabs.space",
         "sadidc.com",
         "lxc.neko.mo.cn"
-      ],
+      ]
+    },
+    {
+      "domain": [
+        "translate-pa.googleapis.com"
+      ]
+    },
+    {
       "domain_keyword": [
         "hacker-news"
       ]

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "platform": "linux",
+  "architecture": "amd64",
+  "compilers": {
+    "mihomo": {
+      "repository": "MetaCubeX/mihomo",
+      "version": "v1.19.34",
+      "asset": "mihomo-linux-amd64-v1.19.34.gz",
+      "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-amd64-v1.19.34.gz",
+      "digest": "sha256:223fab877e5795ce780ba39902e5f0b1113c1256ae244a7160f1165e017e9ccc"
+    },
+    "sing-box": {
+      "repository": "SagerNet/sing-box",
+      "version": "v1.14.7",
+      "asset": "sing-box-1.14.7-linux-amd64.tar.gz",
+      "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-amd64.tar.gz",
+      "digest": "sha256:f75e976ec0159c7d4734708d66247303a3f5c923614aa37c5764bfd82e57b97a"
+    }
+  },
+  "cache_key": "d21335d5b1f26ed43e449320a417aabb81de7b4555b34c75aaa384ba507b87c2",
+  "resolved_at": "2026-12-03T15:16:53.730159+00:00"
+}

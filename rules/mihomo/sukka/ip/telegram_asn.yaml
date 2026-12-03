@@ -1,9 +1,6 @@
-# 不支持的规则 (5):
-# - IP-ASN: 62041
-# - IP-ASN: 62014
-# - IP-ASN: 59930
-# - IP-ASN: 44907
-# - IP-ASN: 211157
-
 payload:
-  - '7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe'
+  - "IP-ASN,62041"
+  - "IP-ASN,62014"
+  - "IP-ASN,59930"
+  - "IP-ASN,44907"
+  - "IP-ASN,211157"

@@ -2,9 +2,6 @@
   "version": 2,
   "rules": [
     {
-      "domain": [
-        "fog.22112211.xyz"
-      ],
       "domain_suffix": [
         "linux.do",
         "v2ex.com",
@@ -33,6 +30,11 @@
         "archlinuxcn.org",
         "supertechfans.com",
         "linuxiac.com"
+      ]
+    },
+    {
+      "domain": [
+        "fog.22112211.xyz"
       ]
     }
   ]

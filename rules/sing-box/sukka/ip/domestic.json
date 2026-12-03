@@ -2,9 +2,10 @@
   "version": 2,
   "rules": [
     {
-      "domain": ["7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"],
-      "domain_suffix": ["7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"],
-      "ip_cidr": ["140.205.1.0/24", "162.14.0.0/18"]
+      "ip_cidr": [
+        "140.205.1.0/24",
+        "162.14.0.0/18"
+      ]
     }
   ]
 }

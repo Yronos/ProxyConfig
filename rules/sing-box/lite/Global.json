@@ -2,15 +2,6 @@
   "version": 2,
   "rules": [
     {
-      "domain": [
-        "help.ubnt.com",
-        "wego.here.com",
-        "ccmdl.adobe.com",
-        "store.ui.com.cn",
-        "ees.elsevier.com",
-        "news.ycombinator.com",
-        "community.oneplus.com"
-      ],
       "domain_suffix": [
         "ac",
         "ai",
@@ -1061,9 +1052,11 @@
         "orionbrowser.com",
         "ovpnleaktest.com",
         "privacytest.info",
+        "propertyguru.com",
         "redditstatic.com",
         "reutersmedia.net",
         "shutterstock.com",
+        "singaporeair.com",
         "spankingtube.com",
         "surfsharkdns.com",
         "surveymonkey.com",
@@ -1148,7 +1141,20 @@
         "dropbox.com",
         "pinterest.com",
         "browserleaks.net"
-      ],
+      ]
+    },
+    {
+      "domain": [
+        "help.ubnt.com",
+        "wego.here.com",
+        "ccmdl.adobe.com",
+        "store.ui.com.cn",
+        "ees.elsevier.com",
+        "news.ycombinator.com",
+        "community.oneplus.com"
+      ]
+    },
+    {
       "domain_keyword": [
         "google",
         "facebook"

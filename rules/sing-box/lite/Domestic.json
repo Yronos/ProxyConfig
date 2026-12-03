@@ -2,35 +2,6 @@
   "version": 2,
   "rules": [
     {
-      "domain": [
-        "acg.tv",
-        "url.cn",
-        "dns.pub",
-        "doh.pub",
-        "dot.pub",
-        "i.dell.com",
-        "viayoo.com",
-        "dl.ubnt.com",
-        "kms.03k.org",
-        "www.intel.cn",
-        "app.viayoo.com",
-        "lv.queniujq.cn",
-        "res.viayoo.com",
-        "www.viayoo.com",
-        "config.ubnt.com",
-        "www.layuicdn.com",
-        "app.jianguoyun.com",
-        "time.xtracloud.net",
-        "assets1.xboxlive.cn",
-        "assets2.xboxlive.cn",
-        "ocsp.globalsign.com",
-        "comet.jianguoyun.com",
-        "ocsp2.globalsign.com",
-        "cn.download.nvidia.com",
-        "gstore.val.manlaxy.com",
-        "media.cdn.queniuqe.com",
-        "cdnstatic.tencentcs.com"
-      ],
       "domain_suffix": [
         "3.cn",
         "6.cn",
@@ -391,6 +362,7 @@
         "fliggy.com",
         "futunn.com",
         "gdtimg.com",
+        "goproxy.cn",
         "guancha.cn",
         "hao123.com",
         "haosou.com",
@@ -789,6 +761,7 @@
         "oppomobile.com",
         "qyerstatic.com",
         "rednotecdn.com",
+        "shangri-la.com",
         "steamchina.com",
         "tianyancha.com",
         "toutiaoimg.com",
@@ -869,6 +842,43 @@
         "alibabausercontent.com",
         "kingsoft-office-service.com",
         "dl.delivery.mp.microsoft.com"
+      ]
+    },
+    {
+      "domain": [
+        "acg.tv",
+        "url.cn",
+        "dns.pub",
+        "doh.pub",
+        "dot.pub",
+        "i.dell.com",
+        "viayoo.com",
+        "dl.ubnt.com",
+        "kms.03k.org",
+        "www.intel.cn",
+        "app.viayoo.com",
+        "lv.queniujq.cn",
+        "res.viayoo.com",
+        "www.viayoo.com",
+        "config.ubnt.com",
+        "www.layuicdn.com",
+        "app.jianguoyun.com",
+        "time.xtracloud.net",
+        "assets1.xboxlive.cn",
+        "assets2.xboxlive.cn",
+        "ocsp.globalsign.com",
+        "comet.jianguoyun.com",
+        "ocsp2.globalsign.com",
+        "cn.download.nvidia.com",
+        "gstore.val.manlaxy.com",
+        "media.cdn.queniuqe.com",
+        "cdnstatic.tencentcs.com",
+        "challenges.cloudflare-cn.com"
+      ]
+    },
+    {
+      "domain_regex": [
+        "(?i)^qhimgs[^.]\\.com$"
       ]
     }
   ]

@@ -2,9 +2,6 @@
   "version": 2,
   "rules": [
     {
-      "domain": [
-        "gia.cc.cd"
-      ],
       "domain_suffix": [
         "hdslb.com",
         "bilivideo.com",
@@ -27,6 +24,11 @@
         "lizhi.shop",
         "yylx.win",
         "1molchuan.top"
+      ]
+    },
+    {
+      "domain": [
+        "gia.cc.cd"
       ]
     }
   ]

@@ -1,16 +1,10 @@
-# 不支持的规则 (3):
-# - PROCESS-NAME: SogouInput
-# - PROCESS-NAME: SogouTaskManager
-# - PROCESS-NAME: SogouServices
-
 payload:
-  - '7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe'
-  - '+.beacon.qq.com'
-  - '+.get.sogou.com'
-  - '+.ime.sogou.com'
-  - '+.sginput.qq.com'
-  - '+.macime.sogou.com'
-  - '+.pinyin.sogou.com'
-  - '+.shouji.sogou.com'
-  - '+.account.sogou.com'
-  - 'oth.str.mdt.qq.com'
+  - "+.beacon.qq.com"
+  - "+.get.sogou.com"
+  - "+.ime.sogou.com"
+  - "+.sginput.qq.com"
+  - "+.macime.sogou.com"
+  - "+.pinyin.sogou.com"
+  - "+.shouji.sogou.com"
+  - "+.account.sogou.com"
+  - "oth.str.mdt.qq.com"

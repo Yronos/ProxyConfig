@@ -1,0 +1,826 @@
+{
+  "rules/mihomo/lite/AI.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/lite/AI.mrs"
+  },
+  "rules/mihomo/lite/Amazon.full.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null
+  },
+  "rules/mihomo/lite/Amazon.yaml": {
+    "behavior": "domain",
+    "mrs_subset": true,
+    "binary": "rules/mihomo/lite/Amazon.mrs",
+    "complete": "rules/mihomo/lite/Amazon.full.yaml",
+    "compatibility": true
+  },
+  "rules/mihomo/lite/CDN.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/lite/CDN.mrs"
+  },
+  "rules/mihomo/lite/Cloudflare.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/lite/Cloudflare.mrs"
+  },
+  "rules/mihomo/lite/connectivity_check.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/lite/connectivity_check.mrs"
+  },
+  "rules/mihomo/lite/Discord.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/lite/Discord.mrs"
+  },
+  "rules/mihomo/lite/Domestic.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/lite/Domestic.mrs"
+  },
+  "rules/mihomo/lite/Meta.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/lite/Meta.mrs"
+  },
+  "rules/mihomo/lite/GitHub.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/lite/GitHub.mrs"
+  },
+  "rules/mihomo/lite/Global.full.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null
+  },
+  "rules/mihomo/lite/Global.yaml": {
+    "behavior": "domain",
+    "mrs_subset": true,
+    "binary": "rules/mihomo/lite/Global.mrs",
+    "complete": "rules/mihomo/lite/Global.full.yaml",
+    "compatibility": true
+  },
+  "rules/mihomo/lite/Google.full.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null
+  },
+  "rules/mihomo/lite/Google.yaml": {
+    "behavior": "domain",
+    "mrs_subset": true,
+    "binary": "rules/mihomo/lite/Google.mrs",
+    "complete": "rules/mihomo/lite/Google.full.yaml",
+    "compatibility": true
+  },
+  "rules/mihomo/lite/Lan.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/lite/Lan.mrs"
+  },
+  "rules/mihomo/lite/Microsoft.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/lite/Microsoft.mrs"
+  },
+  "rules/mihomo/lite/Reddit.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/lite/Reddit.mrs"
+  },
+  "rules/mihomo/lite/reject.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/lite/reject.mrs"
+  },
+  "rules/mihomo/lite/Streaming.full.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null
+  },
+  "rules/mihomo/lite/Streaming.yaml": {
+    "behavior": "domain",
+    "mrs_subset": true,
+    "binary": "rules/mihomo/lite/Streaming.mrs",
+    "complete": "rules/mihomo/lite/Streaming.full.yaml",
+    "compatibility": true
+  },
+  "rules/mihomo/lite/Twitter.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/lite/Twitter.mrs"
+  },
+  "rules/mihomo/lite/YouTube.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/lite/YouTube.mrs"
+  },
+  "rules/mihomo/Bahamut.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/Bahamut.mrs"
+  },
+  "rules/mihomo/Biliintl.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/Biliintl.mrs"
+  },
+  "rules/mihomo/DirectSupplements.full.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null
+  },
+  "rules/mihomo/DirectSupplements.yaml": {
+    "behavior": "domain",
+    "mrs_subset": true,
+    "binary": "rules/mihomo/DirectSupplements.mrs",
+    "complete": "rules/mihomo/DirectSupplements.full.yaml",
+    "compatibility": true
+  },
+  "rules/mihomo/ForceDirect.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/ForceDirect.mrs"
+  },
+  "rules/mihomo/ProxyDownload.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/ProxyDownload.mrs"
+  },
+  "rules/mihomo/ProxyForum.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/ProxyForum.mrs"
+  },
+  "rules/mihomo/ProxyHK.full.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null
+  },
+  "rules/mihomo/ProxyHK.yaml": {
+    "behavior": "domain",
+    "mrs_subset": true,
+    "binary": "rules/mihomo/ProxyHK.mrs",
+    "complete": "rules/mihomo/ProxyHK.full.yaml",
+    "compatibility": true
+  },
+  "rules/mihomo/ProxyJP.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/ProxyJP.mrs"
+  },
+  "rules/mihomo/ProxyMusic.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/ProxyMusic.mrs"
+  },
+  "rules/mihomo/ProxyUS.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/ProxyUS.mrs"
+  },
+  "rules/mihomo/cf_preferred.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/cf_preferred.mrs"
+  },
+  "rules/mihomo/lite/Bilibili.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/lite/Bilibili.mrs"
+  },
+  "rules/mihomo/RejectSupplements.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null
+  },
+  "rules/mihomo/RejectSupplements.domain.yaml": {
+    "behavior": "domain",
+    "mrs_subset": true,
+    "binary": "rules/mihomo/RejectSupplements.domain.mrs"
+  },
+  "rules/mihomo/RejectSupplements.ipcidr.yaml": {
+    "behavior": "ipcidr",
+    "mrs_subset": true,
+    "binary": "rules/mihomo/RejectSupplements.ipcidr.mrs"
+  },
+  "rules/mihomo/CloudIP/aliyun_non_china.yaml": {
+    "behavior": "ipcidr",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/CloudIP/aliyun_non_china.mrs"
+  },
+  "rules/mihomo/CloudIP/bytedance_non_china.yaml": {
+    "behavior": "ipcidr",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/CloudIP/bytedance_non_china.mrs"
+  },
+  "rules/mihomo/CloudIP/huawei_non_china.yaml": {
+    "behavior": "ipcidr",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/CloudIP/huawei_non_china.mrs"
+  },
+  "rules/mihomo/CloudIP/tencent_non_china.yaml": {
+    "behavior": "ipcidr",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/CloudIP/tencent_non_china.mrs"
+  },
+  "rules/mihomo/rule-set/apple_cdn.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/rule-set/apple_cdn.mrs"
+  },
+  "rules/mihomo/rule-set/cdn.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/rule-set/cdn.mrs"
+  },
+  "rules/mihomo/rule-set/download.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/rule-set/download.mrs"
+  },
+  "rules/mihomo/RejectDesktop.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/RejectDesktop.mrs"
+  },
+  "rules/mihomo/RejectIP/sukka_reject_ip_contain_china.yaml": {
+    "behavior": "ipcidr",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/RejectIP/sukka_reject_ip_contain_china.mrs"
+  },
+  "rules/mihomo/sukka/domainset/apple_cdn.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/sukka/domainset/apple_cdn.mrs"
+  },
+  "rules/mihomo/sukka/domainset/cdn.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/sukka/domainset/cdn.mrs"
+  },
+  "rules/mihomo/sukka/domainset/clash_fake_ip_filter.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/sukka/domainset/clash_fake_ip_filter.mrs"
+  },
+  "rules/mihomo/sukka/domainset/download.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/sukka/domainset/download.mrs"
+  },
+  "rules/mihomo/sukka/domainset/game-download.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/sukka/domainset/game-download.mrs"
+  },
+  "rules/mihomo/sukka/domainset/icloud_private_relay.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/sukka/domainset/icloud_private_relay.mrs"
+  },
+  "rules/mihomo/sukka/domainset/reject.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/sukka/domainset/reject.mrs"
+  },
+  "rules/mihomo/sukka/domainset/reject_extra.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/sukka/domainset/reject_extra.mrs"
+  },
+  "rules/mihomo/sukka/domainset/reject_phishing.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/sukka/domainset/reject_phishing.mrs"
+  },
+  "rules/mihomo/sukka/domainset/reject_sukka.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null
+  },
+  "rules/mihomo/sukka/domainset/speedtest.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/sukka/domainset/speedtest.mrs"
+  },
+  "rules/mihomo/sukka/ip/ai.full.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null
+  },
+  "rules/mihomo/sukka/ip/ai.yaml": {
+    "behavior": "ipcidr",
+    "mrs_subset": true,
+    "binary": "rules/mihomo/sukka/ip/ai.mrs",
+    "complete": "rules/mihomo/sukka/ip/ai.full.yaml",
+    "compatibility": true,
+    "previous_behavior": "domain"
+  },
+  "rules/mihomo/sukka/ip/apple_services.full.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null
+  },
+  "rules/mihomo/sukka/ip/apple_services.yaml": {
+    "behavior": "ipcidr",
+    "mrs_subset": true,
+    "binary": "rules/mihomo/sukka/ip/apple_services.mrs",
+    "complete": "rules/mihomo/sukka/ip/apple_services.full.yaml",
+    "compatibility": true,
+    "previous_behavior": "domain"
+  },
+  "rules/mihomo/sukka/ip/cdn.yaml": {
+    "behavior": "ipcidr",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/sukka/ip/cdn.mrs",
+    "previous_behavior": "domain"
+  },
+  "rules/mihomo/sukka/ip/china_ip.yaml": {
+    "behavior": "ipcidr",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/sukka/ip/china_ip.mrs"
+  },
+  "rules/mihomo/sukka/ip/china_ip_ipv6.yaml": {
+    "behavior": "ipcidr",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/sukka/ip/china_ip_ipv6.mrs"
+  },
+  "rules/mihomo/sukka/ip/domestic.full.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null
+  },
+  "rules/mihomo/sukka/ip/domestic.yaml": {
+    "behavior": "ipcidr",
+    "mrs_subset": true,
+    "binary": "rules/mihomo/sukka/ip/domestic.mrs",
+    "complete": "rules/mihomo/sukka/ip/domestic.full.yaml",
+    "compatibility": true,
+    "previous_behavior": "domain"
+  },
+  "rules/mihomo/sukka/ip/download.full.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null
+  },
+  "rules/mihomo/sukka/ip/download.yaml": {
+    "behavior": "ipcidr",
+    "mrs_subset": true,
+    "binary": "rules/mihomo/sukka/ip/download.mrs",
+    "complete": "rules/mihomo/sukka/ip/download.full.yaml",
+    "compatibility": true,
+    "previous_behavior": "domain"
+  },
+  "rules/mihomo/sukka/ip/lan.yaml": {
+    "behavior": "ipcidr",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/sukka/ip/lan.mrs",
+    "previous_behavior": "domain"
+  },
+  "rules/mihomo/sukka/ip/neteasemusic.full.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null
+  },
+  "rules/mihomo/sukka/ip/neteasemusic.yaml": {
+    "behavior": "ipcidr",
+    "mrs_subset": true,
+    "binary": "rules/mihomo/sukka/ip/neteasemusic.mrs",
+    "complete": "rules/mihomo/sukka/ip/neteasemusic.full.yaml",
+    "compatibility": true,
+    "previous_behavior": "domain"
+  },
+  "rules/mihomo/sukka/ip/reject.full.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null
+  },
+  "rules/mihomo/sukka/ip/reject.yaml": {
+    "behavior": "ipcidr",
+    "mrs_subset": true,
+    "binary": "rules/mihomo/sukka/ip/reject.mrs",
+    "complete": "rules/mihomo/sukka/ip/reject.full.yaml",
+    "compatibility": true,
+    "previous_behavior": "domain"
+  },
+  "rules/mihomo/sukka/ip/stream.full.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null
+  },
+  "rules/mihomo/sukka/ip/stream.yaml": {
+    "behavior": "ipcidr",
+    "mrs_subset": true,
+    "binary": "rules/mihomo/sukka/ip/stream.mrs",
+    "complete": "rules/mihomo/sukka/ip/stream.full.yaml",
+    "compatibility": true,
+    "previous_behavior": "domain"
+  },
+  "rules/mihomo/sukka/ip/stream_biliintl.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null
+  },
+  "rules/mihomo/sukka/ip/stream_eu.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null,
+    "previous_behavior": "domain"
+  },
+  "rules/mihomo/sukka/ip/stream_hk.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null,
+    "previous_behavior": "domain"
+  },
+  "rules/mihomo/sukka/ip/stream_jp.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null,
+    "previous_behavior": "domain"
+  },
+  "rules/mihomo/sukka/ip/stream_kr.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null,
+    "previous_behavior": "domain"
+  },
+  "rules/mihomo/sukka/ip/stream_tw.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null,
+    "previous_behavior": "domain"
+  },
+  "rules/mihomo/sukka/ip/stream_us.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null,
+    "previous_behavior": "domain"
+  },
+  "rules/mihomo/sukka/ip/telegram.full.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null
+  },
+  "rules/mihomo/sukka/ip/telegram.yaml": {
+    "behavior": "ipcidr",
+    "mrs_subset": true,
+    "binary": "rules/mihomo/sukka/ip/telegram.mrs",
+    "complete": "rules/mihomo/sukka/ip/telegram.full.yaml",
+    "compatibility": true
+  },
+  "rules/mihomo/sukka/ip/telegram_asn.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null,
+    "previous_behavior": "domain"
+  },
+  "rules/mihomo/sukka/ip/teleproto.full.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null
+  },
+  "rules/mihomo/sukka/ip/teleproto.yaml": {
+    "behavior": "ipcidr",
+    "mrs_subset": true,
+    "binary": "rules/mihomo/sukka/ip/teleproto.mrs",
+    "complete": "rules/mihomo/sukka/ip/teleproto.full.yaml",
+    "compatibility": true,
+    "previous_behavior": "domain"
+  },
+  "rules/mihomo/sukka/non_ip/ai.full.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null
+  },
+  "rules/mihomo/sukka/non_ip/ai.yaml": {
+    "behavior": "domain",
+    "mrs_subset": true,
+    "binary": "rules/mihomo/sukka/non_ip/ai.mrs",
+    "complete": "rules/mihomo/sukka/non_ip/ai.full.yaml",
+    "compatibility": true
+  },
+  "rules/mihomo/sukka/non_ip/apple_cdn.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null
+  },
+  "rules/mihomo/sukka/non_ip/apple_cn.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/sukka/non_ip/apple_cn.mrs"
+  },
+  "rules/mihomo/sukka/non_ip/apple_intelligence.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/sukka/non_ip/apple_intelligence.mrs"
+  },
+  "rules/mihomo/sukka/non_ip/apple_services.full.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null
+  },
+  "rules/mihomo/sukka/non_ip/apple_services.yaml": {
+    "behavior": "domain",
+    "mrs_subset": true,
+    "binary": "rules/mihomo/sukka/non_ip/apple_services.mrs",
+    "complete": "rules/mihomo/sukka/non_ip/apple_services.full.yaml",
+    "compatibility": true
+  },
+  "rules/mihomo/sukka/non_ip/apple_services.ipcidr.yaml": {
+    "behavior": "ipcidr",
+    "mrs_subset": true,
+    "binary": "rules/mihomo/sukka/non_ip/apple_services.ipcidr.mrs"
+  },
+  "rules/mihomo/sukka/non_ip/cdn.full.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null
+  },
+  "rules/mihomo/sukka/non_ip/cdn.yaml": {
+    "behavior": "domain",
+    "mrs_subset": true,
+    "binary": "rules/mihomo/sukka/non_ip/cdn.mrs",
+    "complete": "rules/mihomo/sukka/non_ip/cdn.full.yaml",
+    "compatibility": true
+  },
+  "rules/mihomo/sukka/non_ip/cloudmounter.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null,
+    "previous_behavior": "domain"
+  },
+  "rules/mihomo/sukka/non_ip/direct.full.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null
+  },
+  "rules/mihomo/sukka/non_ip/direct.yaml": {
+    "behavior": "domain",
+    "mrs_subset": true,
+    "binary": "rules/mihomo/sukka/non_ip/direct.mrs",
+    "complete": "rules/mihomo/sukka/non_ip/direct.full.yaml",
+    "compatibility": true
+  },
+  "rules/mihomo/sukka/non_ip/domestic.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/sukka/non_ip/domestic.mrs"
+  },
+  "rules/mihomo/sukka/non_ip/domestic_cdn.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/sukka/non_ip/domestic_cdn.mrs"
+  },
+  "rules/mihomo/sukka/non_ip/download.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/sukka/non_ip/download.mrs"
+  },
+  "rules/mihomo/sukka/non_ip/gitlab.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/sukka/non_ip/gitlab.mrs"
+  },
+  "rules/mihomo/sukka/non_ip/global.full.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null
+  },
+  "rules/mihomo/sukka/non_ip/global.yaml": {
+    "behavior": "domain",
+    "mrs_subset": true,
+    "binary": "rules/mihomo/sukka/non_ip/global.mrs",
+    "complete": "rules/mihomo/sukka/non_ip/global.full.yaml",
+    "compatibility": true
+  },
+  "rules/mihomo/sukka/non_ip/global_plus.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null
+  },
+  "rules/mihomo/sukka/non_ip/lan.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/sukka/non_ip/lan.mrs"
+  },
+  "rules/mihomo/sukka/non_ip/microsoft.full.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null
+  },
+  "rules/mihomo/sukka/non_ip/microsoft.yaml": {
+    "behavior": "domain",
+    "mrs_subset": true,
+    "binary": "rules/mihomo/sukka/non_ip/microsoft.mrs",
+    "complete": "rules/mihomo/sukka/non_ip/microsoft.full.yaml",
+    "compatibility": true
+  },
+  "rules/mihomo/sukka/non_ip/microsoft_cdn.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/sukka/non_ip/microsoft_cdn.mrs"
+  },
+  "rules/mihomo/sukka/non_ip/my_direct.full.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null
+  },
+  "rules/mihomo/sukka/non_ip/my_direct.yaml": {
+    "behavior": "domain",
+    "mrs_subset": true,
+    "binary": "rules/mihomo/sukka/non_ip/my_direct.mrs",
+    "complete": "rules/mihomo/sukka/non_ip/my_direct.full.yaml",
+    "compatibility": true
+  },
+  "rules/mihomo/sukka/non_ip/my_git.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/sukka/non_ip/my_git.mrs"
+  },
+  "rules/mihomo/sukka/non_ip/my_plus.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/sukka/non_ip/my_plus.mrs"
+  },
+  "rules/mihomo/sukka/non_ip/my_proxy.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/sukka/non_ip/my_proxy.mrs"
+  },
+  "rules/mihomo/sukka/non_ip/my_reject.full.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null
+  },
+  "rules/mihomo/sukka/non_ip/my_reject.yaml": {
+    "behavior": "domain",
+    "mrs_subset": true,
+    "binary": "rules/mihomo/sukka/non_ip/my_reject.mrs",
+    "complete": "rules/mihomo/sukka/non_ip/my_reject.full.yaml",
+    "compatibility": true
+  },
+  "rules/mihomo/sukka/non_ip/my_tw.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/sukka/non_ip/my_tw.mrs"
+  },
+  "rules/mihomo/sukka/non_ip/my_us.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/sukka/non_ip/my_us.mrs"
+  },
+  "rules/mihomo/sukka/non_ip/neteasemusic.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/sukka/non_ip/neteasemusic.mrs"
+  },
+  "rules/mihomo/sukka/non_ip/reject-drop.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/sukka/non_ip/reject-drop.mrs"
+  },
+  "rules/mihomo/sukka/non_ip/reject-no-drop.full.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null
+  },
+  "rules/mihomo/sukka/non_ip/reject-no-drop.yaml": {
+    "behavior": "domain",
+    "mrs_subset": true,
+    "binary": "rules/mihomo/sukka/non_ip/reject-no-drop.mrs",
+    "complete": "rules/mihomo/sukka/non_ip/reject-no-drop.full.yaml",
+    "compatibility": true
+  },
+  "rules/mihomo/sukka/non_ip/reject-url-regex.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null,
+    "previous_behavior": "domain"
+  },
+  "rules/mihomo/sukka/non_ip/reject.full.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null
+  },
+  "rules/mihomo/sukka/non_ip/reject.yaml": {
+    "behavior": "domain",
+    "mrs_subset": true,
+    "binary": "rules/mihomo/sukka/non_ip/reject.mrs",
+    "complete": "rules/mihomo/sukka/non_ip/reject.full.yaml",
+    "compatibility": true
+  },
+  "rules/mihomo/sukka/non_ip/reject.ipcidr.yaml": {
+    "behavior": "ipcidr",
+    "mrs_subset": true,
+    "binary": "rules/mihomo/sukka/non_ip/reject.ipcidr.mrs"
+  },
+  "rules/mihomo/sukka/non_ip/sogouinput.full.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null
+  },
+  "rules/mihomo/sukka/non_ip/sogouinput.yaml": {
+    "behavior": "domain",
+    "mrs_subset": true,
+    "binary": "rules/mihomo/sukka/non_ip/sogouinput.mrs",
+    "complete": "rules/mihomo/sukka/non_ip/sogouinput.full.yaml",
+    "compatibility": true
+  },
+  "rules/mihomo/sukka/non_ip/stream.full.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null
+  },
+  "rules/mihomo/sukka/non_ip/stream.yaml": {
+    "behavior": "domain",
+    "mrs_subset": true,
+    "binary": "rules/mihomo/sukka/non_ip/stream.mrs",
+    "complete": "rules/mihomo/sukka/non_ip/stream.full.yaml",
+    "compatibility": true
+  },
+  "rules/mihomo/sukka/non_ip/stream_biliintl.full.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null
+  },
+  "rules/mihomo/sukka/non_ip/stream_biliintl.yaml": {
+    "behavior": "domain",
+    "mrs_subset": true,
+    "binary": "rules/mihomo/sukka/non_ip/stream_biliintl.mrs",
+    "complete": "rules/mihomo/sukka/non_ip/stream_biliintl.full.yaml",
+    "compatibility": true
+  },
+  "rules/mihomo/sukka/non_ip/stream_eu.full.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null
+  },
+  "rules/mihomo/sukka/non_ip/stream_eu.yaml": {
+    "behavior": "domain",
+    "mrs_subset": true,
+    "binary": "rules/mihomo/sukka/non_ip/stream_eu.mrs",
+    "complete": "rules/mihomo/sukka/non_ip/stream_eu.full.yaml",
+    "compatibility": true
+  },
+  "rules/mihomo/sukka/non_ip/stream_hk.full.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null
+  },
+  "rules/mihomo/sukka/non_ip/stream_hk.yaml": {
+    "behavior": "domain",
+    "mrs_subset": true,
+    "binary": "rules/mihomo/sukka/non_ip/stream_hk.mrs",
+    "complete": "rules/mihomo/sukka/non_ip/stream_hk.full.yaml",
+    "compatibility": true
+  },
+  "rules/mihomo/sukka/non_ip/stream_jp.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/sukka/non_ip/stream_jp.mrs"
+  },
+  "rules/mihomo/sukka/non_ip/stream_kr.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/sukka/non_ip/stream_kr.mrs"
+  },
+  "rules/mihomo/sukka/non_ip/stream_tw.full.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null
+  },
+  "rules/mihomo/sukka/non_ip/stream_tw.yaml": {
+    "behavior": "domain",
+    "mrs_subset": true,
+    "binary": "rules/mihomo/sukka/non_ip/stream_tw.mrs",
+    "complete": "rules/mihomo/sukka/non_ip/stream_tw.full.yaml",
+    "compatibility": true
+  },
+  "rules/mihomo/sukka/non_ip/stream_us.full.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null
+  },
+  "rules/mihomo/sukka/non_ip/stream_us.yaml": {
+    "behavior": "domain",
+    "mrs_subset": true,
+    "binary": "rules/mihomo/sukka/non_ip/stream_us.mrs",
+    "complete": "rules/mihomo/sukka/non_ip/stream_us.full.yaml",
+    "compatibility": true
+  },
+  "rules/mihomo/sukka/non_ip/telegram.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/sukka/non_ip/telegram.mrs"
+  },
+  "rules/mihomo/connectivity_check.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/connectivity_check.mrs",
+    "alias_of": "rules/mihomo/lite/connectivity_check.yaml"
+  }
+}

@@ -2,9 +2,7 @@
   "version": 2,
   "rules": [
     {
-      "domain": ["7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"],
       "domain_suffix": [
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
         "me.com",
         "apple.co",
         "apple.com",
@@ -22,7 +20,9 @@
         "organicfruitapps.com",
         "push-apple.com.akadns.net"
       ],
-      "ip_cidr": ["17.0.0.0/8"]
+      "ip_cidr": [
+        "17.0.0.0/8"
+      ]
     }
   ]
 }

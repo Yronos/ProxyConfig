@@ -2,10 +2,6 @@
   "version": 2,
   "rules": [
     {
-      "domain": [
-        "youtube.googleapis.com",
-        "youtubei.googleapis.com"
-      ],
       "domain_suffix": [
         "googlevideo.com",
         "gvt1.com",
@@ -20,6 +16,12 @@
         "youtubekids.com",
         "youtubemobilesupport.com",
         "yt.be"
+      ]
+    },
+    {
+      "domain": [
+        "youtube.googleapis.com",
+        "youtubei.googleapis.com"
       ]
     }
   ]

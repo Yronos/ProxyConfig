@@ -1,58 +1,45 @@
-# 不支持的规则 (10):
-# - DOMAIN-KEYWORD: bahoom (keyword matching not supported in payload)
-# - DOMAIN-KEYWORD: -flv.meituan.net (keyword matching not supported in payload)
-# - DOMAIN-KEYWORD: -live.meituan.net (keyword matching not supported in payload)
-# - DOMAIN-KEYWORD: -fin.meituan.com (keyword matching not supported in payload)
-# - PROCESS-NAME: Tencent Lemon
-# - PROCESS-NAME: LemonMonitor
-# - PROCESS-NAME: LemonDaemon
-# - PROCESS-NAME: LemonAgent
-# - PROCESS-NAME: LemonService
-# - DST-PORT: 7680
-
 payload:
-  - '7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe'
-  - '+.pipi.cn'
-  - '+.ule.com'
-  - '+.adobe.io'
-  - '+.jr.mi.com'
-  - '+.cool3c.com'
-  - '+.ulecdn.com'
-  - 'ad.12306.cn'
-  - '+.tongdun.net'
-  - '+.look.163.com'
-  - '+.adobestats.io'
-  - '+.lmk.mipay.com'
-  - '+.mall.10010.cn'
-  - 'push.12306.cn'
-  - '+.api.miwifi.com'
-  - 'epay.10010.com'
-  - '+.httpizza.ele.me'
-  - '+.mibi.xiaomi.com'
-  - '+.microfin.ele.me'
-  - 'daisydiskapp.com'
-  - '+.game.meituan.com'
-  - '+.xiaomimobile.com'
-  - '+.easytomessage.com'
-  - '+.hybrid.xiaomi.com'
-  - '+.logan.sankuai.com'
-  - '+.mtvod.meituan.net'
-  - '+.unicompayment.com'
-  - '+.video.goofish.com'
-  - '+.0.0.198.in-addr.arpa'
-  - '+.contents.meituan.com'
-  - 'fyb-2.cdn.bcebos.com'
-  - '+.genuine.autodesk.com'
-  - 'mpush-api.aliyun.com'
-  - '+.jr.airstarfinance.net'
-  - '+.mtvod-ali.meituan.net'
-  - '+.newbuy.chinaunicom.cn'
-  - 'app-download.fliggy.com'
-  - '+.expenses-fe.meituan.com'
-  - 'userlocation.googleapis.com'
-  - 'loan-supermarket.faas.ele.me'
-  - 'userlocations.googleapis.com'
-  - 'locationhistory-pa.googleapis.com'
-  - '+.video-zb.cloudvideocdn.taobao.com'
-  - 'locationhistoryaggregates-pa.googleapis.com'
-  - 'locationhistoryplacedetails-pa.googleapis.com'
+  - "+.pipi.cn"
+  - "+.ule.com"
+  - "+.adobe.io"
+  - "+.jr.mi.com"
+  - "+.cool3c.com"
+  - "+.ulecdn.com"
+  - "ad.12306.cn"
+  - "+.tongdun.net"
+  - "+.look.163.com"
+  - "+.adobestats.io"
+  - "+.lmk.mipay.com"
+  - "+.mall.10010.cn"
+  - "push.12306.cn"
+  - "+.api.miwifi.com"
+  - "epay.10010.com"
+  - "+.httpizza.ele.me"
+  - "+.mibi.xiaomi.com"
+  - "+.microfin.ele.me"
+  - "daisydiskapp.com"
+  - "+.game.meituan.com"
+  - "+.xiaomimobile.com"
+  - "+.easytomessage.com"
+  - "+.hybrid.xiaomi.com"
+  - "+.logan.sankuai.com"
+  - "+.mtvod.meituan.net"
+  - "+.unicompayment.com"
+  - "+.video.goofish.com"
+  - "+.0.0.198.in-addr.arpa"
+  - "+.contents.meituan.com"
+  - "fyb-2.cdn.bcebos.com"
+  - "+.genuine.autodesk.com"
+  - "mpush-api.aliyun.com"
+  - "+.jr.airstarfinance.net"
+  - "+.mtvod-ali.meituan.net"
+  - "+.newbuy.chinaunicom.cn"
+  - "app-download.fliggy.com"
+  - "+.expenses-fe.meituan.com"
+  - "userlocation.googleapis.com"
+  - "loan-supermarket.faas.ele.me"
+  - "userlocations.googleapis.com"
+  - "locationhistory-pa.googleapis.com"
+  - "+.video-zb.cloudvideocdn.taobao.com"
+  - "locationhistoryaggregates-pa.googleapis.com"
+  - "locationhistoryplacedetails-pa.googleapis.com"

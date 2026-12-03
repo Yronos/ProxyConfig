@@ -1,29 +1,17 @@
-# 不支持的规则 (8):
-# - PROCESS-NAME: com.apple.geod
-# - PROCESS-NAME: mapspushd
-# - PROCESS-NAME: com.apple.Maps
-# - PROCESS-NAME: apsd
-# - PROCESS-NAME: fmfd
-# - PROCESS-NAME: findmydevice-user-agent
-# - PROCESS-NAME: CoreLocationAgent
-# - PROCESS-NAME: WeatherWidget
-
 payload:
-  - '7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe'
-  - '+.me.com'
-  - '+.apple.co'
-  - '+.apple.com'
-  - '+.appsto.re'
-  - '+.apple.news'
-  - '+.icloud.com'
-  - '+.itunes.com'
-  - '+.aaplimg.com'
-  - '+.appstore.com'
-  - '+.apple-dns.net'
-  - '+.cdn-apple.com'
-  - '+.apple-mapkit.com'
-  - '+.apple-cloudkit.com'
-  - '+.icloud-content.com'
-  - '+.organicfruitapps.com'
-  - '+.push-apple.com.akadns.net'
-  - '17.0.0.0/8'
+  - "+.me.com"
+  - "+.apple.co"
+  - "+.apple.com"
+  - "+.appsto.re"
+  - "+.apple.news"
+  - "+.icloud.com"
+  - "+.itunes.com"
+  - "+.aaplimg.com"
+  - "+.appstore.com"
+  - "+.apple-dns.net"
+  - "+.cdn-apple.com"
+  - "+.apple-mapkit.com"
+  - "+.apple-cloudkit.com"
+  - "+.icloud-content.com"
+  - "+.organicfruitapps.com"
+  - "+.push-apple.com.akadns.net"

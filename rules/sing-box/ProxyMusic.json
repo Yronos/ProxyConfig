@@ -2,6 +2,24 @@
   "version": 2,
   "rules": [
     {
+      "domain_suffix": [
+        "qobuz.com",
+        "static-qobuz.com",
+        "tidal-cms.s3.amazonaws.com",
+        "tidal.com",
+        "tidalhifi.com",
+        "wimpmusic.com",
+        "deezer.com",
+        "dzcdn.net",
+        "beatport.com",
+        "beatsource.com",
+        "discogs.com",
+        "metabrainz.org",
+        "listenbrainz.org",
+        "utatime.com"
+      ]
+    },
+    {
       "domain": [
         "s.go-mpulse.net",
         "qobuz-qobuz-prod.web.arc-cdn.net",
@@ -31,22 +49,6 @@
         "www.stlyrics.com",
         "api.lyrics.ovh",
         "www.letras.mus.br"
-      ],
-      "domain_suffix": [
-        "qobuz.com",
-        "static-qobuz.com",
-        "tidal-cms.s3.amazonaws.com",
-        "tidal.com",
-        "tidalhifi.com",
-        "wimpmusic.com",
-        "deezer.com",
-        "dzcdn.net",
-        "beatport.com",
-        "beatsource.com",
-        "discogs.com",
-        "metabrainz.org",
-        "listenbrainz.org",
-        "utatime.com"
       ]
     }
   ]

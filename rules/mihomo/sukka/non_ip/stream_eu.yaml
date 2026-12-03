@@ -1,12 +1,7 @@
-# 不支持的规则 (2):
-# - DOMAIN-KEYWORD: bbcfmt (keyword matching not supported in payload)
-# - DOMAIN-KEYWORD: uk-live (keyword matching not supported in payload)
-
 payload:
-  - '7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe'
-  - '+.itv.com'
-  - '+.bbc.co.uk'
-  - '+.bbci.co.uk'
-  - 'bbc.mp-pxcdn.com'
-  - '+.tvlicensing.co.uk'
-  - 'itvpnpmobile-a.akamaihd.net'
+  - "+.itv.com"
+  - "+.bbc.co.uk"
+  - "+.bbci.co.uk"
+  - "bbc.mp-pxcdn.com"
+  - "+.tvlicensing.co.uk"
+  - "itvpnpmobile-a.akamaihd.net"
