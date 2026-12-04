@@ -38,9 +38,9 @@ def main():
                 raise AssertionError(f'CIDR {operation}: {actual}')
             print(f'[example] CIDR {operation}: {expected}')
     with redirect_stdout(io.StringIO()):
-        if build(['--config', str(GENERAL / 'examples/pipeline.json'), '--offline']):
+        if build(['--config', str(GENERAL / 'examples/pipeline.yaml'), '--offline']):
             raise AssertionError('复制配方示例失败')
-        if build(['--config', str(GENERAL / 'examples/file-filtering/pipeline.json'), '--offline']):
+        if build(['--config', str(GENERAL / 'examples/file-filtering/pipeline.yaml'), '--offline']):
             raise AssertionError('完整文件过滤示例失败')
     expected = json.loads((GENERAL / 'examples/file-filtering/expected.json').read_text(encoding='utf-8'))
     for ident, lines in expected.items():

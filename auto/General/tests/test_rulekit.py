@@ -165,7 +165,7 @@ class PipelineTest(unittest.TestCase):
             Builder.compile_one(([sys.executable, '-c', 'raise SystemExit(7)'], self.root/'bad.srs', {'path':'bad.json'}))
 
     def test_repository_configuration(self):
-        config = load(GENERAL / 'config/pipeline.json')
+        config = load(GENERAL / 'config/pipeline.yaml')
         order = plan(config)
         self.assertLess(order.index('google'), order.index('global'))
         self.assertLess(order.index('regional-surge-amazon'), order.index('amazon'))

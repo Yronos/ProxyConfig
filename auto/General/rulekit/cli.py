@@ -4,14 +4,14 @@ import json
 from pathlib import Path
 import sys
 import subprocess
-from .config import load, plan
+from .config import load, plan, default_pipeline
 from .pipeline import Builder, output_transaction
 
 
 def main(argv=None):
     root = Path(__file__).resolve().parents[3]
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--config", type=Path, default=root / "auto/General/config/pipeline.json")
+    parser.add_argument("--config", type=Path, default=default_pipeline(root))
     parser.add_argument("--root", type=Path, default=root, help="本地输入的仓库根目录")
     parser.add_argument("--output", type=Path, help="隔离输出目录，默认 auto/General/.build/current")
     parser.add_argument("--profile", choices=["full", "local"], default="full", help="local 仅转换仓库现有文件；full 重建过滤任务")

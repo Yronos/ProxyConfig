@@ -1,0 +1,1357 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$comment": "由 tools/config_reference.py 生成；编辑字段定义后重新生成，不要手改。",
+  "title": "ProxyConfig Rulekit 单文件任务",
+  "description": "统一 YAML 任务的编辑器类型检查与中文字段提示；依赖、路径和条件必填仍由构建器校验。",
+  "$ref": "#/definitions/task",
+  "definitions": {
+    "task": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "\\S",
+          "description": "唯一任务名；sources.job 和 --jobs 引用此值。 默认：必填。"
+        },
+        "enabled": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "false 不参与默认构建；显式选择或被依赖时仍执行。 默认：true。"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/source"
+          },
+          "minItems": 1,
+          "description": "按顺序合并的输入；每项填写 path、url、job 之一。 默认：必填且非空。"
+        },
+        "references": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "$ref": "#/definitions/source"
+              }
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "参照文件；exact 删除相同行，covered 提取被覆盖项，uncovered 删除被覆盖项；CIDR 用于集合运算。 默认：[]。"
+        },
+        "output": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "可留空；填写则保存处理后的规则文本，含扩展名，相对隔离输出根。纯转换无需中间文件。 默认：不写 LIST/TXT。"
+        },
+        "filter": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/task_filter"
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "筛选、去重和改写选项；见 task_filter。留空仍执行精确去重。 默认：{}。"
+        },
+        "remove": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/remove"
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "只影响当前任务的规则/类型/覆盖删除，见 remove。 默认：{}。"
+        },
+        "add": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/add"
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "只影响当前任务的规则追加，见 add。 默认：{}。"
+        },
+        "convert": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/task_convert"
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "同一处理结果的客户端输出；留空不转换，见 task_convert。 默认：{}。"
+        },
+        "cidr": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/cidr"
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "可选 IP 集合运算，见 cidr；留空走普通规则筛选。 默认：{}。"
+        },
+        "regional": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/regional"
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "国家变体专用设置；留空不启用，与 cidr 互斥。 默认：{}。"
+        },
+        "description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "sources"
+      ]
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "url": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^https?://"
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "HTTP(S) 输入 URL；与 path、job 互斥。 默认：三选一。"
+        },
+        "path": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "仓库内路径；full 中若有任务生成该路径，自动引用本轮结果。 默认：三选一。"
+        },
+        "job": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "引用任务 ID，自动先执行依赖；不能构成环。 默认：三选一。"
+        },
+        "format": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S",
+              "enum": [
+                "rules",
+                "domainset",
+                "cidr",
+                "auto"
+              ]
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "rules / domainset / cidr / auto；job 结果已解析，不再次解析。 默认：rules。"
+        },
+        "allow_empty": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "允许文本解析后没有规则；不允许 HTTP 空响应或 HTML，也不绕过 CIDR 任务空集检查。 默认：false。"
+        },
+        "description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ]
+        }
+      },
+      "oneOf": [
+        {
+          "required": [
+            "path"
+          ],
+          "properties": {
+            "path": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "url": {
+              "enum": [
+                null,
+                ""
+              ]
+            },
+            "job": {
+              "enum": [
+                null,
+                ""
+              ]
+            }
+          }
+        },
+        {
+          "required": [
+            "url"
+          ],
+          "properties": {
+            "path": {
+              "enum": [
+                null,
+                ""
+              ]
+            },
+            "url": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "job": {
+              "enum": [
+                null,
+                ""
+              ]
+            }
+          }
+        },
+        {
+          "required": [
+            "job"
+          ],
+          "properties": {
+            "path": {
+              "enum": [
+                null,
+                ""
+              ]
+            },
+            "url": {
+              "enum": [
+                null,
+                ""
+              ]
+            },
+            "job": {
+              "type": "string",
+              "pattern": "\\S"
+            }
+          }
+        }
+      ]
+    },
+    "task_filter": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "preset": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "配置加载时引用 policies.yaml 策略，同名字段覆盖预设；预设不得递归引用。直接 Python API 须传展开后的策略。 默认：无。"
+        },
+        "mode": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S",
+              "enum": [
+                "exact",
+                "covered",
+                "uncovered",
+                "suffix_allow",
+                "suffix_deny",
+                "regional"
+              ]
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "exact 精确剔除参照；covered 只留覆盖项；uncovered 剔除覆盖项；suffix_allow/suffix_deny 按后缀；regional 区域策略。 默认：exact。"
+        },
+        "exact_match": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S",
+              "enum": [
+                "value",
+                "line"
+              ]
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "value 按规范化后的类型和值；line 按完整有效源行匹配，保留大小写、逗号空格、全部选项/策略字段差异。忽略首尾空白和注释。用于 references 的 exact 及 remove.rules。 默认：value。"
+        },
+        "preserve_source": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "任务 LIST 输出保留选中源行文本；不复制参照行。通常与 exact_match=line 同用。客户端转换仍用规范化规则；手动改写项使用新规则文本。 默认：false。"
+        },
+        "coverage": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "额外覆盖参照规则字符串，与 references 合并。 默认：[]。"
+        },
+        "coverage_scope": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S",
+              "enum": [
+                "domains",
+                "all"
+              ]
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "domains 保持旧域名覆盖语义；all 增加 IP 子网完整覆盖与其他类型精确规则匹配。IP 仅部分交叠不算完整覆盖；不推断两个正则/通配符表达式间的包含关系。 默认：domains。"
+        },
+        "suffixes": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "suffix_allow/suffix_deny 的后缀列表，按域名标签边界匹配。 默认：[]。"
+        },
+        "suffix_to_domain": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "将列表中值完全相等的 DOMAIN-SUFFIX 改为 DOMAIN。 默认：[]。"
+        },
+        "sort": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "最终按 render 文本排序；否则保留先出现的顺序。 默认：false。"
+        },
+        "merge_covered": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "可选覆盖合并：在最终去重后删除被现有 DOMAIN-SUFFIX 或更大 CIDR 完整覆盖的项。默认不合并；不创建更宽后缀、不合并关键词/正则、不跨选项或策略尾字段合并。 默认：false。"
+        },
+        "description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ]
+        }
+      }
+    },
+    "remove": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "coverage": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "删除被这些完整规则覆盖的源项。可与 rules/types 并用，不改变 references 的 mode。覆盖类型范围由 filter.coverage_scope 控制。 默认：[]。"
+        },
+        "types": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "本任务整类删除，类型不区分大小写并识别别名；* 删除所有类型。 默认：[]。"
+        },
+        "rules": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "精确删除的规则字符串；默认按类型和值，filter.exact_match=line 则区分全部字段与大小写。 默认：[]。"
+        },
+        "contains": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "渲染后的规则文本包含任意项则删除，不区分大小写；空白项忽略。 默认：[]。"
+        },
+        "markers": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "规则值的标记删除，匹配前小写并去 -_.；空白项忽略。 默认：[]。"
+        },
+        "description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ]
+        }
+      }
+    },
+    "add": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "rules": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "过滤和改写后追加，最终去重；类型删除对追加同样生效。 默认：[]。"
+        },
+        "overrides_exclude": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "false 使追加项接受普通排除判断；regional 和 suffix_to_domain 不对追加重新运行。 默认：true。"
+        },
+        "description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ]
+        }
+      }
+    },
+    "task_convert": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "outputs": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "mihomo": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "pattern": "\\S"
+                    },
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "const": ""
+                    }
+                  ]
+                },
+                "sing-box": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "pattern": "\\S"
+                    },
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "const": ""
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "mihomo/sing-box 到输出基础路径的映射，不带扩展名；某客户端留空则不生成该客户端。 默认：{}。"
+        },
+        "local": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "是否参与 --profile local；有 output 时读取仓库已存在的 output 快照，不重新筛选。无 output 时直接处理自身输入。完整处理请用 full。 默认：false。"
+        },
+        "filter": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/filter"
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "可选的转换阶段二次过滤，使用 filter 表的 API 字段；通常留空，日常增删统一写任务顶层 filter/remove/add。 默认：{}。"
+        },
+        "description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ]
+        }
+      }
+    },
+    "cidr": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "operation": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S",
+              "enum": [
+                "difference",
+                "intersection"
+              ]
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "difference 源减参照；intersection 求交集。可能拆分网段，须提供 references，需 Node.js。 默认：有非空 cidr 时必填。"
+        },
+        "split_ipv6": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "写出 output 时按 IPv4/IPv6 分成基础名.txt、基础名_ipv6.txt；false 写单个文件。 默认：true。"
+        },
+        "description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ]
+        }
+      }
+    },
+    "regional": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "preset": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "配置加载时引用 policies.yaml 策略，同名字段覆盖预设；预设不得递归引用。直接 Python API 须传展开后的策略。 默认：无。"
+        },
+        "threshold": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "regional 的不同区域域名数量阈值，至少 1；重复行不增加计数。 默认：5。"
+        },
+        "regional_tlds": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "区域顶级域名列表。 默认：regional 必填。"
+        },
+        "second_level_indicators": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "co、com 等二级域名标识。 默认：regional 必填。"
+        },
+        "special_purpose_cctlds": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "io 等不按普通区域变体剔除的后缀。 默认：regional 必填。"
+        },
+        "generic_tlds": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "com 等通用后缀。 默认：regional 必填。"
+        },
+        "description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ]
+        }
+      }
+    },
+    "filter": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "preset": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "配置加载时引用 policies.yaml 策略，同名字段覆盖预设；预设不得递归引用。直接 Python API 须传展开后的策略。 默认：无。"
+        },
+        "mode": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S",
+              "enum": [
+                "exact",
+                "covered",
+                "uncovered",
+                "suffix_allow",
+                "suffix_deny",
+                "regional"
+              ]
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "exact 精确剔除参照；covered 只留覆盖项；uncovered 剔除覆盖项；suffix_allow/suffix_deny 按后缀；regional 区域策略。 默认：exact。"
+        },
+        "sort": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "最终按 render 文本排序；否则保留先出现的顺序。 默认：false。"
+        },
+        "merge_covered": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "可选覆盖合并：在最终去重后删除被现有 DOMAIN-SUFFIX 或更大 CIDR 完整覆盖的项。默认不合并；不创建更宽后缀、不合并关键词/正则、不跨选项或策略尾字段合并。 默认：false。"
+        },
+        "exact_match": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S",
+              "enum": [
+                "value",
+                "line"
+              ]
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "value 按规范化后的类型和值；line 按完整有效源行匹配，保留大小写、逗号空格、全部选项/策略字段差异。忽略首尾空白和注释。用于 references 的 exact 及 remove.rules。 默认：value。"
+        },
+        "preserve_source": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "任务 LIST 输出保留选中源行文本；不复制参照行。通常与 exact_match=line 同用。客户端转换仍用规范化规则；手动改写项使用新规则文本。 默认：false。"
+        },
+        "coverage": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "额外覆盖参照规则字符串，与 references 合并。 默认：[]。"
+        },
+        "coverage_scope": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S",
+              "enum": [
+                "domains",
+                "all"
+              ]
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "domains 保持旧域名覆盖语义；all 增加 IP 子网完整覆盖与其他类型精确规则匹配。IP 仅部分交叠不算完整覆盖；不推断两个正则/通配符表达式间的包含关系。 默认：domains。"
+        },
+        "suffixes": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "suffix_allow/suffix_deny 的后缀列表，按域名标签边界匹配。 默认：[]。"
+        },
+        "suffix_to_domain": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "将列表中值完全相等的 DOMAIN-SUFFIX 改为 DOMAIN。 默认：[]。"
+        },
+        "threshold": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "regional 的不同区域域名数量阈值，至少 1；重复行不增加计数。 默认：5。"
+        },
+        "regional_tlds": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "区域顶级域名列表。 默认：regional 必填。"
+        },
+        "second_level_indicators": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "co、com 等二级域名标识。 默认：regional 必填。"
+        },
+        "special_purpose_cctlds": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "io 等不按普通区域变体剔除的后缀。 默认：regional 必填。"
+        },
+        "generic_tlds": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "com 等通用后缀。 默认：regional 必填。"
+        },
+        "drop_types": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "内联/API 过滤的类型删除；YAML 任务使用 remove.types。支持 *。 默认：[]。"
+        },
+        "remove": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "内联完整规则删除；YAML 任务使用 remove.rules。默认按类型和值；exact_match=line 按完整有效行。 默认：[]。"
+        },
+        "remove_coverage": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "内联覆盖删除，独立于 mode；YAML 任务使用 remove.coverage。例如 DOMAIN-SUFFIX,cn 仅删除真实 cn 后缀域名规则。 默认：[]。"
+        },
+        "remove_contains": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "内联不区分大小写的包含删除；YAML 任务使用 remove.contains。 默认：[]。"
+        },
+        "remove_markers": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "内联标记删除；匹配前小写并去 -_.，YAML 任务使用 remove.markers。 默认：[]。"
+        },
+        "remove_keys": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "minItems": 2,
+                "maxItems": 2,
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "兼容 [类型, 值] 二元数组的删除键；建议使用 remove。 默认：[]。"
+        },
+        "add": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "内联追加规则；YAML 任务使用 add.rules。 默认：[]。"
+        },
+        "add_overrides_exclude": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ],
+          "description": "内联追加可覆盖普通排除；永远不能覆盖类型删除。YAML 任务使用 add.overrides_exclude。 默认：true。"
+        },
+        "description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            },
+            {
+              "const": ""
+            }
+          ]
+        }
+      }
+    }
+  }
+}

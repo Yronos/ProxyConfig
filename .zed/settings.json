@@ -1,0 +1,23 @@
+{
+  "lsp": {
+    "yaml-language-server": {
+      "settings": {
+        "yaml": {
+          "schemas": {
+            "./auto/General/schemas/task.schema.json": [
+              "**/auto/General/config/tasks/**/*.yaml",
+              "**/auto/General/config/tasks/**/*.yml",
+              "**/auto/General/config/regional/**/*.yaml",
+              "**/auto/General/config/regional/**/*.yml",
+              "**/auto/General/examples/tasks/**/*.yaml",
+              "**/auto/General/examples/tasks/**/*.yml",
+              "**/auto/General/examples/file-filtering/tasks/**/*.yaml",
+              "**/auto/General/examples/file-filtering/tasks/**/*.yml",
+              "**/auto/General/examples/task-template.yaml"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

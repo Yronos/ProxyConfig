@@ -10,6 +10,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+import yaml
 
 GENERAL = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(GENERAL))
@@ -140,6 +141,32 @@ class PublisherTest(unittest.TestCase):
         manifest = json.loads((self.root/MANIFEST).read_text())
         self.assertNotIn('rules/input.list', manifest['files'])
         self.assertIn('rules/example.list', manifest['files'])
+
+    def test_publisher_reads_default_yaml_tasks_and_rejects_changed_task(self):
+        pipeline = self.root / 'auto/General/config/pipeline.yaml'
+        config = {key: value for key, value in self.config.items() if key != 'jobs'}
+        config.update(version=3, task_dirs=['tasks'])
+        pipeline.write_text(yaml.safe_dump(config), encoding='utf-8')
+        task_file = pipeline.parent / 'tasks/example.yaml'
+        task_file.parent.mkdir()
+        task = {'id': 'example', 'sources': [{'path': 'rules/input.list'}],
+                'output': 'rules/example.list', 'remove': None,
+                'convert': {'outputs': {'mihomo': 'rules/mihomo/example', 'sing-box': None}}}
+        task_file.write_text(yaml.safe_dump(task), encoding='utf-8')
+        # 保留旧 JSON，以确认发布器优先读取默认 YAML 及其任务文件。
+        git(self.root, 'add', '.')
+        git(self.root, '-c', 'user.name=Test', '-c', 'user.email=test@example.invalid', 'commit', '-m', 'yaml tasks')
+        self.commit = git(self.root, 'rev-parse', 'HEAD')
+        self.report['provenance']['source_commit'] = self.commit
+        self.report['config_sha256'] = hashlib.sha256(json.dumps(load(pipeline), sort_keys=True).encode()).hexdigest()
+        self.save_report()
+        changed, deleted = publication_plan(self.bundle, self.root, self.commit)
+        self.assertIn('rules/example.list', changed)
+        self.assertEqual(deleted, [])
+        task['remove'] = {'rules': ['DOMAIN,example.com']}
+        task_file.write_text(yaml.safe_dump(task), encoding='utf-8')
+        with self.assertRaisesRegex(ValueError, '构建配置与发布配置不同'):
+            publication_plan(self.bundle, self.root, self.commit)
 
     def test_hash_mismatch_is_rejected_before_any_writes(self):
         self.write(self.bundle, 'rules/example.list', b'corrupt')

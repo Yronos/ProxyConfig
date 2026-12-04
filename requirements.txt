@@ -1,2 +1,2 @@
-# Anywhere runtime; Rules v2 uses the Python standard library.
+# Anywhere runtime; Rules v2 YAML dependency is declared separately in auto/General/requirements.txt.
 PyYAML>=6.0

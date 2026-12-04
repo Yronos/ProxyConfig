@@ -1,3 +1,5 @@
+> 此页记录上一轮公共引擎重构。后续单文件 YAML 配置迁移的结果与上线状态另见 [YAML_MIGRATION](YAML_MIGRATION.md)。
+
 # 本次完善的验证记录
 
 验证日期：2026-12-04。下文记录上线前的本地对照验证；随后本版本已完成 GitHub 正式构建、发布及分支清理，实际提交和运行记录见 [DEPLOYMENT.md](../DEPLOYMENT.md)。

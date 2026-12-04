@@ -1,0 +1,8 @@
+# 全局构建设置；日常新增/修改任务只编辑 tasks/*.yaml。
+version: 3
+output_root: auto/General/.build/file-filtering
+cache_dir: auto/General/.cache/sources
+targets: []
+unsupported: error
+task_dirs:
+- tasks

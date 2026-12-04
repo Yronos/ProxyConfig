@@ -1,0 +1,15 @@
+# 编译器官方来源；每轮解析最新正式版并记录锁文件，不在这里固定版本。
+
+# mihomo：编译 MRS。
+mihomo:
+  # 官方 GitHub owner/repo；当前配置为 MetaCubeX/mihomo 和 SagerNet/sing-box。 默认：必填。
+  repository: MetaCubeX/mihomo
+  # 每轮解析最新正式版，不接受固定 version 或预发布版本。 默认：必填：latest-stable。
+  channel: latest-stable
+
+# sing-box：编译 SRS。
+sing-box:
+  # 官方 GitHub owner/repo；当前配置为 MetaCubeX/mihomo 和 SagerNet/sing-box。 默认：必填。
+  repository: SagerNet/sing-box
+  # 每轮解析最新正式版，不接受固定 version 或预发布版本。 默认：必填：latest-stable。
+  channel: latest-stable

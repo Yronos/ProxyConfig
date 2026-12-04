@@ -1,0 +1,11 @@
+# 全局构建设置；日常新增/修改任务只编辑 tasks/*.yaml。
+version: 3
+description: 可独立离线运行的新增应用示例，不会被默认流水线扫描。
+output_root: auto/General/.build/example
+cache_dir: auto/General/.cache/sources
+targets:
+- mihomo
+- sing-box
+unsupported: error
+task_dirs:
+- tasks

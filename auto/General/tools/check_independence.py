@@ -13,7 +13,7 @@ from rulekit.config import load
 
 
 def main():
-    config = load(GENERAL / 'config/pipeline.json')
+    config = load(GENERAL / 'config/pipeline.yaml')
     with tempfile.TemporaryDirectory(prefix='rulekit-independent-') as temporary:
         isolated = Path(temporary)
         # 明确白名单复制活动实现，测试目录本身没有任何 legacy 目录。
@@ -22,6 +22,14 @@ def main():
         shutil.copy2(ROOT / 'auto/build.py', isolated / 'auto/build.py')
         paths = {item['source']['path'] for item in config['conversions']
                  if item.get('local', True) and 'path' in item['source']}
+        for conversion in config['conversions']:
+            if not conversion.get('local', True):
+                continue
+            if conversion.get('local_source', {}).get('path'):
+                paths.add(conversion['local_source']['path'])
+            elif conversion['source'].get('job'):
+                job = config['jobs'][conversion['source']['job']]
+                paths.update(source['path'] for source in job['sources'] + job.get('references', []) if 'path' in source)
         for item in config.get('manual', []):
             paths.update(path.relative_to(ROOT).as_posix() for path in ROOT.glob(item['glob']))
         for relative in paths:

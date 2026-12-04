@@ -94,6 +94,11 @@ class Builder:
             if ident not in self.results:
                 raise ValueError(f"依赖尚未构建: {ident}")
             return self.results[ident]
+        if not use_jobs and source.get("job"):
+            dependency = self.config["jobs"].get(source["job"])
+            if not dependency or not dependency.get("output"):
+                raise ValueError(f"local 需要依赖任务 {source['job']} 的已有 output；请改用 full")
+            source = {"path": dependency["output"], "format": "cidr" if dependency.get("kind") == "cidr" else "rules"}
         location = source.get("path") or source.get("url")
         fmt = source.get("format", "rules")
         key = (location, fmt)
@@ -170,9 +175,9 @@ class Builder:
         if task is not None:
             self.compile_tasks.append(task)
 
-    def run_job(self, job):
-        rules = [r for source in job["sources"] for r in self.read(source)]
-        references = [r for source in job.get("references", []) for r in self.read(source)]
+    def run_job(self, job, *, use_jobs=True, write_output=True):
+        rules = [r for source in job["sources"] for r in self.read(source, use_jobs=use_jobs)]
+        references = [r for source in job.get("references", []) for r in self.read(source, use_jobs=use_jobs)]
         key = digest({"code": self.code["filter"], "rules": rule_data(rules, original=True), "references": rule_data(references, original=True),
                       "policy": job.get("filter", {}), "kind": job.get("kind", "rules"), "operation": job.get("operation")})
         cached = self.cache.get("filter", key)
@@ -197,7 +202,9 @@ class Builder:
         stats["types"] = dict(sorted(Counter(r.kind for r in output).items()))
         self.results[job["id"]] = output
         self.report["jobs"][job["id"]] = stats
-        if job.get("kind") == "cidr":
+        if not job.get("output") or not write_output:
+            pass
+        elif job.get("kind") == "cidr":
             if job.get("split_ipv6", True):
                 for version, suffix in [("IP-CIDR", ".txt"), ("IP-CIDR6", "_ipv6.txt")]:
                     path = str(Path(job["output"]).with_suffix("")) + suffix
@@ -271,12 +278,20 @@ class Builder:
                 continue
             if profile == "full" and ident and ident not in order:
                 continue
-            rules = self.read(source, use_jobs=profile == "full")
+            if profile == "local" and ident and not self.config["jobs"][ident].get("enabled", True):
+                continue
+            if profile == "local" and ident and not conversion.get("local_source") and not self.config["jobs"][ident].get("output"):
+                if ident not in self.results:
+                    self.run_job(self.config["jobs"][ident], use_jobs=False, write_output=False)
+                rules = self.results[ident]
+            else:
+                local_source = conversion.get("local_source", source) if profile == "local" else source
+                rules = self.read(local_source, use_jobs=profile == "full")
             if conversion.get("filter"):
                 rules, _ = apply(rules, conversion["filter"])
             self.convert(rules, conversion["outputs"])
             for app in conversion["outputs"]:
-                source_output = self.config["jobs"][ident]["output"] if ident else source.get("path")
+                source_output = self.config["jobs"][ident].get("output") if ident else source.get("path")
                 converted.add((source_output, app))
         if profile == "full":
             for ident in order:

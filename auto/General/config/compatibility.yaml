@@ -1,0 +1,138 @@
+# 既有订阅兼容设置；新增普通任务无需复制此文件。修改前核对客户端 provider behavior 和已有订阅。
+description: 既有 YAML/MRS 的行为来自改写前文件；含额外类型时完整输出使用 .full.yaml。
+
+# 输出基础路径到旧 provider behavior 的映射；额外规则保存在 .full.yaml。
+mihomo:
+  rules/mihomo/Bahamut: domain
+  rules/mihomo/Biliintl: domain
+  rules/mihomo/cf_preferred: domain
+  rules/mihomo/connectivity_check: domain
+  rules/mihomo/DirectSupplements: domain
+  rules/mihomo/ForceDirect: domain
+  rules/mihomo/lite/AI: domain
+  rules/mihomo/lite/Amazon: domain
+  rules/mihomo/lite/Bilibili: domain
+  rules/mihomo/lite/CDN: domain
+  rules/mihomo/lite/Cloudflare: domain
+  rules/mihomo/lite/connectivity_check: domain
+  rules/mihomo/lite/Discord: domain
+  rules/mihomo/lite/Domestic: domain
+  rules/mihomo/lite/GitHub: domain
+  rules/mihomo/lite/Global: domain
+  rules/mihomo/lite/Google: domain
+  rules/mihomo/lite/Lan: domain
+  rules/mihomo/lite/Meta: domain
+  rules/mihomo/lite/Microsoft: domain
+  rules/mihomo/lite/Reddit: domain
+  rules/mihomo/lite/reject: domain
+  rules/mihomo/lite/Streaming: domain
+  rules/mihomo/lite/Twitter: domain
+  rules/mihomo/lite/YouTube: domain
+  rules/mihomo/ProxyDownload: domain
+  rules/mihomo/ProxyForum: domain
+  rules/mihomo/ProxyHK: domain
+  rules/mihomo/ProxyJP: domain
+  rules/mihomo/ProxyMusic: domain
+  rules/mihomo/ProxyUS: domain
+  rules/mihomo/sukka/domainset/apple_cdn: domain
+  rules/mihomo/sukka/domainset/cdn: domain
+  rules/mihomo/sukka/domainset/clash_fake_ip_filter: domain
+  rules/mihomo/sukka/domainset/download: domain
+  rules/mihomo/sukka/domainset/game-download: domain
+  rules/mihomo/sukka/domainset/icloud_private_relay: domain
+  rules/mihomo/sukka/domainset/reject: domain
+  rules/mihomo/sukka/domainset/reject_extra: domain
+  rules/mihomo/sukka/domainset/reject_phishing: domain
+  rules/mihomo/sukka/domainset/speedtest: domain
+  rules/mihomo/sukka/ip/ai: domain
+  rules/mihomo/sukka/ip/apple_services: domain
+  rules/mihomo/sukka/ip/cdn: domain
+  rules/mihomo/sukka/ip/china_ip: ipcidr
+  rules/mihomo/sukka/ip/china_ip_ipv6: ipcidr
+  rules/mihomo/sukka/ip/domestic: domain
+  rules/mihomo/sukka/ip/download: domain
+  rules/mihomo/sukka/ip/lan: domain
+  rules/mihomo/sukka/ip/neteasemusic: domain
+  rules/mihomo/sukka/ip/reject: domain
+  rules/mihomo/sukka/ip/stream: domain
+  rules/mihomo/sukka/ip/stream_eu: domain
+  rules/mihomo/sukka/ip/stream_hk: domain
+  rules/mihomo/sukka/ip/stream_jp: domain
+  rules/mihomo/sukka/ip/stream_kr: domain
+  rules/mihomo/sukka/ip/stream_tw: domain
+  rules/mihomo/sukka/ip/stream_us: domain
+  rules/mihomo/sukka/ip/telegram: ipcidr
+  rules/mihomo/sukka/ip/telegram_asn: domain
+  rules/mihomo/sukka/ip/teleproto: domain
+  rules/mihomo/sukka/non_ip/ai: domain
+  rules/mihomo/sukka/non_ip/apple_cn: domain
+  rules/mihomo/sukka/non_ip/apple_intelligence: domain
+  rules/mihomo/sukka/non_ip/apple_services: domain
+  rules/mihomo/sukka/non_ip/cdn: domain
+  rules/mihomo/sukka/non_ip/cloudmounter: domain
+  rules/mihomo/sukka/non_ip/direct: domain
+  rules/mihomo/sukka/non_ip/domestic: domain
+  rules/mihomo/sukka/non_ip/domestic_cdn: domain
+  rules/mihomo/sukka/non_ip/download: domain
+  rules/mihomo/sukka/non_ip/gitlab: domain
+  rules/mihomo/sukka/non_ip/global: domain
+  rules/mihomo/sukka/non_ip/lan: domain
+  rules/mihomo/sukka/non_ip/microsoft: domain
+  rules/mihomo/sukka/non_ip/microsoft_cdn: domain
+  rules/mihomo/sukka/non_ip/my_direct: domain
+  rules/mihomo/sukka/non_ip/my_git: domain
+  rules/mihomo/sukka/non_ip/my_plus: domain
+  rules/mihomo/sukka/non_ip/my_proxy: domain
+  rules/mihomo/sukka/non_ip/my_reject: domain
+  rules/mihomo/sukka/non_ip/my_tw: domain
+  rules/mihomo/sukka/non_ip/my_us: domain
+  rules/mihomo/sukka/non_ip/neteasemusic: domain
+  rules/mihomo/sukka/non_ip/reject-drop: domain
+  rules/mihomo/sukka/non_ip/reject-no-drop: domain
+  rules/mihomo/sukka/non_ip/reject-url-regex: domain
+  rules/mihomo/sukka/non_ip/reject: domain
+  rules/mihomo/sukka/non_ip/sogouinput: domain
+  rules/mihomo/sukka/non_ip/stream: domain
+  rules/mihomo/sukka/non_ip/stream_biliintl: domain
+  rules/mihomo/sukka/non_ip/stream_eu: domain
+  rules/mihomo/sukka/non_ip/stream_hk: domain
+  rules/mihomo/sukka/non_ip/stream_jp: domain
+  rules/mihomo/sukka/non_ip/stream_kr: domain
+  rules/mihomo/sukka/non_ip/stream_tw: domain
+  rules/mihomo/sukka/non_ip/stream_us: domain
+  rules/mihomo/sukka/non_ip/telegram: domain
+
+# 兼容目标文件到当前产物文件的映射；复制完整字节，不引用历史脚本。
+aliases:
+  rules/mihomo/connectivity_check.yaml: rules/mihomo/lite/connectivity_check.yaml
+  rules/mihomo/connectivity_check.mrs: rules/mihomo/lite/connectivity_check.mrs
+
+# 待退役路径到 retired 对象的映射；文件摘要不符拒绝删除。
+retired:
+  rules/mihomo/sukka/ip/telegram_asn.mrs:
+    sha256: 45aa9aec51d624c1aab3be0df6756f840cbf7cb8a390451565aa88a8b3fb302c
+    reason: 旧二进制仅含上游标记，无 ASN 规则；正式使用同名 classical YAML。
+  rules/mihomo/sukka/ip/stream_eu.mrs:
+    sha256: 45aa9aec51d624c1aab3be0df6756f840cbf7cb8a390451565aa88a8b3fb302c
+    reason: 旧二进制仅含上游标记；清理后的真实规则集为空，保留同名空 YAML，移除客户端对此 MRS 的引用。
+  rules/mihomo/sukka/ip/stream_hk.mrs:
+    sha256: 45aa9aec51d624c1aab3be0df6756f840cbf7cb8a390451565aa88a8b3fb302c
+    reason: 旧二进制仅含上游标记；清理后的真实规则集为空，保留同名空 YAML，移除客户端对此 MRS 的引用。
+  rules/mihomo/sukka/ip/stream_jp.mrs:
+    sha256: 45aa9aec51d624c1aab3be0df6756f840cbf7cb8a390451565aa88a8b3fb302c
+    reason: 旧二进制仅含上游标记；清理后的真实规则集为空，保留同名空 YAML，移除客户端对此 MRS 的引用。
+  rules/mihomo/sukka/ip/stream_kr.mrs:
+    sha256: 45aa9aec51d624c1aab3be0df6756f840cbf7cb8a390451565aa88a8b3fb302c
+    reason: 旧二进制仅含上游标记；清理后的真实规则集为空，保留同名空 YAML，移除客户端对此 MRS 的引用。
+  rules/mihomo/sukka/ip/stream_tw.mrs:
+    sha256: 45aa9aec51d624c1aab3be0df6756f840cbf7cb8a390451565aa88a8b3fb302c
+    reason: 旧二进制仅含上游标记；清理后的真实规则集为空，保留同名空 YAML，移除客户端对此 MRS 的引用。
+  rules/mihomo/sukka/ip/stream_us.mrs:
+    sha256: 45aa9aec51d624c1aab3be0df6756f840cbf7cb8a390451565aa88a8b3fb302c
+    reason: 旧二进制仅含上游标记；清理后的真实规则集为空，保留同名空 YAML，移除客户端对此 MRS 的引用。
+  rules/mihomo/sukka/non_ip/cloudmounter.mrs:
+    sha256: 45aa9aec51d624c1aab3be0df6756f840cbf7cb8a390451565aa88a8b3fb302c
+    reason: 旧二进制仅含上游标记；清理后的真实规则集为空，保留同名空 YAML，移除客户端对此 MRS 的引用。
+  rules/mihomo/sukka/non_ip/reject-url-regex.mrs:
+    sha256: 45aa9aec51d624c1aab3be0df6756f840cbf7cb8a390451565aa88a8b3fb302c
+    reason: 旧二进制仅含上游标记；清理后的真实规则集为空，保留同名空 YAML，移除客户端对此 MRS 的引用。

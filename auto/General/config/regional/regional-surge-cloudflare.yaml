@@ -1,0 +1,102 @@
+# 一个任务一份文件。id 和 sources 必填；其他可选字段留空、null、空字符串与省略表示使用默认值。
+# [] 表示空列表；false 是明确关闭。规则字符串建议用单引号，保留反斜杠和 #。
+# 输入 path 相对仓库根；输出路径相对隔离构建目录，正式发布使用 rules/ 前缀。
+
+
+# 唯一任务名；sources.job 和 --jobs 引用此值。 默认：必填。
+id: regional-surge-cloudflare
+
+# false 不参与默认构建；显式选择或被依赖时仍执行。 默认：true。
+enabled:
+
+# 按顺序合并的输入；每项填写 path、url、job 之一。 默认：必填且非空。
+sources:
+  - # 一个输入源：path / url / job 只填写其中一个。
+    # HTTP(S) 输入 URL；与 path、job 互斥。 默认：三选一。
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/Cloudflare/Cloudflare.list
+    # 仓库内路径；full 中若有任务生成该路径，自动引用本轮结果。 默认：三选一。
+    path:
+    # 引用任务 ID，自动先执行依赖；不能构成环。 默认：三选一。
+    job:
+    # rules / domainset / cidr / auto；job 结果已解析，不再次解析。 默认：rules。
+    format: rules
+    # 允许文本解析后没有规则；不允许 HTTP 空响应或 HTML，也不绕过 CIDR 任务空集检查。 默认：false。
+    allow_empty:
+
+# 参照文件；exact 删除相同行，covered 提取被覆盖项，uncovered 删除被覆盖项；CIDR 用于集合运算。 默认：[]。
+references:
+
+# 可留空；填写则保存处理后的规则文本，含扩展名，相对隔离输出根。纯转换无需中间文件。 默认：不写 LIST/TXT。
+output: rules/surge/Cloudflare.list
+
+# 筛选、去重和改写选项；见 task_filter。留空仍执行精确去重。 默认：{}。
+filter:
+  # 配置加载时引用 policies.yaml 策略，同名字段覆盖预设；预设不得递归引用。直接 Python API 须传展开后的策略。 默认：无。
+  preset:
+  # exact 精确剔除参照；covered 只留覆盖项；uncovered 剔除覆盖项；suffix_allow/suffix_deny 按后缀；regional 区域策略。 默认：exact。
+  mode:
+  # value 按规范化后的类型和值；line 按完整有效源行匹配，保留大小写、逗号空格、全部选项/策略字段差异。忽略首尾空白和注释。用于 references 的 exact 及 remove.rules。 默认：value。
+  exact_match:
+  # 任务 LIST 输出保留选中源行文本；不复制参照行。通常与 exact_match=line 同用。客户端转换仍用规范化规则；手动改写项使用新规则文本。 默认：false。
+  preserve_source:
+  # 额外覆盖参照规则字符串，与 references 合并。 默认：[]。
+  coverage:
+  # domains 保持旧域名覆盖语义；all 增加 IP 子网完整覆盖与其他类型精确规则匹配。IP 仅部分交叠不算完整覆盖；不推断两个正则/通配符表达式间的包含关系。 默认：domains。
+  coverage_scope:
+  # suffix_allow/suffix_deny 的后缀列表，按域名标签边界匹配。 默认：[]。
+  suffixes:
+  # 将列表中值完全相等的 DOMAIN-SUFFIX 改为 DOMAIN。 默认：[]。
+  suffix_to_domain:
+  # 最终按 render 文本排序；否则保留先出现的顺序。 默认：false。
+  sort:
+  # 可选覆盖合并：在最终去重后删除被现有 DOMAIN-SUFFIX 或更大 CIDR 完整覆盖的项。默认不合并；不创建更宽后缀、不合并关键词/正则、不跨选项或策略尾字段合并。 默认：false。
+  merge_covered:
+
+# 只影响当前任务的规则/类型/覆盖删除，见 remove。 默认：{}。
+remove:
+  # 删除被这些完整规则覆盖的源项。可与 rules/types 并用，不改变 references 的 mode。覆盖类型范围由 filter.coverage_scope 控制。 默认：[]。
+  coverage:
+  # 本任务整类删除，类型不区分大小写并识别别名；* 删除所有类型。 默认：[]。
+  types:
+  # 精确删除的规则字符串；默认按类型和值，filter.exact_match=line 则区分全部字段与大小写。 默认：[]。
+  rules:
+  # 渲染后的规则文本包含任意项则删除，不区分大小写；空白项忽略。 默认：[]。
+  contains:
+  # 规则值的标记删除，匹配前小写并去 -_.；空白项忽略。 默认：[]。
+  markers:
+
+# 只影响当前任务的规则追加，见 add。 默认：{}。
+add:
+  # 过滤和改写后追加，最终去重；类型删除对追加同样生效。 默认：[]。
+  rules:
+  # false 使追加项接受普通排除判断；regional 和 suffix_to_domain 不对追加重新运行。 默认：true。
+  overrides_exclude:
+
+# 同一处理结果的客户端输出；留空不转换，见 task_convert。 默认：{}。
+convert:
+  # mihomo/sing-box 到输出基础路径的映射，不带扩展名；某客户端留空则不生成该客户端。 默认：{}。
+  outputs:
+    mihomo:
+    sing-box:
+  # 是否参与 --profile local；有 output 时读取仓库已存在的 output 快照，不重新筛选。无 output 时直接处理自身输入。完整处理请用 full。 默认：false。
+  local:
+  # 可选的转换阶段二次过滤，使用 filter 表的 API 字段；通常留空，日常增删统一写任务顶层 filter/remove/add。 默认：{}。
+  filter:
+
+# 可选 IP 集合运算，见 cidr；留空走普通规则筛选。 默认：{}。
+cidr:
+
+# 国家变体专用设置；留空不启用，与 cidr 互斥。 默认：{}。
+regional:
+  # 配置加载时引用 policies.yaml 策略，同名字段覆盖预设；预设不得递归引用。直接 Python API 须传展开后的策略。 默认：无。
+  preset: regional
+  # regional 的不同区域域名数量阈值，至少 1；重复行不增加计数。 默认：5。
+  threshold:
+  # 区域顶级域名列表。 默认：regional 必填。
+  regional_tlds:
+  # co、com 等二级域名标识。 默认：regional 必填。
+  second_level_indicators:
+  # io 等不按普通区域变体剔除的后缀。 默认：regional 必填。
+  special_purpose_cctlds:
+  # com 等通用后缀。 默认：regional 必填。
+  generic_tlds:

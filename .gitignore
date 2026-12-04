@@ -20,3 +20,7 @@ env/
 
 .build/
 .cache/
+
+# Keep the shared YAML schema association; ignore other local editor files.
+.zed/*
+!.zed/settings.json

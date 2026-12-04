@@ -88,6 +88,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - name: Install YAML configuration dependency
+        run: python -m pip install -r auto/General/requirements.txt
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -119,6 +121,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - name: Install YAML configuration dependency
+        run: python -m pip install -r auto/General/requirements.txt
       - uses: actions/setup-node@v4
         if: env.BUILD_PROFILE == 'full'
         with:
@@ -206,6 +210,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - name: Install YAML configuration dependency
+        run: python -m pip install -r auto/General/requirements.txt
       - uses: actions/download-artifact@v4
         with:
           name: rules-v2-${{ github.run_id }}-${{ github.run_attempt }}

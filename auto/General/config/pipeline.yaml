@@ -1,0 +1,115 @@
+# 全局构建设置；日常新增任务只编辑 tasks/*.yaml。此文件的可选字段用省略表示默认，不统一接受空值。
+
+# 3 为统一 YAML 任务；2 只供旧 JSON 配置兼容。 默认：必填：3。
+version: 3
+description: 新版构建配置。相对输入路径以仓库根目录为基准；输出位于独立构建目录。
+
+# 隔离输出目录，相对仓库根目录；不能覆盖 rules 或源代码。 默认：必填。
+output_root: auto/General/.build/current
+
+# 下载缓存目录，相对仓库根目录。 默认：必填。
+cache_dir: auto/General/.cache/sources
+
+# 计算/编译缓存，见 incremental 表。 默认：{}。
+incremental:
+  # 启用过滤、转换和二进制缓存；--rebuild 可对单轮关闭。 默认：true。
+  enabled: true
+  # 计算缓存目录，相对仓库根目录；可删除后重建。 默认：cache_dir 同级 artifacts。
+  cache_dir: auto/General/.cache/artifacts
+
+# 下载线程数 1..32；编译线程数最多 4。 默认：6。
+workers: 6
+
+# 网络策略，见 network 表。 默认：{}。
+network:
+  # 单次请求超时秒数，必须大于 0。 默认：30。
+  timeout: 30
+  # 最大尝试次数，至少 1；408/429/5xx 和网络异常有限重试。 默认：3。
+  retries: 3
+  # 缓存有效秒数；0 每次联网检查，offline 可用过期缓存。 默认：21600。
+  cache_ttl_seconds: 21600
+  # 单源响应最大字节数，至少 1。 默认：134217728。
+  max_bytes: 134217728
+  # 过期缓存请求带 ETag/Last-Modified；304 复用已校验缓存。 默认：true。
+  conditional_requests: true
+
+# 目标客户端：mihomo、sing-box；命令行 --target 可覆盖。 默认：[]。
+targets:
+- mihomo
+- sing-box
+
+# report 记录转换遗漏；error 拒绝未在 unsupported_file 允许的遗漏。发布始终拒绝未审核遗漏。 默认：report。
+unsupported: error
+
+# 手写原生客户端文件入口，见 manual 表。 默认：[]。
+manual:
+- glob: rules/sing-box/manual/*.json
+  app: sing-box
+- glob: rules/mihomo/manual/*.yaml
+  app: mihomo
+  behavior: domain
+
+# 键为 mihomo/sing-box，仅 --sukka-dir 指定时导入，见 upstream 表。 默认：{}。
+upstream:
+  mihomo:
+    directory: Clash
+    pattern: '**/*.txt'
+    filter:
+      # 规则值小写并去 -_. 后按包含匹配；两个上游入口共用本文件内的名单。
+      remove_markers: &builder_markers
+      - by5ukk4w
+      - bysukk4w
+      - bysukka
+    copy_original: true
+  sing-box:
+    directory: sing-box
+    pattern: '**/*.json'
+    # 引用上方名单；以后修改 builder_markers 一处即可。
+    remove_markers: *builder_markers
+
+# 相对本配置的策略预设 YAML；对象键为 preset 名称。 默认：不加载。
+policy_file: policies.yaml
+
+# 相对本配置的逐条转换例外文件。 默认：不加载。
+unsupported_file: unsupported.yaml
+
+# 相对本配置的兼容映射文件。 默认：不加载。
+compatibility_file: compatibility.yaml
+
+# 完整 full 构建的原始文本快照，见 snapshot 表。 默认：[]。
+snapshots:
+- source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Loon/Amazon/Amazon.list
+  output: rules/loon/original/Amazon.list
+- source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Loon/Cloudflare/Cloudflare.list
+  output: rules/loon/original/Cloudflare.list
+- source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Loon/Facebook/Facebook.list
+  output: rules/loon/original/Facebook.list
+- source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Loon/Google/Google.list
+  output: rules/loon/original/Google.list
+- source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Loon/YouTube/YouTube.list
+  output: rules/loon/original/YouTube.list
+- source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Amazon/Amazon.list
+  output: rules/mihomo/original/Amazon.list
+- source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Cloudflare/Cloudflare.list
+  output: rules/mihomo/original/Cloudflare.list
+- source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Facebook/Facebook.list
+  output: rules/mihomo/original/Facebook.list
+- source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Google/Google.list
+  output: rules/mihomo/original/Google.list
+- source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/YouTube/YouTube.list
+  output: rules/mihomo/original/YouTube.list
+- source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/Amazon/Amazon.list
+  output: rules/surge/original/Amazon.list
+- source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/Cloudflare/Cloudflare.list
+  output: rules/surge/original/Cloudflare.list
+- source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/Facebook/Facebook.list
+  output: rules/surge/original/Facebook.list
+- source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/Google/Google.list
+  output: rules/surge/original/Google.list
+- source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/YouTube/YouTube.list
+  output: rules/surge/original/YouTube.list
+
+# 相对 pipeline.yaml 的目录列表，递归读取单文件任务 *.yaml/*.yml；普通任务与纯转换共用。 默认：[]。
+task_dirs:
+- tasks
+- regional

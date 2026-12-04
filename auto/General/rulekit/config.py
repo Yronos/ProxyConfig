@@ -1,4 +1,4 @@
-"""自动发现独立配方；在内存中组合增删/过滤/转换，不修改用户源配置。"""
+"""自动发现统一任务；在内存中归一化配置，兼容读取历史 JSON 配方。"""
 import json
 import re
 from pathlib import Path
@@ -7,11 +7,9 @@ from .sources import safe_path
 from .schema import fields
 
 
-def read_json(path):
-    try:
-        return json.loads(Path(path).read_text(encoding="utf-8-sig"))
-    except (OSError, ValueError) as error:
-        raise ValueError(f"无法读取配置 {path}: {error}") from error
+# 历史 API 名保留；实际按扩展名读取 YAML 或 JSON。
+from .config_io import read_config, default_pipeline
+read_json = read_config
 
 
 def validate_types(policy):
@@ -129,9 +127,9 @@ def load(path):
     if isinstance(config, dict) and ("type_filter_file" in config or "type_filter" in config):
         raise ValueError("不支持全局类型剔除；请在对应配方的 remove.json 中配置 types")
     fields(config, "pipeline", str(path))
-    if config.get("version") != 2:
-        raise ValueError("配置 version 必须是 2")
-    for name in ("recipe_dirs", "conversion_dirs", "job_files", "targets"):
+    if config.get("version") not in {2, 3}:
+        raise ValueError("配置 version 必须是 2 或 3")
+    for name in ("task_dirs", "recipe_dirs", "conversion_dirs", "job_files", "targets"):
         strings(config.get(name, []), name)
     network = fields(config.get("network", {}), "network")
     for name in ("timeout", "retries", "max_bytes"):
@@ -150,7 +148,7 @@ def load(path):
         if name != "description":
             fields(policy, "filter", f"policies.{name}")
     jobs, conversions = [], list(config.get("conversions", []))
-    # 旧版 job_files/内联配置继续可读，默认目录已迁移为一配方一目录。
+    # 旧 JSON 继续可读；默认使用 task_dirs 中的一任务一份 YAML。
     for filename in config.get("job_files", []):
         entries = read_json(safe_path(path.parent, filename))
         if not isinstance(entries, list):
@@ -164,6 +162,10 @@ def load(path):
             conversions.append(conversion)
     for file in discover(path.parent, config.get("conversion_dirs", []), "*.json"):
         conversions.append(component(file, {"source", "outputs", "filter", "local"}))
+    from .tasks import load_tasks
+    task_jobs, task_conversions = load_tasks(config, path.parent)
+    jobs.extend(task_jobs)
+    conversions.extend(task_conversions)
     by_id, outputs = {}, {}
     for job in jobs:
         fields(job, "job")
@@ -178,13 +180,17 @@ def load(path):
             raise ValueError(f"{ident}: 未知 targets")
         if ident in by_id:
             raise ValueError(f"任务 ID 重复: {ident}")
-        output = Path(job["output"]).as_posix()
-        safe_path(path.parent, output)
-        if output in outputs:
-            raise ValueError(f"多个任务写入同一文件: {output}")
+        if job.get("output"):
+            output = Path(job["output"]).as_posix()
+            safe_path(path.parent, output)
+            if output in outputs:
+                raise ValueError(f"多个任务写入同一文件: {output}")
+            outputs[output] = ident
+        elif job.get("targets", config.get("targets", [])):
+            raise ValueError(f"{ident}: 无 output 时不能自动推导 targets；请使用 convert.outputs")
         if not job.get("sources"):
             raise ValueError(f"任务没有输入源: {ident}")
-        outputs[output], by_id[ident] = ident, job
+        by_id[ident] = job
         for source in job.get("sources", []) + job.get("references", []):
             validate_source(source)
     config["jobs"], config["producers"], config["conversions"] = by_id, outputs, conversions
@@ -200,6 +206,8 @@ def load(path):
         if "source" not in conversion:
             raise ValueError("独立转换缺少 source")
         validate_source(conversion["source"])
+        if "local_source" in conversion:
+            validate_source(conversion["local_source"])
         if "filter" in conversion:
             conversion["filter"] = expand_policy(conversion["filter"], policies)
         if "local" in conversion and not isinstance(conversion["local"], bool):

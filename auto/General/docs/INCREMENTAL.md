@@ -35,11 +35,11 @@
 
 ```sh
 # 第二次运行应出现大量 reused，规则文件摘要相同
-python auto/build.py --config auto/General/examples/pipeline.json --offline
-python auto/build.py --config auto/General/examples/pipeline.json --offline
+python auto/build.py --config auto/General/examples/pipeline.yaml --offline
+python auto/build.py --config auto/General/examples/pipeline.yaml --offline
 
 # 忽略计算和编译缓存，便于比较；下载策略保持配置中的设置
-python auto/build.py --config auto/General/examples/pipeline.json --offline --rebuild
+python auto/build.py --config auto/General/examples/pipeline.yaml --offline --rebuild
 ```
 
 `incremental.enabled=false` 为配置层关闭计算缓存；`--rebuild` 是单轮覆盖。两者均不读写计算缓存。需要联网重新检查来源时设置 `network.cache_ttl_seconds=0`，不要同时使用 `--offline`。

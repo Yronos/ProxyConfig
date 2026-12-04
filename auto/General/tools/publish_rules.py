@@ -10,7 +10,7 @@ import sys
 
 GENERAL = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(GENERAL))
-from rulekit.config import load, plan
+from rulekit.config import load, plan, default_pipeline
 from rulekit.sources import atomic_write, safe_path
 from rulekit.fingerprints import stable_text
 
@@ -81,7 +81,7 @@ def publication_plan(bundle, root, expected_commit):
         raise ValueError('发布 checkout 与构建源提交不同，需要重新构建')
     if report.get('unexpected_unsupported'):
         raise ValueError('存在未审核的转换遗漏')
-    config = load(root / 'auto/General/config/pipeline.json')
+    config = load(default_pipeline(root))
     if hashlib.sha256(json.dumps(config, sort_keys=True).encode()).hexdigest() != report.get('config_sha256'):
         raise ValueError('构建配置与发布配置不同')
     if report.get('order') != plan(config) or set(report.get('jobs', {})) != set(plan(config)):

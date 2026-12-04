@@ -1,3 +1,5 @@
+> 下文是此前已经完成的正式部署记录。本轮 YAML 配置重构的本地验证见 [YAML_MIGRATION](docs/YAML_MIGRATION.md)；GitHub 构建与发布状态以对应提交的 Rules v2 运行结果为准。
+
 > 当前公共接口、参数、增量构建及历史归档位置见 [README_V2.md](README_V2.md)。旧 Python/Node 实现已集中至 auto/legacy-python、auto/legacy-node；归档内脚本须恢复原路径才可用于历史回退。
 
 # Rules v2 正式上线记录

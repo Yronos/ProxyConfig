@@ -1,8 +1,10 @@
+> 下面部署记录属于 YAML 迁移之前的版本。本轮单文件 YAML 重构的本地验证详情见 [YAML_MIGRATION](docs/YAML_MIGRATION.md)；GitHub 构建与发布状态以对应提交的 Rules v2 运行结果为准。
+
 > 当前公共接口、参数、增量构建及历史归档位置见 [README_V2.md](README_V2.md)。旧 Python/Node 实现已集中至 auto/legacy-python、auto/legacy-node；归档内脚本须恢复原路径才可用于历史回退。
 
 # 正式运行与维护
 
-已完成正式合并与首次发布，实际运行、提交和验收记录见 [DEPLOYMENT.md](DEPLOYMENT.md)。
+上一轮公共引擎已完成正式合并与首次发布，实际运行、提交和验收记录见 [DEPLOYMENT.md](DEPLOYMENT.md)。
 
 统一工作流为 **Rules v2**，代码和发布产物位于 `main`。默认分支 `rm` 只承载工作流入口；从 `rm` 手动执行或定时执行时，工作流明确检出 `main`，不要求向 `rm` 复制整套源码。
 
@@ -31,7 +33,7 @@
 | `rules/_meta/compiler-lock.json` | 本轮实际使用的内核正式版与附件摘要 |
 | `rules/_meta/rulekit-manifest.json` | 此流水线管理的文件及摘要；用于下一轮精确更新和清理 |
 
-发布器保留独立输入 LIST、manual 源文件及 `Anywhere`、`GeoIP`。旧文件只有在上轮所有权清单中、或 `config/compatibility.json.retired` 的审核清单中，且当前内容仍符合旧摘要时才能删除。不要手动修改生成产物；业务修改放入配方或必要的源文件。需要删除某个配方时，一并移除其转换配置，下一轮会按所有权清单清理其产物。
+发布器保留独立输入 LIST、manual 源文件及 `Anywhere`、`GeoIP`。旧文件只有在上轮所有权清单中、或 `config/compatibility.yaml 的 retired` 的审核清单中，且当前内容仍符合旧摘要时才能删除。不要手动修改生成产物；业务修改放入配方或必要的源文件。需要删除某个任务时，删除对应 YAML，下一轮会按所有权清单清理其产物。
 
 ## 旧订阅路径的兼容说明
 
@@ -52,15 +54,15 @@
 
 sing-box 原生空集合使用真实 `rules: []` 编译为空 SRS，保持原地址且不匹配流量；不会用假域名填充。原生逻辑结构按条件保留，清理标记时不允许将剩余条件扩大成匹配所有流量。文本中的 `qhimgs?.com` 以限定边界、单标签字符的正则表达。
 
-`config/unsupported.json` 仅允许 AI、Amazon 的两条历史 URL-REGEX 在两个客户端目标中各报告一次；原 LIST 仍保留。任何新的不支持规则默认阻止构建。可以在所属配方 `remove.json.types` 中明确删除不需要的类型，或审核后增加精确例外并说明原因，不能把全局策略改成静默忽略。
+`config/unsupported.yaml` 仅允许 AI、Amazon 的两条历史 URL-REGEX 在两个客户端目标中各报告一次；原 LIST 仍保留。任何新的不支持规则默认阻止构建。可以在所属配方 `remove.types` 中明确删除不需要的类型，或审核后增加精确例外并说明原因，不能把全局策略改成静默忽略。
 
 15 份区域 `original/*.list` 和 Sukka 原始 `.txt` 下载副本恢复更新；它们刻意保留上游原文及许可信息，可能仍含上游标记。处理后的 YAML/JSON 和业务输出按各自配置清理。根目录 `connectivity_check` YAML/MRS 兼容地址也继续更新。
 
 ## 添加规则
 
-需要过滤时复制 `examples/new-app/` 至 `config/recipes/<名称>/`，修改唯一 ID、输入、输出，以及 remove/add/filter/convert 文件。只转换已有文本时，在 `config/convert/` 增加带 source 和 outputs 的 JSON。详细模板及命令见 [MIGRATION.md](MIGRATION.md) 第 2、3 节。
+复制 `examples/task-template.yaml` 为 `config/tasks/<名称>.yaml`，修改唯一 ID、sources、output 和 convert.outputs，按需填写 filter/remove/add。纯转换使用同一份文件，output 可留空。详细步骤见 [USAGE](docs/USAGE.md)，旧字段映射见 [MIGRATION](MIGRATION.md)。
 
-`remove.json` 中的 `"types": ["USER-AGENT"]` 只删除这个配方的全部 USER-AGENT；不是全局删除。新配方的 `convert.local` 保持 false，先在开发分支执行完整预览，再合并 main 即可部署，无须新增工作流。
+`remove.types: [USER-AGENT]` 只删除这个任务的全部 USER-AGENT。新配方的 `convert.local` 保持 false，先在开发分支执行完整预览，再合并 main 即可部署，无须新增工作流。
 
 ## 旧流程和回退
 

@@ -48,7 +48,7 @@ print(artifacts[0]["content"])
 
 追加不重新进入 regional 或 suffix_to_domain。准确保留此顺序，避免同一配置在不同入口下产生不同结果。
 
-策略字段见 [配置参考 filter 表](CONFIGURATION.md#filter)。API/内联策略使用 `drop_types`，配方文件使用 `remove.json.types`。
+策略字段见 [配置参考 filter 表](CONFIGURATION.md#高级接口与旧格式兼容)。API/内联策略使用 `drop_types`，YAML 任务使用 `remove.types`。
 
 完整文件精确删除、覆盖提取和明确规则删除见 [file-filtering 示例](../examples/file-filtering/README.md)。`exact_match=line` 区分原行大小写和全部字段，`preserve_source=true` 保留选中源行；注释、BOM 和首尾空白仍在解析时去除。客户端转换依然使用规范化模型，不把原客户端的策略尾字段写入其他客户端格式。
 

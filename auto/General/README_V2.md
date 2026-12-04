@@ -1,29 +1,28 @@
-# 规则处理：使用入口
+# 规则处理：单文件 YAML 入口
 
-统一入口为仓库根目录的 `python auto/build.py`。来源、过滤、增删和输出配置独立存放；公共方法由 CLI 和 Python API 共用。旧实现集中归档，运行不依赖旧脚本。
+每项业务只维护 `config/tasks/<名称>.yaml`：来源、筛选、删除、追加、文本输出和客户端转换放在同一份文件。纯转换也使用这个入口，所有普通任务共享相同字段。国家变体任务单列在 `config/regional/`，GeoIP 继续使用独立流程。
 
-## 从这里开始
+新增任务先复制 [完整中文注释模板](examples/task-template.yaml)，再按 [使用步骤](docs/USAGE.md) 修改。不用的可选段和字段可留空或省略；`id` 与至少一个输入源必填。主配置自动发现新增 YAML，无需修改 Python 或工作流。
 
 | 需要做什么 | 阅读 |
 | --- | --- |
-| 理解目录和完整执行顺序 | [目录与流程](docs/ARCHITECTURE.md) |
-| 首次运行、新增规则、预览、工作流及 CLI 参数 | [逐步使用](docs/USAGE.md) |
-| 查询所有配置字段、默认值和约束 | [参数完整参考](docs/CONFIGURATION.md) |
-| 在 Python 中直接调用公共方法 | [API](docs/API.md) |
-| 复制输入、配置并验证预期结果 | [可运行示例](examples/README.md) |
-| 理解缓存、日期变化、无变化发布 | [增量构建](docs/INCREMENTAL.md) |
-| 查旧脚本对应关系及整体删除条件 | [历史归档](docs/LEGACY.md) |
-| 查看本次重构与缓存的实际验证结果 | [验证记录](docs/VALIDATION.md) |
-| 查已有正式部署、订阅兼容和回退记录 | [正式运行](PRODUCTION.md) |
+| 安装、复制模板、调试新任务、部署及命令参数 | [逐步使用](docs/USAGE.md) |
+| 查询所有字段、默认值、空值和覆盖边界 | [参数完整参考](docs/CONFIGURATION.md) |
+| 查看输入、配置与精确预期输出 | [可运行示例](examples/README.md) |
+| 了解旧 JSON 字段如何合入 YAML | [迁移说明](MIGRATION.md) |
+| 理解目录职责和完整执行顺序 | [目录与流程](docs/ARCHITECTURE.md) |
+| 在 Python 中调用公共方法 | [API](docs/API.md) |
+| 理解缓存、日期变化和无变化发布 | [增量构建](docs/INCREMENTAL.md) |
+| 查看本轮迁移验证和上线状态 | [YAML 重构验证](docs/YAML_MIGRATION.md) |
+| 查归档位置及整体删除条件 | [历史归档](docs/LEGACY.md) |
+| 查既有正式运行、订阅兼容和回退 | [正式运行](PRODUCTION.md) |
 
 ```sh
+python -m pip install -r auto/General/requirements.txt
 python auto/build.py --plan
-python auto/build.py --config auto/General/examples/pipeline.json --offline
-python auto/build.py --profile local --offline
+python auto/build.py --config auto/General/examples/pipeline.yaml --offline
 ```
 
-默认输出位于 `auto/General/.build/current/`，不会覆盖仓库规则。新增应用复制 `examples/new-app` 到 `config/recipes/` 后修改参数；只转换已有文件可复制 `config/convert` 中的映射。详细步骤和预期结果见上表。
+默认输出位于 `auto/General/.build/current/`，不会覆盖仓库规则。类型删除写在当前任务的 `remove.types`；只转换已有文件时留空 `output`，填写 `convert.outputs`。不需要转换时留空整个 `convert`，不会隐式生成客户端文件。
 
-类型删除在每个配方自己的 `remove.json` 中配置 `types`，不会对全仓库生效。无实质变化的构建仍生成本轮审计报告，但不为日期或运行编号单独创建发布提交。
-
-本目录 [README.md](README.md) 保留用户原始需求；MIGRATION、DEPLOYMENT、VERIFICATION 和 GITHUB_OUTPUT_REVIEW 保存先前迁移操作与运行记录。当前目录、参数和增量行为以上述文档为准。
+本目录 [README.md](README.md) 保留用户需求原文。DEPLOYMENT、VERIFICATION 和 GITHUB_OUTPUT_REVIEW 是各轮历史记录；本轮 YAML 改动的验证不代表已经推送或上线，状态以 YAML_MIGRATION 为准。

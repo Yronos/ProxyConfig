@@ -20,6 +20,7 @@ import zipfile
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from rulekit.schema import fields
+from rulekit.config_io import read_config
 
 
 def fetch(url, *, api=False):
@@ -154,7 +155,7 @@ def install(plan, destination):
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--config", type=Path, default=Path(__file__).resolve().parents[1]/"config/compilers.json")
+    parser.add_argument("--config", type=Path, default=Path(__file__).resolve().parents[1]/"config/compilers.yaml")
     parser.add_argument("--output", type=Path, help="编译器安装目录")
     parser.add_argument("--resolve-only", action="store_true", help="只查询最新正式版，不下载编译器")
     parser.add_argument("--lock", type=Path, help="写出本轮版本/附件解析清单")
@@ -166,7 +167,7 @@ def main(argv=None):
     if not args.resolve_only and not args.output:
         parser.error("安装需要 --output")
     try:
-        plan = json.loads(args.resolved.read_text(encoding="utf-8")) if args.resolved else resolve(json.loads(args.config.read_text(encoding="utf-8-sig")))
+        plan = json.loads(args.resolved.read_text(encoding="utf-8")) if args.resolved else resolve(read_config(args.config))
         if args.lock:
             write_json(args.lock, plan)
         if args.github_output:

@@ -1,0 +1,587 @@
+# 一个任务一份文件。id 和 sources 必填；其他可选字段留空、null、空字符串与省略表示使用默认值。
+# [] 表示空列表；false 是明确关闭。规则字符串建议用单引号，保留反斜杠和 #。
+# 输入 path 相对仓库根；输出路径相对隔离构建目录，正式发布使用 rules/ 前缀。
+
+
+# 唯一任务名；sources.job 和 --jobs 引用此值。 默认：必填。
+id: reject-black
+
+# false 不参与默认构建；显式选择或被依赖时仍执行。 默认：true。
+enabled: false
+
+# 按顺序合并的输入；每项填写 path、url、job 之一。 默认：必填且非空。
+sources:
+  - # 一个输入源：path / url / job 只填写其中一个。
+    # HTTP(S) 输入 URL；与 path、job 互斥。 默认：三选一。
+    url: https://ruleset.skk.moe/List/domainset/reject.conf
+    # 仓库内路径；full 中若有任务生成该路径，自动引用本轮结果。 默认：三选一。
+    path:
+    # 引用任务 ID，自动先执行依赖；不能构成环。 默认：三选一。
+    job:
+    # rules / domainset / cidr / auto；job 结果已解析，不再次解析。 默认：rules。
+    format: domainset
+    # 允许文本解析后没有规则；不允许 HTTP 空响应或 HTML，也不绕过 CIDR 任务空集检查。 默认：false。
+    allow_empty:
+
+# 参照文件；exact 删除相同行，covered 提取被覆盖项，uncovered 删除被覆盖项；CIDR 用于集合运算。 默认：[]。
+references:
+
+# 可留空；填写则保存处理后的规则文本，含扩展名，相对隔离输出根。纯转换无需中间文件。 默认：不写 LIST/TXT。
+output: rules/variants/reject-black.list
+
+# 筛选、去重和改写选项；见 task_filter。留空仍执行精确去重。 默认：{}。
+filter:
+  # 配置加载时引用 policies.yaml 策略，同名字段覆盖预设；预设不得递归引用。直接 Python API 须传展开后的策略。 默认：无。
+  preset:
+  # exact 精确剔除参照；covered 只留覆盖项；uncovered 剔除覆盖项；suffix_allow/suffix_deny 按后缀；regional 区域策略。 默认：exact。
+  mode: uncovered
+  # value 按规范化后的类型和值；line 按完整有效源行匹配，保留大小写、逗号空格、全部选项/策略字段差异。忽略首尾空白和注释。用于 references 的 exact 及 remove.rules。 默认：value。
+  exact_match:
+  # 任务 LIST 输出保留选中源行文本；不复制参照行。通常与 exact_match=line 同用。客户端转换仍用规范化规则；手动改写项使用新规则文本。 默认：false。
+  preserve_source:
+  # 额外覆盖参照规则字符串，与 references 合并。 默认：[]。
+  coverage:
+  - DOMAIN-SUFFIX,ac
+  - DOMAIN-SUFFIX,ac.jp
+  - DOMAIN-SUFFIX,academy
+  - DOMAIN-SUFFIX,accountant
+  - DOMAIN-SUFFIX,accountants
+  - DOMAIN-SUFFIX,actor
+  - DOMAIN-SUFFIX,adult
+  - DOMAIN-SUFFIX,ae
+  - DOMAIN-SUFFIX,ag
+  - DOMAIN-SUFFIX,airforce
+  - DOMAIN-SUFFIX,al
+  - DOMAIN-SUFFIX,am
+  - DOMAIN-SUFFIX,amsterdam
+  - DOMAIN-SUFFIX,ao
+  - DOMAIN-SUFFIX,apartments
+  - DOMAIN-SUFFIX,ar
+  - DOMAIN-SUFFIX,art
+  - DOMAIN-SUFFIX,as
+  - DOMAIN-SUFFIX,at
+  - DOMAIN-SUFFIX,au
+  - DOMAIN-SUFFIX,auction
+  - DOMAIN-SUFFIX,audio
+  - DOMAIN-SUFFIX,author
+  - DOMAIN-SUFFIX,ax
+  - DOMAIN-SUFFIX,az
+  - DOMAIN-SUFFIX,ba
+  - DOMAIN-SUFFIX,baby
+  - DOMAIN-SUFFIX,band
+  - DOMAIN-SUFFIX,barcelona
+  - DOMAIN-SUFFIX,bargains
+  - DOMAIN-SUFFIX,bauhaus
+  - DOMAIN-SUFFIX,bd
+  - DOMAIN-SUFFIX,be
+  - DOMAIN-SUFFIX,beer
+  - DOMAIN-SUFFIX,berlin
+  - DOMAIN-SUFFIX,bet
+  - DOMAIN-SUFFIX,bf
+  - DOMAIN-SUFFIX,bg
+  - DOMAIN-SUFFIX,bh
+  - DOMAIN-SUFFIX,bi
+  - DOMAIN-SUFFIX,bible
+  - DOMAIN-SUFFIX,bid
+  - DOMAIN-SUFFIX,bingo
+  - DOMAIN-SUFFIX,bio
+  - DOMAIN-SUFFIX,biz
+  - DOMAIN-SUFFIX,black
+  - DOMAIN-SUFFIX,blackfriday
+  - DOMAIN-SUFFIX,bn
+  - DOMAIN-SUFFIX,bnpparibas
+  - DOMAIN-SUFFIX,bo
+  - DOMAIN-SUFFIX,boats
+  - DOMAIN-SUFFIX,boo
+  - DOMAIN-SUFFIX,boutique
+  - DOMAIN-SUFFIX,br
+  - DOMAIN-SUFFIX,broker
+  - DOMAIN-SUFFIX,budapest
+  - DOMAIN-SUFFIX,build
+  - DOMAIN-SUFFIX,builders
+  - DOMAIN-SUFFIX,buzz
+  - DOMAIN-SUFFIX,bw
+  - DOMAIN-SUFFIX,by
+  - DOMAIN-SUFFIX,bz
+  - DOMAIN-SUFFIX,ca
+  - DOMAIN-SUFFIX,cab
+  - DOMAIN-SUFFIX,cafe
+  - DOMAIN-SUFFIX,camera
+  - DOMAIN-SUFFIX,camp
+  - DOMAIN-SUFFIX,capetown
+  - DOMAIN-SUFFIX,capital
+  - DOMAIN-SUFFIX,cards
+  - DOMAIN-SUFFIX,careers
+  - DOMAIN-SUFFIX,cash
+  - DOMAIN-SUFFIX,casino
+  - DOMAIN-SUFFIX,catering
+  - DOMAIN-SUFFIX,center
+  - DOMAIN-SUFFIX,cfd
+  - DOMAIN-SUFFIX,ch
+  - DOMAIN-SUFFIX,chat
+  - DOMAIN-SUFFIX,cheap
+  - DOMAIN-SUFFIX,chicago
+  - DOMAIN-SUFFIX,christmas
+  - DOMAIN-SUFFIX,church
+  - DOMAIN-SUFFIX,ci
+  - DOMAIN-SUFFIX,city
+  - DOMAIN-SUFFIX,cl
+  - DOMAIN-SUFFIX,claims
+  - DOMAIN-SUFFIX,cleaning
+  - DOMAIN-SUFFIX,click
+  - DOMAIN-SUFFIX,clinic
+  - DOMAIN-SUFFIX,clothing
+  - DOMAIN-SUFFIX,club
+  - DOMAIN-SUFFIX,cm
+  - DOMAIN-SUFFIX,co
+  - DOMAIN-SUFFIX,co.id
+  - DOMAIN-SUFFIX,co.il
+  - DOMAIN-SUFFIX,co.in
+  - DOMAIN-SUFFIX,co.jp
+  - DOMAIN-SUFFIX,co.kr
+  - DOMAIN-SUFFIX,co.nz
+  - DOMAIN-SUFFIX,co.uk
+  - DOMAIN-SUFFIX,co.za
+  - DOMAIN-SUFFIX,coach
+  - DOMAIN-SUFFIX,codes
+  - DOMAIN-SUFFIX,coffee
+  - DOMAIN-SUFFIX,com.ar
+  - DOMAIN-SUFFIX,com.au
+  - DOMAIN-SUFFIX,com.br
+  - DOMAIN-SUFFIX,com.hk
+  - DOMAIN-SUFFIX,com.mx
+  - DOMAIN-SUFFIX,com.tw
+  - DOMAIN-SUFFIX,community
+  - DOMAIN-SUFFIX,company
+  - DOMAIN-SUFFIX,computer
+  - DOMAIN-SUFFIX,condos
+  - DOMAIN-SUFFIX,construction
+  - DOMAIN-SUFFIX,consulting
+  - DOMAIN-SUFFIX,contractors
+  - DOMAIN-SUFFIX,cooking
+  - DOMAIN-SUFFIX,cool
+  - DOMAIN-SUFFIX,coupons
+  - DOMAIN-SUFFIX,cr
+  - DOMAIN-SUFFIX,credit
+  - DOMAIN-SUFFIX,creditcard
+  - DOMAIN-SUFFIX,cruises
+  - DOMAIN-SUFFIX,cu
+  - DOMAIN-SUFFIX,cw
+  - DOMAIN-SUFFIX,cx
+  - DOMAIN-SUFFIX,cy
+  - DOMAIN-SUFFIX,cyou
+  - DOMAIN-SUFFIX,cz
+  - DOMAIN-SUFFIX,dance
+  - DOMAIN-SUFFIX,dating
+  - DOMAIN-SUFFIX,de
+  - DOMAIN-SUFFIX,deals
+  - DOMAIN-SUFFIX,degree
+  - DOMAIN-SUFFIX,delivery
+  - DOMAIN-SUFFIX,democrat
+  - DOMAIN-SUFFIX,dental
+  - DOMAIN-SUFFIX,dentist
+  - DOMAIN-SUFFIX,desi
+  - DOMAIN-SUFFIX,diamonds
+  - DOMAIN-SUFFIX,digital
+  - DOMAIN-SUFFIX,direct
+  - DOMAIN-SUFFIX,directory
+  - DOMAIN-SUFFIX,discount
+  - DOMAIN-SUFFIX,dk
+  - DOMAIN-SUFFIX,dog
+  - DOMAIN-SUFFIX,domains
+  - DOMAIN-SUFFIX,dubai
+  - DOMAIN-SUFFIX,dz
+  - DOMAIN-SUFFIX,ec
+  - DOMAIN-SUFFIX,eco
+  - DOMAIN-SUFFIX,education
+  - DOMAIN-SUFFIX,ee
+  - DOMAIN-SUFFIX,eg
+  - DOMAIN-SUFFIX,email
+  - DOMAIN-SUFFIX,energy
+  - DOMAIN-SUFFIX,engineering
+  - DOMAIN-SUFFIX,equipment
+  - DOMAIN-SUFFIX,es
+  - DOMAIN-SUFFIX,estate
+  - DOMAIN-SUFFIX,et
+  - DOMAIN-SUFFIX,eu
+  - DOMAIN-SUFFIX,eus
+  - DOMAIN-SUFFIX,events
+  - DOMAIN-SUFFIX,exchange
+  - DOMAIN-SUFFIX,expert
+  - DOMAIN-SUFFIX,exposed
+  - DOMAIN-SUFFIX,express
+  - DOMAIN-SUFFIX,fail
+  - DOMAIN-SUFFIX,fan
+  - DOMAIN-SUFFIX,farm
+  - DOMAIN-SUFFIX,fashion
+  - DOMAIN-SUFFIX,fi
+  - DOMAIN-SUFFIX,finance
+  - DOMAIN-SUFFIX,fish
+  - DOMAIN-SUFFIX,fit
+  - DOMAIN-SUFFIX,fitness
+  - DOMAIN-SUFFIX,fj
+  - DOMAIN-SUFFIX,flights
+  - DOMAIN-SUFFIX,florist
+  - DOMAIN-SUFFIX,flowers
+  - DOMAIN-SUFFIX,fm
+  - DOMAIN-SUFFIX,fo
+  - DOMAIN-SUFFIX,football
+  - DOMAIN-SUFFIX,forsale
+  - DOMAIN-SUFFIX,foundation
+  - DOMAIN-SUFFIX,fox
+  - DOMAIN-SUFFIX,fr
+  - DOMAIN-SUFFIX,fun
+  - DOMAIN-SUFFIX,fund
+  - DOMAIN-SUFFIX,furniture
+  - DOMAIN-SUFFIX,fyi
+  - DOMAIN-SUFFIX,ga
+  - DOMAIN-SUFFIX,gallery
+  - DOMAIN-SUFFIX,ge
+  - DOMAIN-SUFFIX,gf
+  - DOMAIN-SUFFIX,gh
+  - DOMAIN-SUFFIX,gift
+  - DOMAIN-SUFFIX,gifts
+  - DOMAIN-SUFFIX,gives
+  - DOMAIN-SUFFIX,gl
+  - DOMAIN-SUFFIX,glass
+  - DOMAIN-SUFFIX,global
+  - DOMAIN-SUFFIX,gmbh
+  - DOMAIN-SUFFIX,golf
+  - DOMAIN-SUFFIX,gp
+  - DOMAIN-SUFFIX,gr
+  - DOMAIN-SUFFIX,graphics
+  - DOMAIN-SUFFIX,gripe
+  - DOMAIN-SUFFIX,gt
+  - DOMAIN-SUFFIX,guide
+  - DOMAIN-SUFFIX,guitars
+  - DOMAIN-SUFFIX,guru
+  - DOMAIN-SUFFIX,gy
+  - DOMAIN-SUFFIX,hair
+  - DOMAIN-SUFFIX,hamburg
+  - DOMAIN-SUFFIX,haus
+  - DOMAIN-SUFFIX,healthcare
+  - DOMAIN-SUFFIX,hk
+  - DOMAIN-SUFFIX,hn
+  - DOMAIN-SUFFIX,hockey
+  - DOMAIN-SUFFIX,holiday
+  - DOMAIN-SUFFIX,horse
+  - DOMAIN-SUFFIX,hospital
+  - DOMAIN-SUFFIX,house
+  - DOMAIN-SUFFIX,hr
+  - DOMAIN-SUFFIX,ht
+  - DOMAIN-SUFFIX,hu
+  - DOMAIN-SUFFIX,icu
+  - DOMAIN-SUFFIX,id
+  - DOMAIN-SUFFIX,ie
+  - DOMAIN-SUFFIX,il
+  - DOMAIN-SUFFIX,im
+  - DOMAIN-SUFFIX,immo
+  - DOMAIN-SUFFIX,immobilien
+  - DOMAIN-SUFFIX,in
+  - DOMAIN-SUFFIX,industries
+  - DOMAIN-SUFFIX,ink
+  - DOMAIN-SUFFIX,institute
+  - DOMAIN-SUFFIX,insure
+  - DOMAIN-SUFFIX,int
+  - DOMAIN-SUFFIX,investments
+  - DOMAIN-SUFFIX,iq
+  - DOMAIN-SUFFIX,ir
+  - DOMAIN-SUFFIX,is
+  - DOMAIN-SUFFIX,istanbul
+  - DOMAIN-SUFFIX,it
+  - DOMAIN-SUFFIX,jewelry
+  - DOMAIN-SUFFIX,jo
+  - DOMAIN-SUFFIX,jp
+  - DOMAIN-SUFFIX,juegos
+  - DOMAIN-SUFFIX,ke
+  - DOMAIN-SUFFIX,kh
+  - DOMAIN-SUFFIX,kitchen
+  - DOMAIN-SUFFIX,kr
+  - DOMAIN-SUFFIX,kw
+  - DOMAIN-SUFFIX,kz
+  - DOMAIN-SUFFIX,la
+  - DOMAIN-SUFFIX,land
+  - DOMAIN-SUFFIX,lat
+  - DOMAIN-SUFFIX,law
+  - DOMAIN-SUFFIX,lb
+  - DOMAIN-SUFFIX,lease
+  - DOMAIN-SUFFIX,legal
+  - DOMAIN-SUFFIX,li
+  - DOMAIN-SUFFIX,life
+  - DOMAIN-SUFFIX,lighting
+  - DOMAIN-SUFFIX,limited
+  - DOMAIN-SUFFIX,limo
+  - DOMAIN-SUFFIX,lk
+  - DOMAIN-SUFFIX,loans
+  - DOMAIN-SUFFIX,lol
+  - DOMAIN-SUFFIX,london
+  - DOMAIN-SUFFIX,love
+  - DOMAIN-SUFFIX,ls
+  - DOMAIN-SUFFIX,lt
+  - DOMAIN-SUFFIX,lu
+  - DOMAIN-SUFFIX,luxury
+  - DOMAIN-SUFFIX,lv
+  - DOMAIN-SUFFIX,ly
+  - DOMAIN-SUFFIX,ma
+  - DOMAIN-SUFFIX,madrid
+  - DOMAIN-SUFFIX,maison
+  - DOMAIN-SUFFIX,management
+  - DOMAIN-SUFFIX,marketing
+  - DOMAIN-SUFFIX,mba
+  - DOMAIN-SUFFIX,md
+  - DOMAIN-SUFFIX,me
+  - DOMAIN-SUFFIX,me.uk
+  - DOMAIN-SUFFIX,media
+  - DOMAIN-SUFFIX,melbourne
+  - DOMAIN-SUFFIX,memorial
+  - DOMAIN-SUFFIX,menu
+  - DOMAIN-SUFFIX,mg
+  - DOMAIN-SUFFIX,miami
+  - DOMAIN-SUFFIX,milan
+  - DOMAIN-SUFFIX,mk
+  - DOMAIN-SUFFIX,ml
+  - DOMAIN-SUFFIX,mm
+  - DOMAIN-SUFFIX,mn
+  - DOMAIN-SUFFIX,mo
+  - DOMAIN-SUFFIX,mobi
+  - DOMAIN-SUFFIX,money
+  - DOMAIN-SUFFIX,monster
+  - DOMAIN-SUFFIX,mortgage
+  - DOMAIN-SUFFIX,moscow
+  - DOMAIN-SUFFIX,motel
+  - DOMAIN-SUFFIX,movie
+  - DOMAIN-SUFFIX,mp
+  - DOMAIN-SUFFIX,mq
+  - DOMAIN-SUFFIX,mt
+  - DOMAIN-SUFFIX,mu
+  - DOMAIN-SUFFIX,mw
+  - DOMAIN-SUFFIX,mx
+  - DOMAIN-SUFFIX,my
+  - DOMAIN-SUFFIX,mz
+  - DOMAIN-SUFFIX,na
+  - DOMAIN-SUFFIX,nagoya
+  - DOMAIN-SUFFIX,name
+  - DOMAIN-SUFFIX,nc
+  - DOMAIN-SUFFIX,ne.jp
+  - DOMAIN-SUFFIX,ne.kr
+  - DOMAIN-SUFFIX,net.ar
+  - DOMAIN-SUFFIX,net.au
+  - DOMAIN-SUFFIX,net.br
+  - DOMAIN-SUFFIX,net.hk
+  - DOMAIN-SUFFIX,net.id
+  - DOMAIN-SUFFIX,net.in
+  - DOMAIN-SUFFIX,net.mx
+  - DOMAIN-SUFFIX,net.nz
+  - DOMAIN-SUFFIX,net.tw
+  - DOMAIN-SUFFIX,net.uk
+  - DOMAIN-SUFFIX,net.za
+  - DOMAIN-SUFFIX,network
+  - DOMAIN-SUFFIX,news
+  - DOMAIN-SUFFIX,ng
+  - DOMAIN-SUFFIX,ni
+  - DOMAIN-SUFFIX,ninja
+  - DOMAIN-SUFFIX,nl
+  - DOMAIN-SUFFIX,no
+  - DOMAIN-SUFFIX,np
+  - DOMAIN-SUFFIX,nu
+  - DOMAIN-SUFFIX,nyc
+  - DOMAIN-SUFFIX,nz
+  - DOMAIN-SUFFIX,om
+  - DOMAIN-SUFFIX,online
+  - DOMAIN-SUFFIX,or.jp
+  - DOMAIN-SUFFIX,or.kr
+  - DOMAIN-SUFFIX,org.au
+  - DOMAIN-SUFFIX,org.br
+  - DOMAIN-SUFFIX,org.hk
+  - DOMAIN-SUFFIX,org.in
+  - DOMAIN-SUFFIX,org.tw
+  - DOMAIN-SUFFIX,org.uk
+  - DOMAIN-SUFFIX,organic
+  - DOMAIN-SUFFIX,osaka
+  - DOMAIN-SUFFIX,pa
+  - DOMAIN-SUFFIX,paris
+  - DOMAIN-SUFFIX,partners
+  - DOMAIN-SUFFIX,parts
+  - DOMAIN-SUFFIX,pe
+  - DOMAIN-SUFFIX,pf
+  - DOMAIN-SUFFIX,pg
+  - DOMAIN-SUFFIX,ph
+  - DOMAIN-SUFFIX,photography
+  - DOMAIN-SUFFIX,photos
+  - DOMAIN-SUFFIX,physio
+  - DOMAIN-SUFFIX,pics
+  - DOMAIN-SUFFIX,pizza
+  - DOMAIN-SUFFIX,pk
+  - DOMAIN-SUFFIX,pl
+  - DOMAIN-SUFFIX,place
+  - DOMAIN-SUFFIX,plumbing
+  - DOMAIN-SUFFIX,pm
+  - DOMAIN-SUFFIX,poker
+  - DOMAIN-SUFFIX,pro
+  - DOMAIN-SUFFIX,productions
+  - DOMAIN-SUFFIX,properties
+  - DOMAIN-SUFFIX,pt
+  - DOMAIN-SUFFIX,pub
+  - DOMAIN-SUFFIX,pw
+  - DOMAIN-SUFFIX,py
+  - DOMAIN-SUFFIX,qa
+  - DOMAIN-SUFFIX,qpon
+  - DOMAIN-SUFFIX,quebec
+  - DOMAIN-SUFFIX,racing
+  - DOMAIN-SUFFIX,re
+  - DOMAIN-SUFFIX,realestate
+  - DOMAIN-SUFFIX,realtor
+  - DOMAIN-SUFFIX,realty
+  - DOMAIN-SUFFIX,recipes
+  - DOMAIN-SUFFIX,rehab
+  - DOMAIN-SUFFIX,reisen
+  - DOMAIN-SUFFIX,rent
+  - DOMAIN-SUFFIX,rentals
+  - DOMAIN-SUFFIX,repair
+  - DOMAIN-SUFFIX,republican
+  - DOMAIN-SUFFIX,rest
+  - DOMAIN-SUFFIX,restaurant
+  - DOMAIN-SUFFIX,reviews
+  - DOMAIN-SUFFIX,rich
+  - DOMAIN-SUFFIX,rio
+  - DOMAIN-SUFFIX,ro
+  - DOMAIN-SUFFIX,rocks
+  - DOMAIN-SUFFIX,rome
+  - DOMAIN-SUFFIX,rs
+  - DOMAIN-SUFFIX,ru
+  - DOMAIN-SUFFIX,ruhr
+  - DOMAIN-SUFFIX,run
+  - DOMAIN-SUFFIX,sa
+  - DOMAIN-SUFFIX,sale
+  - DOMAIN-SUFFIX,salon
+  - DOMAIN-SUFFIX,sanofi
+  - DOMAIN-SUFFIX,saxo
+  - DOMAIN-SUFFIX,sb
+  - DOMAIN-SUFFIX,sc
+  - DOMAIN-SUFFIX,school
+  - DOMAIN-SUFFIX,scot
+  - DOMAIN-SUFFIX,se
+  - DOMAIN-SUFFIX,services
+  - DOMAIN-SUFFIX,sexy
+  - DOMAIN-SUFFIX,sg
+  - DOMAIN-SUFFIX,shoes
+  - DOMAIN-SUFFIX,shop
+  - DOMAIN-SUFFIX,show
+  - DOMAIN-SUFFIX,si
+  - DOMAIN-SUFFIX,site
+  - DOMAIN-SUFFIX,sk
+  - DOMAIN-SUFFIX,skin
+  - DOMAIN-SUFFIX,skk.moe
+  - DOMAIN-SUFFIX,sm
+  - DOMAIN-SUFFIX,sn
+  - DOMAIN-SUFFIX,sncf
+  - DOMAIN-SUFFIX,solar
+  - DOMAIN-SUFFIX,solutions
+  - DOMAIN-SUFFIX,space
+  - DOMAIN-SUFFIX,sr
+  - DOMAIN-SUFFIX,ss
+  - DOMAIN-SUFFIX,st
+  - DOMAIN-SUFFIX,su
+  - DOMAIN-SUFFIX,supply
+  - DOMAIN-SUFFIX,surgery
+  - DOMAIN-SUFFIX,sv
+  - DOMAIN-SUFFIX,sx
+  - DOMAIN-SUFFIX,sydney
+  - DOMAIN-SUFFIX,systems
+  - DOMAIN-SUFFIX,sz
+  - DOMAIN-SUFFIX,taipei
+  - DOMAIN-SUFFIX,tattoo
+  - DOMAIN-SUFFIX,tax
+  - DOMAIN-SUFFIX,taxi
+  - DOMAIN-SUFFIX,tc
+  - DOMAIN-SUFFIX,team
+  - DOMAIN-SUFFIX,technology
+  - DOMAIN-SUFFIX,tf
+  - DOMAIN-SUFFIX,th
+  - DOMAIN-SUFFIX,tires
+  - DOMAIN-SUFFIX,tj
+  - DOMAIN-SUFFIX,tl
+  - DOMAIN-SUFFIX,tm
+  - DOMAIN-SUFFIX,tn
+  - DOMAIN-SUFFIX,today
+  - DOMAIN-SUFFIX,tokyo
+  - DOMAIN-SUFFIX,tools
+  - DOMAIN-SUFFIX,toshiba
+  - DOMAIN-SUFFIX,tours
+  - DOMAIN-SUFFIX,tr
+  - DOMAIN-SUFFIX,trading
+  - DOMAIN-SUFFIX,training
+  - DOMAIN-SUFFIX,travel
+  - DOMAIN-SUFFIX,tw
+  - DOMAIN-SUFFIX,tz
+  - DOMAIN-SUFFIX,ua
+  - DOMAIN-SUFFIX,uk
+  - DOMAIN-SUFFIX,university
+  - DOMAIN-SUFFIX,us
+  - DOMAIN-SUFFIX,uy
+  - DOMAIN-SUFFIX,vacation
+  - DOMAIN-SUFFIX,ve
+  - DOMAIN-SUFFIX,vegas
+  - DOMAIN-SUFFIX,ventures
+  - DOMAIN-SUFFIX,vision
+  - DOMAIN-SUFFIX,vn
+  - DOMAIN-SUFFIX,watch
+  - DOMAIN-SUFFIX,webcam
+  - DOMAIN-SUFFIX,website
+  - DOMAIN-SUFFIX,wedding
+  - DOMAIN-SUFFIX,wien
+  - DOMAIN-SUFFIX,wines
+  - DOMAIN-SUFFIX,works
+  - DOMAIN-SUFFIX,wtf
+  - DOMAIN-SUFFIX,yoga
+  - DOMAIN-SUFFIX,yokohama
+  - DOMAIN-SUFFIX,za
+  - DOMAIN-SUFFIX,zone
+  - DOMAIN-SUFFIX,zuerich
+  # domains 保持旧域名覆盖语义；all 增加 IP 子网完整覆盖与其他类型精确规则匹配。IP 仅部分交叠不算完整覆盖；不推断两个正则/通配符表达式间的包含关系。 默认：domains。
+  coverage_scope:
+  # suffix_allow/suffix_deny 的后缀列表，按域名标签边界匹配。 默认：[]。
+  suffixes:
+  # 将列表中值完全相等的 DOMAIN-SUFFIX 改为 DOMAIN。 默认：[]。
+  suffix_to_domain:
+  # 最终按 render 文本排序；否则保留先出现的顺序。 默认：false。
+  sort:
+  # 可选覆盖合并：在最终去重后删除被现有 DOMAIN-SUFFIX 或更大 CIDR 完整覆盖的项。默认不合并；不创建更宽后缀、不合并关键词/正则、不跨选项或策略尾字段合并。 默认：false。
+  merge_covered:
+
+# 只影响当前任务的规则/类型/覆盖删除，见 remove。 默认：{}。
+remove:
+  # 删除被这些完整规则覆盖的源项。可与 rules/types 并用，不改变 references 的 mode。覆盖类型范围由 filter.coverage_scope 控制。 默认：[]。
+  coverage:
+  # 本任务整类删除，类型不区分大小写并识别别名；* 删除所有类型。 默认：[]。
+  types:
+  # 精确删除的规则字符串；默认按类型和值，filter.exact_match=line 则区分全部字段与大小写。 默认：[]。
+  rules:
+  # 渲染后的规则文本包含任意项则删除，不区分大小写；空白项忽略。 默认：[]。
+  contains:
+  # 规则值的标记删除，匹配前小写并去 -_.；空白项忽略。 默认：[]。
+  markers:
+
+# 只影响当前任务的规则追加，见 add。 默认：{}。
+add:
+  # 过滤和改写后追加，最终去重；类型删除对追加同样生效。 默认：[]。
+  rules:
+  # false 使追加项接受普通排除判断；regional 和 suffix_to_domain 不对追加重新运行。 默认：true。
+  overrides_exclude:
+
+# 同一处理结果的客户端输出；留空不转换，见 task_convert。 默认：{}。
+convert:
+  # mihomo/sing-box 到输出基础路径的映射，不带扩展名；某客户端留空则不生成该客户端。 默认：{}。
+  outputs:
+    mihomo: rules/mihomo/variants/reject-black
+    sing-box: rules/sing-box/variants/reject-black
+  # 是否参与 --profile local；有 output 时读取仓库已存在的 output 快照，不重新筛选。无 output 时直接处理自身输入。完整处理请用 full。 默认：false。
+  local:
+  # 可选的转换阶段二次过滤，使用 filter 表的 API 字段；通常留空，日常增删统一写任务顶层 filter/remove/add。 默认：{}。
+  filter:
+
+# 可选 IP 集合运算，见 cidr；留空走普通规则筛选。 默认：{}。
+cidr:
+
+# 国家变体专用设置；留空不启用，与 cidr 互斥。 默认：{}。
+regional:
