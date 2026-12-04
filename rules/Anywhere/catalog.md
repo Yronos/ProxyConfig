@@ -1,6 +1,6 @@
 # Anywhere Routing Rule Sets
 
-共 24 个规则集，8,595 条规则。
+共 24 个规则集，8,596 条规则。
 
 | NAME | DESCRIPTION | RULES | SKIPPED |
 | --- | --- | ---: | ---: |
@@ -27,4 +27,4 @@
 | `Streaming` | lite Streaming rules | 227 | 0 |
 | `WeChat` | lite WeChat rules | 9 | 0 |
 | `Domestic` | 中国大陆常见域名 | 875 | 4 |
-| `IP_Domestic` | 中国大陆 IPv4 / IPv6 地址 | 5,167 | 0 |
+| `IP_Domestic` | 中国大陆 IPv4 / IPv6 地址 | 5,168 | 0 |

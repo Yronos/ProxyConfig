@@ -1,7 +1,7 @@
 # NAME: IP_Domestic
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: 中国大陆 IPv4 / IPv6 地址
-# RULES: 5167
+# RULES: 5168
 # SKIPPED: 0
 # SOURCES:
 # - https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/refs/heads/master/List/ip/china_ip.conf
@@ -2712,6 +2712,7 @@ routing = 1
 0,163.227.40.0/23
 0,163.228.0.0/16
 0,163.244.246.0/24
+0,165.99.4.0/24
 0,165.101.70.0/24
 0,166.111.0.0/16
 0,167.139.0.0/16
