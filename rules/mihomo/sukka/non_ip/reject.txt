@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Reject Non-IP
-# Last Updated: 2026-11-30T11:18:09.178Z
-# Size: 370
+# Last Updated: 2026-12-04T10:54:50.473Z
+# Size: 368
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -34,7 +34,7 @@
 #   - https://ublockorigin.pages.dev/thirdparties/easylist-newsletters.txt
 #   - https://ublockorigin.pages.dev/thirdparties/easylist-notifications.txt
 #
-# $content-hash-v1$:S953Iq3NeaV0fmc1Yqbms34gZEdbbsp39wYIfownVSk$
+# $content-hash-v1$:ZIcgl8I5tUHqa354ZYn79jp_fYv9gsVaKhZIJB3-Rso$
 #########################################
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,data
@@ -100,7 +100,6 @@ DOMAIN-SUFFIX,lambda-ix.net
 DOMAIN-SUFFIX,net.mydays.de
 DOMAIN-SUFFIX,newzgames.com
 DOMAIN-SUFFIX,notifysrv.com
-DOMAIN-SUFFIX,p2ptun.qq.com
 DOMAIN-SUFFIX,thecodeil.com
 DOMAIN-SUFFIX,bright-sdk.com
 DOMAIN-SUFFIX,brightdata.com
@@ -109,7 +108,6 @@ DOMAIN,dns2.q2cdn.com
 DOMAIN,hdns.ksyun.com
 DOMAIN,log.mmstat.com
 DOMAIN-SUFFIX,mynextphone.io
-DOMAIN,tp2p.kg.qq.com
 DOMAIN-SUFFIX,wakuwaku.ne.jp
 DOMAIN-SUFFIX,advertising.com
 DOMAIN-SUFFIX,cnzz.mmstat.com

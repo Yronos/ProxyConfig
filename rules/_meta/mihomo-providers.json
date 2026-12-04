@@ -1,4 +1,19 @@
 {
+  "rules/mihomo/RejectSupplements.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null
+  },
+  "rules/mihomo/RejectSupplements.domain.yaml": {
+    "behavior": "domain",
+    "mrs_subset": true,
+    "binary": "rules/mihomo/RejectSupplements.domain.mrs"
+  },
+  "rules/mihomo/RejectSupplements.ipcidr.yaml": {
+    "behavior": "ipcidr",
+    "mrs_subset": true,
+    "binary": "rules/mihomo/RejectSupplements.ipcidr.mrs"
+  },
   "rules/mihomo/lite/AI.yaml": {
     "behavior": "domain",
     "mrs_subset": false,
@@ -16,25 +31,92 @@
     "complete": "rules/mihomo/lite/Amazon.full.yaml",
     "compatibility": true
   },
+  "rules/mihomo/Bahamut.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/Bahamut.mrs"
+  },
+  "rules/mihomo/lite/Bilibili.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/lite/Bilibili.mrs"
+  },
+  "rules/mihomo/Biliintl.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/Biliintl.mrs"
+  },
   "rules/mihomo/lite/CDN.yaml": {
     "behavior": "domain",
     "mrs_subset": false,
     "binary": "rules/mihomo/lite/CDN.mrs"
+  },
+  "rules/mihomo/cf_preferred.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/cf_preferred.mrs"
   },
   "rules/mihomo/lite/Cloudflare.yaml": {
     "behavior": "domain",
     "mrs_subset": false,
     "binary": "rules/mihomo/lite/Cloudflare.mrs"
   },
+  "rules/mihomo/CloudIP/aliyun_non_china.yaml": {
+    "behavior": "ipcidr",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/CloudIP/aliyun_non_china.mrs"
+  },
+  "rules/mihomo/CloudIP/bytedance_non_china.yaml": {
+    "behavior": "ipcidr",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/CloudIP/bytedance_non_china.mrs"
+  },
+  "rules/mihomo/CloudIP/huawei_non_china.yaml": {
+    "behavior": "ipcidr",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/CloudIP/huawei_non_china.mrs"
+  },
+  "rules/mihomo/CloudIP/tencent_non_china.yaml": {
+    "behavior": "ipcidr",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/CloudIP/tencent_non_china.mrs"
+  },
   "rules/mihomo/lite/connectivity_check.yaml": {
     "behavior": "domain",
     "mrs_subset": false,
     "binary": "rules/mihomo/lite/connectivity_check.mrs"
   },
+  "rules/mihomo/DirectSupplements.full.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null
+  },
+  "rules/mihomo/DirectSupplements.yaml": {
+    "behavior": "domain",
+    "mrs_subset": true,
+    "binary": "rules/mihomo/DirectSupplements.mrs",
+    "complete": "rules/mihomo/DirectSupplements.full.yaml",
+    "compatibility": true
+  },
   "rules/mihomo/lite/Discord.yaml": {
     "behavior": "domain",
     "mrs_subset": false,
     "binary": "rules/mihomo/lite/Discord.mrs"
+  },
+  "rules/mihomo/rule-set/apple_cdn.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/rule-set/apple_cdn.mrs"
+  },
+  "rules/mihomo/rule-set/cdn.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/rule-set/cdn.mrs"
+  },
+  "rules/mihomo/rule-set/download.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/rule-set/download.mrs"
   },
   "rules/mihomo/lite/Domestic.yaml": {
     "behavior": "domain",
@@ -45,6 +127,11 @@
     "behavior": "domain",
     "mrs_subset": false,
     "binary": "rules/mihomo/lite/Meta.mrs"
+  },
+  "rules/mihomo/ForceDirect.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/ForceDirect.mrs"
   },
   "rules/mihomo/lite/GitHub.yaml": {
     "behavior": "domain",
@@ -85,65 +172,6 @@
     "mrs_subset": false,
     "binary": "rules/mihomo/lite/Microsoft.mrs"
   },
-  "rules/mihomo/lite/Reddit.yaml": {
-    "behavior": "domain",
-    "mrs_subset": false,
-    "binary": "rules/mihomo/lite/Reddit.mrs"
-  },
-  "rules/mihomo/lite/reject.yaml": {
-    "behavior": "domain",
-    "mrs_subset": false,
-    "binary": "rules/mihomo/lite/reject.mrs"
-  },
-  "rules/mihomo/lite/Streaming.full.yaml": {
-    "behavior": "classical",
-    "mrs_subset": false,
-    "binary": null
-  },
-  "rules/mihomo/lite/Streaming.yaml": {
-    "behavior": "domain",
-    "mrs_subset": true,
-    "binary": "rules/mihomo/lite/Streaming.mrs",
-    "complete": "rules/mihomo/lite/Streaming.full.yaml",
-    "compatibility": true
-  },
-  "rules/mihomo/lite/Twitter.yaml": {
-    "behavior": "domain",
-    "mrs_subset": false,
-    "binary": "rules/mihomo/lite/Twitter.mrs"
-  },
-  "rules/mihomo/lite/YouTube.yaml": {
-    "behavior": "domain",
-    "mrs_subset": false,
-    "binary": "rules/mihomo/lite/YouTube.mrs"
-  },
-  "rules/mihomo/Bahamut.yaml": {
-    "behavior": "domain",
-    "mrs_subset": false,
-    "binary": "rules/mihomo/Bahamut.mrs"
-  },
-  "rules/mihomo/Biliintl.yaml": {
-    "behavior": "domain",
-    "mrs_subset": false,
-    "binary": "rules/mihomo/Biliintl.mrs"
-  },
-  "rules/mihomo/DirectSupplements.full.yaml": {
-    "behavior": "classical",
-    "mrs_subset": false,
-    "binary": null
-  },
-  "rules/mihomo/DirectSupplements.yaml": {
-    "behavior": "domain",
-    "mrs_subset": true,
-    "binary": "rules/mihomo/DirectSupplements.mrs",
-    "complete": "rules/mihomo/DirectSupplements.full.yaml",
-    "compatibility": true
-  },
-  "rules/mihomo/ForceDirect.yaml": {
-    "behavior": "domain",
-    "mrs_subset": false,
-    "binary": "rules/mihomo/ForceDirect.mrs"
-  },
   "rules/mihomo/ProxyDownload.yaml": {
     "behavior": "domain",
     "mrs_subset": false,
@@ -181,75 +209,47 @@
     "mrs_subset": false,
     "binary": "rules/mihomo/ProxyUS.mrs"
   },
-  "rules/mihomo/cf_preferred.yaml": {
+  "rules/mihomo/lite/Reddit.yaml": {
     "behavior": "domain",
     "mrs_subset": false,
-    "binary": "rules/mihomo/cf_preferred.mrs"
-  },
-  "rules/mihomo/lite/Bilibili.yaml": {
-    "behavior": "domain",
-    "mrs_subset": false,
-    "binary": "rules/mihomo/lite/Bilibili.mrs"
-  },
-  "rules/mihomo/RejectSupplements.yaml": {
-    "behavior": "classical",
-    "mrs_subset": false,
-    "binary": null
-  },
-  "rules/mihomo/RejectSupplements.domain.yaml": {
-    "behavior": "domain",
-    "mrs_subset": true,
-    "binary": "rules/mihomo/RejectSupplements.domain.mrs"
-  },
-  "rules/mihomo/RejectSupplements.ipcidr.yaml": {
-    "behavior": "ipcidr",
-    "mrs_subset": true,
-    "binary": "rules/mihomo/RejectSupplements.ipcidr.mrs"
-  },
-  "rules/mihomo/CloudIP/aliyun_non_china.yaml": {
-    "behavior": "ipcidr",
-    "mrs_subset": false,
-    "binary": "rules/mihomo/CloudIP/aliyun_non_china.mrs"
-  },
-  "rules/mihomo/CloudIP/bytedance_non_china.yaml": {
-    "behavior": "ipcidr",
-    "mrs_subset": false,
-    "binary": "rules/mihomo/CloudIP/bytedance_non_china.mrs"
-  },
-  "rules/mihomo/CloudIP/huawei_non_china.yaml": {
-    "behavior": "ipcidr",
-    "mrs_subset": false,
-    "binary": "rules/mihomo/CloudIP/huawei_non_china.mrs"
-  },
-  "rules/mihomo/CloudIP/tencent_non_china.yaml": {
-    "behavior": "ipcidr",
-    "mrs_subset": false,
-    "binary": "rules/mihomo/CloudIP/tencent_non_china.mrs"
-  },
-  "rules/mihomo/rule-set/apple_cdn.yaml": {
-    "behavior": "domain",
-    "mrs_subset": false,
-    "binary": "rules/mihomo/rule-set/apple_cdn.mrs"
-  },
-  "rules/mihomo/rule-set/cdn.yaml": {
-    "behavior": "domain",
-    "mrs_subset": false,
-    "binary": "rules/mihomo/rule-set/cdn.mrs"
-  },
-  "rules/mihomo/rule-set/download.yaml": {
-    "behavior": "domain",
-    "mrs_subset": false,
-    "binary": "rules/mihomo/rule-set/download.mrs"
+    "binary": "rules/mihomo/lite/Reddit.mrs"
   },
   "rules/mihomo/RejectDesktop.yaml": {
     "behavior": "domain",
     "mrs_subset": false,
     "binary": "rules/mihomo/RejectDesktop.mrs"
   },
+  "rules/mihomo/lite/reject.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/lite/reject.mrs"
+  },
   "rules/mihomo/RejectIP/sukka_reject_ip_contain_china.yaml": {
     "behavior": "ipcidr",
     "mrs_subset": false,
     "binary": "rules/mihomo/RejectIP/sukka_reject_ip_contain_china.mrs"
+  },
+  "rules/mihomo/lite/Streaming.full.yaml": {
+    "behavior": "classical",
+    "mrs_subset": false,
+    "binary": null
+  },
+  "rules/mihomo/lite/Streaming.yaml": {
+    "behavior": "domain",
+    "mrs_subset": true,
+    "binary": "rules/mihomo/lite/Streaming.mrs",
+    "complete": "rules/mihomo/lite/Streaming.full.yaml",
+    "compatibility": true
+  },
+  "rules/mihomo/lite/Twitter.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/lite/Twitter.mrs"
+  },
+  "rules/mihomo/lite/YouTube.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/lite/YouTube.mrs"
   },
   "rules/mihomo/sukka/domainset/apple_cdn.yaml": {
     "behavior": "domain",
