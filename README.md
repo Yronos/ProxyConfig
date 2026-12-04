@@ -2,7 +2,7 @@
 
 # ProxyConfig
 
-Rule generation is maintained by **Rules v2**. See the [configuration guide](auto/General/MIGRATION.md), [production operations and compatibility notes](auto/General/PRODUCTION.md), and [deployment verification](auto/General/DEPLOYMENT.md).
+Rule generation is maintained by **Rules v2**. Start with the [documentation index](auto/General/README_V2.md), [step-by-step guide](auto/General/docs/USAGE.md), [runnable examples](auto/General/examples/README.md), and [production operations](auto/General/PRODUCTION.md).
 
 Based on modularization, you can combine and match according to the following order and delete the configuration according to your needs
 

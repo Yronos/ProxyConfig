@@ -1,3 +1,5 @@
+> 当前公共接口、参数、增量构建及历史归档位置见 [README_V2.md](README_V2.md)。旧 Python/Node 实现已集中至 auto/legacy-python、auto/legacy-node；归档内脚本须恢复原路径才可用于历史回退。
+
 # 使用、GitHub 测试与正式切换
 
 本文件针对当前仓库的改写版，配合 `README_V2.md`（配置和处理语义）及 `VERIFICATION.md`（实际验证记录）使用。目录名为 `auto/General/`。

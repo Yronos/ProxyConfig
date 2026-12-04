@@ -1,0 +1,10 @@
+{
+  "id": "keep-covered-rules",
+  "sources": [
+    {
+      "path": "auto/General/examples/file-filtering/source.list",
+      "format": "rules"
+    }
+  ],
+  "output": "rules/examples/keep-covered-rules.list"
+}

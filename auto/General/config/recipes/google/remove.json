@@ -102,7 +102,9 @@
     "PROCESS-NAME,BackupandSync"
   ],
   "contains": [
-    ".cn",
     "-cn."
+  ],
+  "coverage": [
+    "DOMAIN-SUFFIX,cn"
   ]
 }

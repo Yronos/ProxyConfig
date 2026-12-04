@@ -1,15 +1,26 @@
 name: Sync workflows
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - main
     paths:
       - ".github/workflows/**"
 
+permissions:
+  contents: read
+
+# 防止两次入口同步同时向 rm 写入；始终以最新 main 的工作流为准。
+concurrency:
+  group: sync-workflows-rm
+  cancel-in-progress: false
+
 jobs:
   sync-to-rm:
+    if: github.ref_name == 'main' || github.ref_name == 'rm'
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     permissions:
       contents: write
     steps:
@@ -18,6 +29,7 @@ jobs:
         with:
           ref: main
           path: main-repo # 检出到子目录
+          persist-credentials: false
 
       - name: Checkout rm branch
         uses: actions/checkout@v4
@@ -27,18 +39,21 @@ jobs:
 
       - name: Sync workflow files
         run: |
+          set -euo pipefail
           # 用 main 的 workflows 目录覆盖 rm 的对应目录
           rsync -av --delete main-repo/.github/workflows/ rm-repo/.github/workflows/
 
       - name: Commit and push if changed
         run: |
+          set -euo pipefail
           cd rm-repo
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
-          if [[ -n $(git status --porcelain) ]]; then
-            git add .github/workflows
-            git commit -m "Sync workflows"
+          git add --all -- .github/workflows
+          if ! git diff --cached --quiet; then
+            # 只提交工作流目录，不向 rm 合并 main 的源码或产物。
+            git commit -m "Sync workflows from main"
             git push origin rm
           else
             echo "No changes to sync."

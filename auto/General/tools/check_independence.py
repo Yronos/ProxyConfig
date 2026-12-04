@@ -1,0 +1,43 @@
+"""在不包含历史归档的临时目录中运行真实入口，验证旧目录可以整体移除。"""
+import json
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+import tempfile
+
+GENERAL = Path(__file__).resolve().parents[1]
+ROOT = GENERAL.parents[1]
+sys.path.insert(0, str(GENERAL))
+from rulekit.config import load
+
+
+def main():
+    config = load(GENERAL / 'config/pipeline.json')
+    with tempfile.TemporaryDirectory(prefix='rulekit-independent-') as temporary:
+        isolated = Path(temporary)
+        # 明确白名单复制活动实现，测试目录本身没有任何 legacy 目录。
+        for relative in ('auto/General/rulekit', 'auto/General/config', 'auto/mihomo', 'auto/sing-box'):
+            shutil.copytree(ROOT / relative, isolated / relative, ignore=shutil.ignore_patterns('__pycache__', 'node_modules'))
+        shutil.copy2(ROOT / 'auto/build.py', isolated / 'auto/build.py')
+        paths = {item['source']['path'] for item in config['conversions']
+                 if item.get('local', True) and 'path' in item['source']}
+        for item in config.get('manual', []):
+            paths.update(path.relative_to(ROOT).as_posix() for path in ROOT.glob(item['glob']))
+        for relative in paths:
+            destination = isolated / relative
+            destination.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(ROOT / relative, destination)
+        for flags in (['--plan'], ['--profile', 'local', '--offline']):
+            process = subprocess.run([sys.executable, '-I', '-X', 'utf8', str(isolated / 'auto/build.py'), *flags],
+                                     cwd=isolated, capture_output=True, text=True, encoding='utf-8', timeout=120)
+            if process.returncode:
+                raise RuntimeError(process.stdout + process.stderr)
+        report = json.loads((isolated / config['output_root'] / 'build-report.json').read_text(encoding='utf-8'))
+        if not report['files']:
+            raise RuntimeError('独立性检查没有生成任何转换产物')
+        print(f"Archive independence passed: {len(report['files'])} files built without historical scripts or dependencies.")
+
+
+if __name__ == '__main__':
+    main()

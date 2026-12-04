@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""新版统一入口：python auto/build.py --help。旧脚本保持原样便于对比。"""
+"""统一入口：python auto/build.py --help；使用说明见 General/README_V2.md。"""
 from pathlib import Path
 import sys
 
-# 不导入旧 General/__init__.py；旧 io.py 含空字节，留待用户对比后迁移。
+# 以稳定包名加载公共实现；不依赖任何历史脚本。
 sys.path.insert(0, str(Path(__file__).resolve().parent / "General"))
 from rulekit.cli import main
 

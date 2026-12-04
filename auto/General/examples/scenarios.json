@@ -1,0 +1,74 @@
+[
+  {
+    "id": "merge-disabled",
+    "description": "默认只精确去重，不删除被现有后缀覆盖的 DOMAIN。",
+    "input": "DOMAIN,a.example.com\nDOMAIN,a.example.com\nDOMAIN-SUFFIX,example.com",
+    "policy": {},
+    "expected": ["DOMAIN,a.example.com", "DOMAIN-SUFFIX,example.com"]
+  },
+  {
+    "id": "merge-opt-in",
+    "description": "仅显式开启才移除已有后缀覆盖的项，不创建新后缀规则。",
+    "input": "DOMAIN,a.example.com\nDOMAIN-SUFFIX,example.com\nDOMAIN-KEYWORD,example",
+    "policy": {"merge_covered": true},
+    "expected": ["DOMAIN-SUFFIX,example.com", "DOMAIN-KEYWORD,example"]
+  },
+  {
+    "id": "merge-dedupe",
+    "description": "保留首条及顺序；域名大小写被规范化，no-resolve 选项保留。",
+    "input": "DOMAIN,A.test\nDOMAIN,a.test\nIP-CIDR,192.0.2.1/24,no-resolve",
+    "policy": {},
+    "expected": ["DOMAIN,a.test", "IP-CIDR,192.0.2.0/24,no-resolve"]
+  },
+  {
+    "id": "remove-types",
+    "description": "API 使用 drop_types；配方同义配置是 remove.json 的 types。追加也不能恢复禁止类型。",
+    "input": "DOMAIN,video.test\nUSER-AGENT,InstantVideo.US*\nUSER-AGENT,Prime%20Video*",
+    "policy": {"drop_types": ["USER-AGENT"], "add": ["USER-AGENT,Added*"]},
+    "expected": ["DOMAIN,video.test"]
+  },
+  {
+    "id": "add-priority",
+    "description": "overrides_exclude=true 使追加恢复普通排除，默认即为 true。",
+    "input": "DOMAIN,a.test\nDOMAIN,b.test",
+    "policy": {"remove": ["DOMAIN,a.test"], "add": ["DOMAIN,a.test"], "sort": true},
+    "expected": ["DOMAIN,a.test", "DOMAIN,b.test"]
+  },
+  {
+    "id": "respect-exclusions",
+    "description": "false 时追加也接受精确排除。",
+    "input": "DOMAIN,a.test\nDOMAIN,b.test",
+    "policy": {"remove": ["DOMAIN,a.test"], "add": ["DOMAIN,a.test"], "add_overrides_exclude": false},
+    "expected": ["DOMAIN,b.test"]
+  },
+  {
+    "id": "coverage",
+    "description": "uncovered 移除被参照后缀覆盖的规则，不误删 badexample.test。",
+    "input": "DOMAIN,a.example.test\nDOMAIN,badexample.test",
+    "references": "DOMAIN-SUFFIX,example.test",
+    "policy": {"mode": "uncovered"},
+    "expected": ["DOMAIN,badexample.test"]
+  },
+  {
+    "id": "suffix-allow",
+    "description": "domainset 解析 . 前缀为 DOMAIN-SUFFIX。",
+    "format": "domainset",
+    "input": ".a.cn\n.b.com",
+    "policy": {"mode": "suffix_allow", "suffixes": ["cn"]},
+    "expected": ["DOMAIN-SUFFIX,a.cn"]
+  },
+  {
+    "id": "regional",
+    "description": "达到两个不同区域变体时剔除区域项，保留通用域。",
+    "input": "DOMAIN,video.cn\nDOMAIN,video.co.uk\nDOMAIN,video.com",
+    "policy": {"mode": "regional", "threshold": 2, "regional_tlds": ["cn", "uk"], "second_level_indicators": ["co"], "special_purpose_cctlds": ["io"], "generic_tlds": ["com"]},
+    "expected": ["DOMAIN,video.com"]
+  },
+  {
+    "id": "rewrite-and-markers",
+    "description": "标记删除与后缀改精确域名；两者均在公共过滤层。",
+    "input": "DOMAIN,tracking-marker.test\nDOMAIN-SUFFIX,api.test",
+    "policy": {"remove_markers": ["tracking_marker"], "suffix_to_domain": ["api.test"]},
+    "expected": ["DOMAIN,api.test"]
+  }
+]

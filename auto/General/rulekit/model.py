@@ -1,5 +1,5 @@
 """中间表示：保留规则类型，避免把域名、IP 和进程规则混成纯文本值。"""
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 import ipaddress
 import re
 
@@ -15,6 +15,8 @@ class Rule:
     kind: str
     value: str
     options: tuple[str, ...] = ()
+    # 严格文本匹配保留源行；不参与普通规则等价比较和客户端渲染。
+    original: str | None = field(default=None, compare=False)
 
     @property
     def key(self):
@@ -67,19 +69,19 @@ def parse(text: str, format: str = "rules") -> list[Rule]:
                 value = str(net)
                 if kind == "IP-CIDR" and net.version == 6:
                     kind = "IP-CIDR6"
-            result.append(Rule(kind, value, options))
+            result.append(Rule(kind, value, options, line))
         except ValueError as error:
             raise ValueError(f"第 {number} 行 {line!r}: {error}") from error
     return result
 
 
-def unique(rules):
+def unique(rules, *, exact_line=False):
     """集合辅助去重，保持首条规则及顺序，复杂度 O(n)。"""
     seen = set()
     output = []
     for rule in rules:
         # no-resolve 会影响行为，不能在格式转换时丢失。
-        key = (rule.key, rule.options)
+        key = (rule.original or rule.render()) if exact_line else (rule.key, rule.options)
         if key not in seen:
             seen.add(key)
             output.append(rule)

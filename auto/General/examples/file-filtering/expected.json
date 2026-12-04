@@ -1,0 +1,92 @@
+{
+  "remove-files": [
+    "DOMAIN,Keep.Example",
+    "DOMAIN,app.example.com",
+    "DOMAIN,badexample.com",
+    "DOMAIN-SUFFIX,example.com",
+    "DOMAIN-WILDCARD,*.wild.example",
+    "IP-CIDR,192.0.2.0/24,no-resolve",
+    "IP-CIDR,198.51.100.0/24",
+    "IP-CIDR6,2001:db8:1::/48",
+    "IP-ASN,64512",
+    "GEOIP,CN",
+    "URL-REGEX,^https://example[.]test/[0-9]{1,3}$",
+    "DOMAIN,policy.example,ProxyB"
+  ],
+  "extract-covered": [
+    "DOMAIN,app.example.com",
+    "DOMAIN-SUFFIX,example.com",
+    "IP-CIDR,192.0.2.0/24",
+    "IP-CIDR6,2001:db8:1::/48",
+    "PROCESS-NAME,VideoApp"
+  ],
+  "remove-rules": [
+    "DOMAIN,Keep.Example",
+    "DOMAIN,app.example.com",
+    "DOMAIN,badexample.com",
+    "IP-CIDR,192.0.2.0/24,no-resolve",
+    "IP-CIDR,198.51.100.0/24",
+    "DOMAIN,policy.example,ProxyA",
+    "DOMAIN,policy.example,ProxyB"
+  ],
+  "add-rules": [
+    "DOMAIN,Keep.Example",
+    "DOMAIN,remove.example",
+    "DOMAIN,app.example.com",
+    "DOMAIN,badexample.com",
+    "DOMAIN-SUFFIX,example.com",
+    "DOMAIN-WILDCARD,*.wild.example",
+    "IP-CIDR,192.0.2.0/24",
+    "IP-CIDR,192.0.2.0/24,no-resolve",
+    "IP-CIDR,198.51.100.0/24",
+    "IP-CIDR6,2001:db8:1::/48",
+    "IP-ASN,64512",
+    "GEOIP,CN",
+    "USER-AGENT,Prime%20Video*",
+    "URL-REGEX,^https://example[.]test/[0-9]{1,3}$",
+    "PROCESS-NAME,VideoApp",
+    "DOMAIN,policy.example,ProxyA",
+    "DOMAIN,policy.example,ProxyB",
+    "DOMAIN,new.example",
+    "USER-AGENT,Added*",
+    "URL-REGEX,^https://new[.]example/",
+    "PROCESS-NAME,NewApp"
+  ],
+  "keep-covered-rules": [
+    "DOMAIN,app.example.com",
+    "DOMAIN,badexample.com",
+    "DOMAIN-SUFFIX,example.com"
+  ],
+  "remove-covered-rules": [
+    "DOMAIN,Keep.Example",
+    "DOMAIN,remove.example",
+    "DOMAIN-WILDCARD,*.wild.example",
+    "IP-CIDR,192.0.2.0/24",
+    "IP-CIDR,192.0.2.0/24,no-resolve",
+    "IP-CIDR,198.51.100.0/24",
+    "IP-CIDR6,2001:db8:1::/48",
+    "IP-ASN,64512",
+    "GEOIP,CN",
+    "USER-AGENT,Prime%20Video*",
+    "URL-REGEX,^https://example[.]test/[0-9]{1,3}$",
+    "PROCESS-NAME,VideoApp",
+    "DOMAIN,policy.example,ProxyA",
+    "DOMAIN,policy.example,ProxyB"
+  ],
+  "remove-types": [
+    "DOMAIN,Keep.Example",
+    "DOMAIN,remove.example",
+    "DOMAIN,app.example.com",
+    "DOMAIN,badexample.com",
+    "DOMAIN-SUFFIX,example.com",
+    "IP-CIDR,192.0.2.0/24",
+    "IP-CIDR,192.0.2.0/24,no-resolve",
+    "IP-CIDR,198.51.100.0/24",
+    "IP-CIDR6,2001:db8:1::/48",
+    "IP-ASN,64512",
+    "GEOIP,CN",
+    "PROCESS-NAME,VideoApp",
+    "DOMAIN,policy.example,ProxyA",
+    "DOMAIN,policy.example,ProxyB"
+  ]
+}

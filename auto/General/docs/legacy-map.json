@@ -1,0 +1,208 @@
+{
+  "files": [
+    {
+      "original": "auto/filter_adavenue.py",
+      "archived": "auto/legacy-python/filter_adavenue.py",
+      "sha256": "d68c5371c83086a7ad2811f026347caa3bd139b6dc6c5b4e11257de67c414c46"
+    },
+    {
+      "original": "auto/filter_ai.py",
+      "archived": "auto/legacy-python/filter_ai.py",
+      "sha256": "ff025cc8e4f41b9b3a2331c858fdcdd6f0f90b587ca44a04735d65651d56c3df"
+    },
+    {
+      "original": "auto/filter_amazon.py",
+      "archived": "auto/legacy-python/filter_amazon.py",
+      "sha256": "ba8bedf9b666833aa6266e71d54851df952bef7897c03a934318cadf094cac1b"
+    },
+    {
+      "original": "auto/filter_cdn.py",
+      "archived": "auto/legacy-python/filter_cdn.py",
+      "sha256": "29cd746e89b05e5cd8f8eebbd82d1ada77bc60b4e2a4a0da0259e05cab6887d5"
+    },
+    {
+      "original": "auto/filter_cloudflare.py",
+      "archived": "auto/legacy-python/filter_cloudflare.py",
+      "sha256": "8ebc8b408549ff2a3cbbcee3ab81a2b31022fad4b30d4eb0aba740240721cda2"
+    },
+    {
+      "original": "auto/filter_connectivity_check.py",
+      "archived": "auto/legacy-python/filter_connectivity_check.py",
+      "sha256": "9a700e4884e812c14fb7c8901cacc35e761c649898ee9f1f23b349ebbb24b01e"
+    },
+    {
+      "original": "auto/filter_countries.py",
+      "archived": "auto/legacy-python/filter_countries.py",
+      "sha256": "72255b1373f68b89d966831860ea4e60dd9eb362a77e0a3bba084afbaf85be40"
+    },
+    {
+      "original": "auto/filter_discord.py",
+      "archived": "auto/legacy-python/filter_discord.py",
+      "sha256": "cf0a3c93558ce65776bee181dc96af39c5a8decb6eed1b8f6338ce7ba06b11dc"
+    },
+    {
+      "original": "auto/filter_domestic.py",
+      "archived": "auto/legacy-python/filter_domestic.py",
+      "sha256": "6180c55f4cf4c104da8b359dccdeea1cc2531494d06757e7e2330363ba5aa8ee"
+    },
+    {
+      "original": "auto/filter_facebook.py",
+      "archived": "auto/legacy-python/filter_facebook.py",
+      "sha256": "5b4c86cfaecb7a620f7c935646da7ef3f90c4359fd507d74a4da1e35f809bb64"
+    },
+    {
+      "original": "auto/filter_github.py",
+      "archived": "auto/legacy-python/filter_github.py",
+      "sha256": "1bfc5c69a6393e2fb38c6a1c8b03ec9b2138f2c001ddd32ccd0929d74e6603e8"
+    },
+    {
+      "original": "auto/filter_global.py",
+      "archived": "auto/legacy-python/filter_global.py",
+      "sha256": "b1943c04b151f3170d7e6843b595f328a01e23e83acad555af0bfab7010e8bde"
+    },
+    {
+      "original": "auto/filter_google.py",
+      "archived": "auto/legacy-python/filter_google.py",
+      "sha256": "d61d007830f6c67e845997543ce04656ef62c0fa234be251e9660552d4211980"
+    },
+    {
+      "original": "auto/filter_lan.py",
+      "archived": "auto/legacy-python/filter_lan.py",
+      "sha256": "b807927e77097aaf983b158206320f265e9eaacddf5568ada6aba0e2f8153306"
+    },
+    {
+      "original": "auto/filter_microsoft.py",
+      "archived": "auto/legacy-python/filter_microsoft.py",
+      "sha256": "17db87553ad7d6047ba606c1f64bf784574ad3f0d90d0dd59a84bd2d4e5087b8"
+    },
+    {
+      "original": "auto/filter_reddit.py",
+      "archived": "auto/legacy-python/filter_reddit.py",
+      "sha256": "66033250e4b46a136882ce4ed22b33c129d82eb4124c965c6f2db37902bf75e9"
+    },
+    {
+      "original": "auto/filter_reject_black.py",
+      "archived": "auto/legacy-python/filter_reject_black.py",
+      "sha256": "8287e49ac9480f89305c534c5c81b72a40bad2fccdb4eb5077938dd00dd3d9c1"
+    },
+    {
+      "original": "auto/filter_reject_desktop.py",
+      "archived": "auto/legacy-python/filter_reject_desktop.py",
+      "sha256": "911d45cf034611b7c0136d07c091d1c93aaa37087ab2c8d05500dec258848115"
+    },
+    {
+      "original": "auto/filter_reject_white.py",
+      "archived": "auto/legacy-python/filter_reject_white.py",
+      "sha256": "d504a5bf9ab0c99ee27a2ac04ce5b5422a347e0a340f491acf09073da72acb07"
+    },
+    {
+      "original": "auto/filter_streaming.py",
+      "archived": "auto/legacy-python/filter_streaming.py",
+      "sha256": "8271c7d2be10a4488bdf4d8a35cc5d14a3e72db9ce4b23e44918e75d69636afe"
+    },
+    {
+      "original": "auto/filter_twitter.py",
+      "archived": "auto/legacy-python/filter_twitter.py",
+      "sha256": "4089b52025d9b604abdd3e2fad96589c412f683bf3d0339ae9f00a9718d7898d"
+    },
+    {
+      "original": "auto/filter_youtube.py",
+      "archived": "auto/legacy-python/filter_youtube.py",
+      "sha256": "733052937cc082d727bdcce59d4c41fcaf0c26629a60e42dab24aef7ef43ee93"
+    },
+    {
+      "original": "auto/convert_file_json.py",
+      "archived": "auto/legacy-python/convert_file_json.py",
+      "sha256": "a3c820e307aae1a1965c4ebac71b974419c6bda1e812b18838ab91332da0a4e1"
+    },
+    {
+      "original": "auto/convert_file_yaml.py",
+      "archived": "auto/legacy-python/convert_file_yaml.py",
+      "sha256": "89475026becd13ae1addf45bda0c3f70e547441b8a154fb2ab69ed49b5f2b9c5"
+    },
+    {
+      "original": "auto/convert_ruleset.py",
+      "archived": "auto/legacy-python/convert_ruleset.py",
+      "sha256": "fe3f6c3a3b1d5aba020ec769054ca3431b73154c1c103674bb15628462e0bebd"
+    },
+    {
+      "original": "auto/convert_sukka_rules_to_yaml.py",
+      "archived": "auto/legacy-python/convert_sukka_rules_to_yaml.py",
+      "sha256": "eb463a7d5b48161d42729cb8a0bf8e4d05033f86ce3c4a330cef1a4c7254bc29"
+    },
+    {
+      "original": "auto/General/__init__.py",
+      "archived": "auto/legacy-python/General/__init__.py",
+      "sha256": "9f7e25d3354e5b18f447d4b5a7caf5b39f86c012705a8022873d93a165fd66b8"
+    },
+    {
+      "original": "auto/General/io.py",
+      "archived": "auto/legacy-python/General/io.py",
+      "sha256": "e4f52adcf57ba7f4861ec7330162dc4173e97fc24e5294f8b4ae62856190f97b"
+    },
+    {
+      "original": "auto/General/rules.py",
+      "archived": "auto/legacy-python/General/rules.py",
+      "sha256": "ce531c179788c5da78b017f93672183564a1b1a4fe5821b4acd006f635173c81"
+    },
+    {
+      "original": "auto/General/suffix_trie.py",
+      "archived": "auto/legacy-python/General/suffix_trie.py",
+      "sha256": "f6a8137088ce7d0aa4434f797b5ea9e70b062202a54474007f55296057e93999"
+    },
+    {
+      "original": "auto/General/domain_suffix.py",
+      "archived": "auto/legacy-python/General/domain_suffix.py",
+      "sha256": "b03ca9ac17915935b09d38d669716c46c0e51a1744dcd45a52e9340b70f980d4"
+    },
+    {
+      "original": "auto/filter_cloudip.js",
+      "archived": "auto/legacy-node/filter_cloudip.js",
+      "sha256": "c755c5967e29314dd5a01853cb9656166b68ad4b43bab00e078fff92017d23dc"
+    },
+    {
+      "original": "auto/filter_rejectip.js",
+      "archived": "auto/legacy-node/filter_rejectip.js",
+      "sha256": "2c3d19208eeba59e74bce2d55b0e9097f9b6981576fa35a82d76fdb982228a90"
+    },
+    {
+      "original": "package.json",
+      "archived": "auto/legacy-node/package.json",
+      "sha256": "8186b87a9dc8f01ede4e6f3b5fa03fe7b2d2acfef2e58e0a0e205109e05fd065"
+    },
+    {
+      "original": "package-lock.json",
+      "archived": "auto/legacy-node/package-lock.json",
+      "sha256": "0dc381569dbdb627d84c9a3da18320da59b5a1ffc903dda06747b2f92f41edaa"
+    },
+    {
+      "original": "requirements.txt",
+      "archived": "auto/legacy-python/requirements.txt",
+      "sha256": "44ad0a7c3d2363da7f50e056f74a44fc777ed18182e02fb7375802e6eafb9bce"
+    }
+  ],
+  "recipes": {
+    "adavenue": "auto/filter_adavenue.py",
+    "ai": "auto/filter_ai.py",
+    "amazon": "auto/filter_amazon.py",
+    "cdn": "auto/filter_cdn.py",
+    "cloudflare": "auto/filter_cloudflare.py",
+    "connectivity-check": "auto/filter_connectivity_check.py",
+    "discord": "auto/filter_discord.py",
+    "domestic": "auto/filter_domestic.py",
+    "facebook": "auto/filter_facebook.py",
+    "github": "auto/filter_github.py",
+    "global": "auto/filter_global.py",
+    "google": "auto/filter_google.py",
+    "lan": "auto/filter_lan.py",
+    "microsoft": "auto/filter_microsoft.py",
+    "reddit": "auto/filter_reddit.py",
+    "reject-black": "auto/filter_reject_black.py",
+    "reject-desktop": "auto/filter_reject_desktop.py",
+    "reject-white": "auto/filter_reject_white.py",
+    "streaming": "auto/filter_streaming.py",
+    "twitter": "auto/filter_twitter.py",
+    "youtube": "auto/filter_youtube.py"
+  },
+  "hash_basis": "Text: UTF-8 bytes with CRLF normalized to LF; binary containing NUL: original bytes."
+}

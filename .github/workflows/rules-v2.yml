@@ -21,6 +21,10 @@ on:
         description: '正式发布到 main（必须 full + compile + upstream；开发分支禁止发布）'
         type: boolean
         default: false
+      rebuild:
+        description: '忽略计算和编译缓存，重新生成全部产物（仍使用正常下载策略）'
+        type: boolean
+        default: false
   schedule:
     - cron: '17 18 * * *' # 北京时间次日 02:17，默认分支 rm 也会构建 main
   pull_request:
@@ -30,6 +34,8 @@ on:
       - 'auto/mihomo/**'
       - 'auto/sing-box/**'
       - '.github/workflows/rules-v2.yml'
+      - '!auto/General/**/*.md'
+      - '!auto/General/docs/**'
   push:
     paths:
       - 'auto/build.py'
@@ -40,6 +46,8 @@ on:
       - 'rules/mihomo/manual/**'
       - 'rules/sing-box/manual/**'
       - '.github/workflows/rules-v2.yml'
+      - '!auto/General/**/*.md'
+      - '!auto/General/docs/**'
 
 permissions:
   contents: read
@@ -92,6 +100,9 @@ jobs:
           python auto/build.py --plan
           python -m unittest discover -s auto/General/tests -v
           node --test auto/General/rulekit/filter/cidr/operate.test.mjs
+          python auto/General/tools/config_reference.py --check
+          python auto/General/examples/run.py
+          python auto/General/tools/check_independence.py
       - name: Convert existing repository rules
         run: python auto/build.py --profile local --offline
 
@@ -109,18 +120,20 @@ jobs:
         with:
           python-version: '3.11'
       - uses: actions/setup-node@v4
+        if: env.BUILD_PROFILE == 'full'
         with:
           node-version: '22'
           cache: npm
           cache-dependency-path: auto/General/rulekit/filter/cidr/package-lock.json
       - name: Install isolated CIDR dependencies
+        if: env.BUILD_PROFILE == 'full'
         run: npm ci --prefix auto/General/rulekit/filter/cidr --ignore-scripts --no-audit --no-fund
-      - name: Restore source cache
+      - name: Restore source and verified computation cache
         uses: actions/cache@v4
         with:
-          path: auto/General/.cache/sources
-          key: rules-v2-sources-${{ runner.os }}-${{ github.run_id }}-${{ github.run_attempt }}
-          restore-keys: rules-v2-sources-${{ runner.os }}-
+          path: auto/General/.cache
+          key: rules-v2-content-v1-${{ runner.os }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: rules-v2-content-v1-${{ runner.os }}-
       - name: Resolve latest stable compilers
         if: env.COMPILE_RULES == 'true'
         id: versions
@@ -146,9 +159,14 @@ jobs:
           persist-credentials: false
       - name: Build all dependent stages
         shell: bash
+        env:
+          REBUILD_RULES: ${{ github.event_name == 'workflow_dispatch' && inputs.rebuild }}
         run: |
           set -euo pipefail
           args=(--profile "$BUILD_PROFILE")
+          if [[ "$REBUILD_RULES" == true ]]; then
+            args+=(--rebuild)
+          fi
           if [[ "$COMPILE_RULES" == true ]]; then
             args+=(--compile --mihomo-bin "$GITHUB_WORKSPACE/auto/General/.build/bin/mihomo" --sing-box-bin "$GITHUB_WORKSPACE/auto/General/.build/bin/sing-box")
           fi
@@ -159,6 +177,7 @@ jobs:
           if [[ "$COMPILE_RULES" == true ]]; then
             cp auto/General/.build/compiler-lock.json auto/General/.build/current/compiler-lock.json
           fi
+          python auto/General/tools/build_summary.py --report auto/General/.build/current/build-report.json --output "$GITHUB_STEP_SUMMARY"
       - name: Validate publication without writing repository rules
         if: env.BUILD_PROFILE == 'full' && env.COMPILE_RULES == 'true' && env.INCLUDE_UPSTREAM == 'true'
         env:

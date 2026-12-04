@@ -1,0 +1,6 @@
+{
+  "id": "extract-covered",
+  "sources": [{"path": "auto/General/examples/file-filtering/source.list", "format": "rules"}],
+  "references": [{"path": "auto/General/examples/file-filtering/coverage.list", "format": "rules"}],
+  "output": "rules/examples/extract-covered.list"
+}

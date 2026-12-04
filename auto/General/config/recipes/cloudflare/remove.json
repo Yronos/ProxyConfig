@@ -4,7 +4,7 @@
     "DOMAIN-SUFFIX,cloudflareinsights-cn.com",
     "DOMAIN-SUFFIX,cloudflarecn.net"
   ],
-  "contains": [
-    ".cn"
+  "coverage": [
+    "DOMAIN-SUFFIX,cn"
   ]
 }

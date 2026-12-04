@@ -12,9 +12,20 @@ GENERAL = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(GENERAL))
 from rulekit.config import load, plan
 from rulekit.sources import atomic_write, safe_path
+from rulekit.fingerprints import stable_text
 
 MANIFEST = 'rules/_meta/rulekit-manifest.json'
 METADATA = ('build-report.json', 'mihomo-providers.json', 'compiler-lock.json')
+
+
+def publication_properties(report):
+    """影响发布行为的属性；运行编号、计时、输入原文摘要留在本轮审计产物。"""
+    keys = ('targets', 'artifacts', 'aliases', 'unsupported', 'allowed_unsupported', 'compiler_sha256')
+    return {key: report.get(key, [] if key in {'targets', 'artifacts'} else {}) for key in keys}
+
+
+def compiler_properties(lock):
+    return {key: value for key, value in lock.items() if key != 'resolved_at'}
 
 
 def git(root, *args):
@@ -121,6 +132,20 @@ def publication_plan(bundle, root, expected_commit):
     previous = read(previous_path) if previous_path.is_file() else {'version': 1, 'files': {}}
     if previous.get('version') != 1 or not isinstance(previous.get('files'), dict):
         raise ValueError('旧所有权清单无效')
+    # 原始快照/原生规则只变已知日期注释时，保留最近一次有意义发布的完整原文。
+    # 只复用摘要仍与所有权清单一致的仓库文件；本轮 bundle 始终保留实际抓取版本。
+    retained = {}
+    dated = set(report.get('snapshots', [])) | {item['path'] for item in report.get('artifacts', []) if item.get('native')}
+    for name in dated & payloads.keys():
+        current = file_at(root, name)
+        if not current.is_file():
+            continue
+        old, new = current.read_bytes(), payloads[name]
+        if (old != new and hashlib.sha256(old).hexdigest() == previous['files'].get(name)
+                and stable_text(old) == stable_text(new)):
+            retained[name] = {'fetched_sha256': hashlib.sha256(new).hexdigest(),
+                              'published_sha256': hashlib.sha256(old).hexdigest()}
+            payloads[name] = old
     deletions = []
     for name, expected in previous['files'].items():
         file_at(root, name)
@@ -141,6 +166,23 @@ def publication_plan(bundle, root, expected_commit):
             if sha(current) != entry['sha256']:
                 raise ValueError(f'待退役兼容文件与审核快照不同: {name}')
             deletions.append(name)
+    # 所有完整性/所有权校验先完成，再判断发布是否为空操作。
+    content_changed = any(not file_at(root, name).is_file() or file_at(root, name).read_bytes() != data
+                          for name, data in payloads.items() if not name.startswith('rules/_meta/'))
+    metadata_ready = previous_path.is_file() and all(file_at(root, 'rules/_meta/' + name).is_file() for name in METADATA)
+    if metadata_ready and not content_changed and not deletions:
+        old_report = read(file_at(root, 'rules/_meta/build-report.json'))
+        old_lock = read(file_at(root, 'rules/_meta/compiler-lock.json'))
+        ownership_valid = set(previous['files']) == set(payloads) and all(
+            file_at(root, name).is_file() and sha(file_at(root, name)) == value for name, value in previous['files'].items())
+        if (ownership_valid and publication_properties(old_report) == publication_properties(report)
+                and compiler_properties(old_lock) == compiler_properties(read(bundle / 'compiler-lock.json'))
+                and file_at(root, 'rules/_meta/mihomo-providers.json').read_bytes() == payloads['rules/_meta/mihomo-providers.json']):
+            return {}, []
+    if retained:
+        published_report = {**report, 'files': {**report['files'], **{name: entry['published_sha256'] for name, entry in retained.items()}},
+                            'publication': {'retained_date_only': retained}}
+        payloads['rules/_meta/build-report.json'] = (json.dumps(published_report, ensure_ascii=False, indent=2) + '\n').encode()
     manifest = {'version': 1, 'source_commit': expected_commit,
                 'upstream_commit': provenance['upstream_commit'],
                 'files': {name: hashlib.sha256(data).hexdigest() for name, data in sorted(payloads.items())}}

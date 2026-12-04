@@ -1,9 +1,9 @@
 {
-  "mode": "suffix_allow",
-  "suffixes": [
-    "cn",
-    "com",
-    "net",
-    "org"
+  "mode": "covered",
+  "coverage": [
+    "DOMAIN-SUFFIX,cn",
+    "DOMAIN-SUFFIX,com",
+    "DOMAIN-SUFFIX,net",
+    "DOMAIN-SUFFIX,org"
   ]
 }

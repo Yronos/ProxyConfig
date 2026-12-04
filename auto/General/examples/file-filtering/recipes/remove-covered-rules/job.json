@@ -1,0 +1,10 @@
+{
+  "id": "remove-covered-rules",
+  "sources": [
+    {
+      "path": "auto/General/examples/file-filtering/source.list",
+      "format": "rules"
+    }
+  ],
+  "output": "rules/examples/remove-covered-rules.list"
+}

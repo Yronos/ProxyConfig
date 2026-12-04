@@ -1,6 +1,5 @@
 {
   "id": "cloudflare",
-  "legacy": "auto/filter_cloudflare.py",
   "sources": [
     {
       "path": "rules/non_ip/Cloudflare.list",

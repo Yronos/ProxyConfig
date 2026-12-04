@@ -1,0 +1,9 @@
+{
+  "id": "remove-files",
+  "sources": [{"path": "auto/General/examples/file-filtering/source.list", "format": "rules"}],
+  "references": [
+    {"path": "auto/General/examples/file-filtering/remove-a.list", "format": "rules"},
+    {"path": "auto/General/examples/file-filtering/remove-b.list", "format": "rules"}
+  ],
+  "output": "rules/examples/remove-files.list"
+}

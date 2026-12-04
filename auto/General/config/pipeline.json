@@ -3,12 +3,17 @@
   "description": "新版构建配置。相对输入路径以仓库根目录为基准；输出位于独立构建目录。",
   "output_root": "auto/General/.build/current",
   "cache_dir": "auto/General/.cache/sources",
+  "incremental": {
+    "enabled": true,
+    "cache_dir": "auto/General/.cache/artifacts"
+  },
   "workers": 6,
   "network": {
     "timeout": 30,
     "retries": 3,
     "cache_ttl_seconds": 21600,
-    "max_bytes": 134217728
+    "max_bytes": 134217728,
+    "conditional_requests": true
   },
   "targets": [
     "mihomo",

@@ -147,6 +147,50 @@ class PublisherTest(unittest.TestCase):
             publication_plan(self.bundle, self.root, self.commit)
         self.assertFalse((self.root/'rules/example.list').exists())
 
+    def test_run_metadata_alone_does_not_publish(self):
+        apply_files(self.root, *publication_plan(self.bundle, self.root, self.commit))
+        self.report['provenance'].update(github_run_id='new-run', upstream_commit='b' * 40)
+        self.report['incremental'] = {'compile': {'built': 0, 'reused': 1}}
+        self.save_report()
+        lock = json.loads((self.bundle / 'compiler-lock.json').read_text())
+        lock['resolved_at'] = '2026-12-04T00:00:00Z'
+        self.write(self.bundle, 'compiler-lock.json', lock)
+        self.assertEqual(publication_plan(self.bundle, self.root, self.commit), ({}, []))
+        lock['compilers']['mihomo']['version'] = 'v1.2.5'
+        self.report['compilers']['mihomo'] = 'v1.2.5'
+        self.save_report()
+        self.write(self.bundle, 'compiler-lock.json', lock)
+        self.assertIn('rules/_meta/compiler-lock.json', publication_plan(self.bundle, self.root, self.commit)[0])
+
+    def test_date_only_snapshots_are_retained_and_published_hashes_stay_true(self):
+        name = 'rules/original/example.list'
+        original = b'# UPDATED: 2026-12-01 01:02:03\nDOMAIN,a.test\n'
+        self.write(self.bundle, name, original)
+        self.report['files'][name] = hashlib.sha256(original).hexdigest()
+        self.report['snapshots'] = [name]
+        self.save_report()
+        apply_files(self.root, *publication_plan(self.bundle, self.root, self.commit))
+        updated = original.replace(b'12-01', b'12-02')
+        self.write(self.bundle, name, updated)
+        self.report['files'][name] = hashlib.sha256(updated).hexdigest()
+        self.save_report()
+        self.assertEqual(publication_plan(self.bundle, self.root, self.commit), ({}, []))
+        self.write(self.bundle, 'rules/example.list', b'DOMAIN,new.test\n')
+        self.report['files']['rules/example.list'] = sha_for_test = hashlib.sha256(b'DOMAIN,new.test\n').hexdigest()
+        self.save_report()
+        apply_files(self.root, *publication_plan(self.bundle, self.root, self.commit))
+        self.assertEqual((self.root / name).read_bytes(), original)
+        published = json.loads((self.root / 'rules/_meta/build-report.json').read_text())
+        self.assertEqual(published['files'][name], hashlib.sha256(original).hexdigest())
+        self.assertEqual(published['files']['rules/example.list'], sha_for_test)
+        self.assertEqual(published['publication']['retained_date_only'][name]['fetched_sha256'], hashlib.sha256(updated).hexdigest())
+
+    def test_noop_does_not_bypass_complete_bundle_validation(self):
+        apply_files(self.root, *publication_plan(self.bundle, self.root, self.commit))
+        (self.bundle / 'rules/mihomo/example.mrs').unlink()
+        with self.assertRaisesRegex(ValueError, '产物缺失'):
+            publication_plan(self.bundle, self.root, self.commit)
+
     def test_partial_build_missing_binary_and_unknown_conversion_are_rejected(self):
         for update in [{'profile': 'local'}, {'complete': False}, {'compile_requested': False},
                        {'unexpected_unsupported': {'x': ['NEW-RULE,value']}}, {'order': []}]:

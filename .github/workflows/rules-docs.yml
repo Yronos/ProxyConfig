@@ -1,0 +1,39 @@
+name: Rules documentation
+
+on:
+  push:
+    paths:
+      - 'auto/General/**/*.md'
+      - 'auto/General/docs/**'
+      - '.github/workflows/rules-docs.yml'
+  pull_request:
+    paths:
+      - 'auto/General/**/*.md'
+      - 'auto/General/docs/**'
+      - '.github/workflows/rules-docs.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: rules-docs-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  docs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # rm 仅镜像工作流；检查脚本和文档始终来自 main。
+          ref: ${{ github.ref_name == 'rm' && 'main' || github.ref }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Check reference and runnable examples
+        run: |
+          python auto/General/tools/config_reference.py --check
+          python auto/General/examples/run.py --no-cidr
+          python auto/General/tools/check_independence.py

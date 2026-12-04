@@ -18,6 +18,9 @@ from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 import zipfile
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from rulekit.schema import fields
+
 
 def fetch(url, *, api=False):
     headers = {"User-Agent": "ProxyConfig-rulekit/2", "Accept": "application/vnd.github+json" if api else "application/octet-stream"}
@@ -54,9 +57,14 @@ def resolve(config, system=None, machine=None):
     if system not in {"linux", "windows"} or machine not in {"amd64", "x86_64"}:
         raise ValueError(f"安装器支持 Linux/Windows amd64，当前为 {system}/{machine}")
     compilers = {}
+    if not isinstance(config, dict) or set(config) - {'mihomo', 'sing-box', 'description'}:
+        raise ValueError('编译器配置只允许 mihomo、sing-box 和 description')
     for name, entry in config.items():
+        if name == 'description':
+            continue
         if entry.get("channel") != "latest-stable" or "version" in entry:
             raise ValueError(f"{name}: 使用 channel=latest-stable，不填写固定 version")
+        fields(entry, 'compiler', name)
         repository = entry["repository"]
         if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", repository):
             raise ValueError(f"无效 repository: {repository}")

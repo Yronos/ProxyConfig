@@ -1,3 +1,5 @@
+> 当前公共接口、参数、增量构建及历史归档位置见 [README_V2.md](README_V2.md)。旧 Python/Node 实现已集中至 auto/legacy-python、auto/legacy-node；归档内脚本须恢复原路径才可用于历史回退。
+
 # 正式运行与维护
 
 已完成正式合并与首次发布，实际运行、提交和验收记录见 [DEPLOYMENT.md](DEPLOYMENT.md)。
@@ -64,7 +66,7 @@ sing-box 原生空集合使用真实 `rules: []` 编译为空 SRS，保持原地
 
 接管时将已替代的 25 份工作流移至 `.github/legacy-workflows/`，并停用 GitHub 中对应工作流；该目录不会被 Actions 执行。保留原过滤/转换脚本供查阅回退。GeoIP、Anywhere 和工作流同步保留；GeoIP、Anywhere、Rules v2 使用相同发布并发组，且不取消正在执行的任务。
 
-回退前先停用 Rules v2 并等当前运行结束，再从切换前备份分支恢复所需旧代码/规则和 `.github/workflows`，同步该工作流目录到 `rm`，重新启用旧工作流。使用新提交恢复，避免强推或重置覆盖他人的提交。不要同时启用新旧规则发布者。
+回退前先停用 Rules v2 并等当前运行结束，再从切换前提交恢复所需旧代码/规则和 `.github/workflows`，同步该工作流目录到 `rm`，重新启用旧工作流。提交 ID 和 main/rm 的维护边界见 [USAGE.md](docs/USAGE.md) 第 4 节，不依赖已清理的备份分支名。使用新提交恢复，避免强推或重置覆盖他人的提交。不要同时启用新旧规则发布者。
 
 `sync-workflows.yml` 只同步工作流目录。首次切换会直接同步 main/rm 的入口；之后若镜像 job 因 GitHub 凭据权限拒绝修改工作流文件，需要用有工作流写权限的账户同步这一个目录。main 的源码/产物与 rm 的入口应分开维护。
 

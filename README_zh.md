@@ -1,7 +1,7 @@
 [English](https://github.com/Yronos/ProxyConfig/blob/main/README.md) | [中文](https://github.com/Yronos/ProxyConfig/blob/main/README_zh.md)
 # ProxyConfig
 
-规则生成已由 **Rules v2** 接管。配置新增规则见[使用说明](auto/General/MIGRATION.md)，发布与订阅兼容调整见[正式维护说明](auto/General/PRODUCTION.md)，实际上线结果见[验收记录](auto/General/DEPLOYMENT.md)。
+规则生成已由 **Rules v2** 接管。请从[文档索引](auto/General/README_V2.md)开始；新增规则见[逐步使用说明](auto/General/docs/USAGE.md)和[可运行示例](auto/General/examples/README.md)，发布与订阅兼容见[正式维护说明](auto/General/PRODUCTION.md)。
 
 基于模块化，可以按照如下顺序，自行组合搭配，根据需求删减配置
 

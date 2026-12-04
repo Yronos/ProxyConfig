@@ -113,7 +113,9 @@ class PipelineTest(unittest.TestCase):
         for _ in range(2):
             with output_transaction(destination, self.root) as stage, redirect_stdout(io.StringIO()):
                 Builder(config, self.root).build(stage, selected=['b'])
-            snapshots.append({p.relative_to(destination):p.read_bytes() for p in destination.rglob('*') if p.is_file()})
+            # 每轮审计报告包含缓存命中统计；规则与 provider 产物必须逐字节稳定。
+            snapshots.append({p.relative_to(destination):p.read_bytes() for p in destination.rglob('*')
+                              if p.is_file() and p.name != 'build-report.json'})
         self.assertEqual(snapshots[0], snapshots[1])
         self.assertIn('DOMAIN,b.com', (destination / 'rules/b.list').read_text())
         self.assertEqual((self.root / 'rules/a.list').read_text(), 'DOMAIN,b.com')

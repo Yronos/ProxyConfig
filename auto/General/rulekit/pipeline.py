@@ -9,13 +9,18 @@ from pathlib import Path
 import shutil
 import subprocess
 import tempfile
+import time
 
 from .config import plan, producer
 from .convert import load_adapter, render_list
 from .convert.compatibility import preserve_provider
 from .filter import apply
+from .filter.cidr import operate as cidr_operate
 from .filter.native import clean_markers
-from .model import parse
+from .model import Rule, parse
+from .cache import BuildCache
+from .compiler import Compiler
+from .fingerprints import digest, implementation, rule_data
 from .sources import Sources, atomic_write, safe_path
 
 
@@ -62,18 +67,25 @@ def output_transaction(destination, repository):
 
 
 class Builder:
-    def __init__(self, config, root, *, offline=False, compile=False, targets=None, binaries=None):
+    def __init__(self, config, root, *, offline=False, compile=False, targets=None, binaries=None, rebuild=False):
         self.config, self.root = config, Path(root).resolve()
         self.sources = Sources(self.root, safe_path(self.root, config["cache_dir"]), config.get("network"), offline)
         self.compile = compile
         self.targets = targets if targets is not None else config.get("targets", [])
         self.binaries = binaries or {}
+        incremental = config.get("incremental", {})
+        self.cache = BuildCache(safe_path(self.root, incremental.get("cache_dir", str(Path(config["cache_dir"]).parent / "artifacts"))),
+                                incremental.get("enabled", True) and not rebuild)
+        self.code = {stage: implementation(stage) for stage in ("filter", "convert")}
+        self.compiler = Compiler(self.binaries, self.cache, self.code["convert"])
+        self.incremental = {stage: {"built": 0, "reused": 0} for stage in ("filter", "convert", "compile")}
         self.results, self.parsed, self.written = {}, {}, set()
         self.compile_tasks = []
         self.report = {"version": 2, "jobs": {}, "artifacts": [], "unsupported": {}, "inputs": {}, "compilers": {},
                        "config_sha256": hashlib.sha256(json.dumps(config, sort_keys=True).encode()).hexdigest()}
         self.report.update(compile_requested=compile, allowed_unsupported={}, unexpected_unsupported={},
                            native_filter={}, aliases={}, snapshots=[], targets=self.targets)
+        self.report["incremental"] = self.incremental
         self.adapters = {name: load_adapter(name) for name in self.targets}
 
     def read(self, source, use_jobs=True):
@@ -111,7 +123,15 @@ class Builder:
             if app not in self.targets:
                 continue
             adapter = self.adapters[app]
-            artifacts, unsupported = adapter.convert(rules)
+            key = digest({"code": self.code["convert"], "app": app, "rules": rule_data(rules)})
+            cached = self.cache.get("convert", key)
+            if cached is None:
+                artifacts, unsupported = adapter.convert(rules)
+                self.cache.put("convert", key, {"artifacts": artifacts, "unsupported": unsupported})
+                self.incremental["convert"]["built"] += 1
+            else:
+                artifacts, unsupported = cached["artifacts"], cached["unsupported"]
+                self.incremental["convert"]["reused"] += 1
             if unsupported:
                 self.report["unsupported"][base] = unsupported
                 allowance = self.config.get('allowed_unsupported', {}).get(base, {})
@@ -140,44 +160,39 @@ class Builder:
                     self.schedule_compile(app, path, info)
 
     def schedule_compile(self, app, source, info):
-        binary = self.binaries.get(app) or shutil.which(app)
-        if not binary:
-            raise FileNotFoundError(f"缺少 {app} 编译器，请安装或指定 --{app}-bin")
-        if app not in self.report["compilers"]:
-            version = subprocess.run([str(binary), "-v" if app == "mihomo" else "version"],
-                                     capture_output=True, encoding="utf-8", errors="replace", timeout=30, check=True)
-            self.report["compilers"][app] = version.stdout.strip()
         target = source.with_suffix(".mrs" if app == "mihomo" else ".srs")
         relative = target.relative_to(self.stage).as_posix()
         if relative in self.written:
             raise ValueError(f"编译输出冲突: {relative}")
         self.written.add(relative)
-        command = self.adapters[app].compile_command(str(binary), source, target, info.get("behavior"))
-        self.compile_tasks.append((command, target, info))
+        task = self.compiler.prepare(app, self.adapters[app], source, target, info)
+        self.report["compilers"].update(self.compiler.versions)
+        if task is not None:
+            self.compile_tasks.append(task)
 
     def run_job(self, job):
         rules = [r for source in job["sources"] for r in self.read(source)]
         references = [r for source in job.get("references", []) for r in self.read(source)]
-        if job.get("kind") == "cidr":
-            node = shutil.which("node")
-            if not node:
-                raise FileNotFoundError("CIDR 集合运算需要 Node.js 20+ 和 filter/cidr 下的 npm ci")
-            payload = {"source": [r.value for r in rules if r.kind in {"IP-CIDR", "IP-CIDR6"}],
-                       "reference": [r.value for r in references if r.kind in {"IP-CIDR", "IP-CIDR6"}],
-                       "operation": job["operation"]}
-            if not payload["source"] or not payload["reference"]:
+        key = digest({"code": self.code["filter"], "rules": rule_data(rules, original=True), "references": rule_data(references, original=True),
+                      "policy": job.get("filter", {}), "kind": job.get("kind", "rules"), "operation": job.get("operation")})
+        cached = self.cache.get("filter", key)
+        if cached is not None:
+            output = [Rule(kind, value, tuple(options), original) for kind, value, options, original in cached["rules"]]
+            stats = cached["stats"]
+            self.incremental["filter"]["reused"] += 1
+        elif job.get("kind") == "cidr":
+            if not any(r.kind in {"IP-CIDR", "IP-CIDR6"} for r in rules) or not any(r.kind in {"IP-CIDR", "IP-CIDR6"} for r in references):
                 raise ValueError(f"{job['id']}: IP 输入或参照集为空")
-            script = Path(__file__).parent / "filter/cidr/operate.mjs"
-            process = subprocess.run([node, str(script)], input=json.dumps(payload), encoding="utf-8", capture_output=True, timeout=300)
-            if process.returncode:
-                raise RuntimeError(f"CIDR 运算失败: {process.stderr}")
-            output = parse("\n".join(json.loads(process.stdout)), "cidr")
+            output = cidr_operate(rules, references, job["operation"])
             stats = {"input": len(rules), "output": len(output), "operation": job["operation"],
                      "ignored_non_ip": [r.render() for r in rules if r.kind not in {"IP-CIDR", "IP-CIDR6"}]}
             output, filtered_stats = apply(output, job.get("filter", {}))
             stats["post_filter"] = filtered_stats
         else:
             output, stats = apply(rules, job.get("filter", {}), references)
+        if cached is None:
+            self.cache.put("filter", key, {"rules": rule_data(output, original=True), "stats": stats})
+            self.incremental["filter"]["built"] += 1
         stats["output"] = len(output)
         stats["types"] = dict(sorted(Counter(r.kind for r in output).items()))
         self.results[job["id"]] = output
@@ -191,7 +206,7 @@ class Builder:
                 self.write(job["output"], "\n".join(r.value for r in output) + "\n")
         else:
             provenance = "".join("# Source: " + (s.get("url") or s.get("path") or "job:" + s["job"]) + "\n" for s in job["sources"])
-            self.write(job["output"], provenance + render_list(output))
+            self.write(job["output"], provenance + render_list(output, preserve_source=job.get("filter", {}).get("preserve_source", False)))
         print(f"[filter] {job['id']}: {len(rules)} -> {len(output)}")
 
     def native(self, source, relative, app, behavior=None, markers=()):
@@ -216,6 +231,7 @@ class Builder:
             self.schedule_compile(app, path, info)
 
     def build(self, stage, *, profile="full", selected=None, upstream=None):
+        started = time.perf_counter()
         self.stage = Path(stage)
         def revision(path):
             try:
@@ -285,7 +301,9 @@ class Builder:
                 self.write(entry['output'], content)
                 self.report['snapshots'].append(entry['output'])
         with ThreadPoolExecutor(max_workers=min(self.config.get("workers", 6), 4)) as pool:
-            list(pool.map(self.compile_one, self.compile_tasks))
+            list(pool.map(self.compiler.compile, self.compile_tasks))
+        self.incremental["compile"].update(built=len(self.compile_tasks), reused=self.compiler.reused)
+        self.report["compiler_sha256"] = {app: identity[1] for app, identity in self.compiler.identities.items()}
         if selected is None:
             for destination, source in self.config.get('compatibility', {}).get('aliases', {}).items():
                 if source not in self.written:
@@ -302,6 +320,7 @@ class Builder:
                         info['binary'] = str(Path(destination).with_suffix(Path(info['binary']).suffix)).replace('\\', '/')
                     self.report['artifacts'].append(info)
         self.report["files"] = {name: hashlib.sha256(safe_path(stage, name).read_bytes()).hexdigest() for name in sorted(self.written)}
+        self.report["elapsed_seconds"] = round(time.perf_counter() - started, 3)
         self.write("build-report.json", json.dumps(self.report, ensure_ascii=False, indent=2) + "\n")
         self.write("mihomo-providers.json", json.dumps({x["path"]: {
             "behavior": x["behavior"], "mrs_subset": x.get("subset", False), "binary": x.get("binary"),
@@ -311,12 +330,8 @@ class Builder:
 
     @staticmethod
     def compile_one(task):
-        command, target, info = task
-        process = subprocess.run(command, capture_output=True, encoding="utf-8", errors="replace", timeout=300)
-        if process.returncode or not target.is_file() or not target.stat().st_size:
-            raise RuntimeError(f"编译失败 {info['path']}: {process.stdout}\n{process.stderr}")
-        info["compiled"] = True
-        info["binary"] = str(Path(info["path"]).with_suffix(target.suffix)).replace("\\", "/")
+        # 保留既有调用入口；新构建由 Compiler 管理编译和缓存。
+        Compiler.run(task)
 
     def import_upstream(self, root):
         """上游只检出一次；应用分别读取原生目录，保留原生 JSON 的逻辑结构。"""

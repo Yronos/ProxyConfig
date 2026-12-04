@@ -1,0 +1,5 @@
+{
+  "id": "remove-rules",
+  "sources": [{"path": "auto/General/examples/file-filtering/source.list", "format": "rules"}],
+  "output": "rules/examples/remove-rules.list"
+}
