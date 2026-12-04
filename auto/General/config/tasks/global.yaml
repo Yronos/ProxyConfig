@@ -146,6 +146,7 @@ remove:
   coverage:
   # 本任务整类删除，类型不区分大小写并识别别名；* 删除所有类型。 默认：[]。
   types:
+  - USER-AGENT
   # 精确删除的规则字符串；默认按类型和值，filter.exact_match=line 则区分全部字段与大小写。 默认：[]。
   rules:
   - DOMAIN-SUFFIX,pixiv.net
@@ -156,7 +157,6 @@ remove:
   - DOMAIN-KEYWORD,sci-hub
   - DOMAIN-KEYWORD,dropbox
   - DOMAIN-KEYWORD,pinterest
-  - USER-AGENT,Roam*
   # 渲染后的规则文本包含任意项则删除，不区分大小写；空白项忽略。 默认：[]。
   contains: []
   # 规则值的标记删除，匹配前小写并去 -_.；空白项忽略。 默认：[]。

@@ -61,11 +61,10 @@ remove:
   types:
   # 精确删除的规则字符串；默认按类型和值，filter.exact_match=line 则区分全部字段与大小写。 默认：[]。
   rules:
-  - DOMAIN-SUFFIX,cloudflare-cn.com
-  - DOMAIN-SUFFIX,cloudflareinsights-cn.com
   - DOMAIN-SUFFIX,cloudflarecn.net
   # 渲染后的规则文本包含任意项则删除，不区分大小写；空白项忽略。 默认：[]。
   contains:
+  - -cn.
   # 规则值的标记删除，匹配前小写并去 -_.；空白项忽略。 默认：[]。
   markers:
 
