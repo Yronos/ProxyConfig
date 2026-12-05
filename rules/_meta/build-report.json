@@ -2,14 +2,14 @@
   "version": 2,
   "jobs": {
     "regional-loon-amazon": {
-      "input": 205,
-      "duplicates": 0,
-      "removed": 38,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 205,
       "merged": 0,
       "output": 167,
+      "removed": 38,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN-KEYWORD": 1,
         "DOMAIN-SUFFIX": 148,
@@ -19,14 +19,14 @@
       }
     },
     "regional-loon-cloudflare": {
-      "input": 65,
-      "duplicates": 0,
-      "removed": 0,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 65,
       "merged": 0,
       "output": 65,
+      "removed": 0,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN-SUFFIX": 43,
         "IP-CIDR": 15,
@@ -34,14 +34,14 @@
       }
     },
     "regional-loon-facebook": {
-      "input": 570,
-      "duplicates": 0,
-      "removed": 7,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 570,
       "merged": 0,
       "output": 563,
+      "removed": 7,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN-KEYWORD": 2,
         "DOMAIN-SUFFIX": 537,
@@ -50,14 +50,14 @@
       }
     },
     "regional-loon-google": {
-      "input": 698,
-      "duplicates": 0,
-      "removed": 257,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 698,
       "merged": 0,
       "output": 441,
+      "removed": 257,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 1,
         "DOMAIN-KEYWORD": 5,
@@ -68,14 +68,14 @@
       }
     },
     "regional-loon-youtube": {
-      "input": 190,
-      "duplicates": 0,
-      "removed": 146,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 190,
       "merged": 0,
       "output": 44,
+      "removed": 146,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN-KEYWORD": 1,
         "DOMAIN-SUFFIX": 33,
@@ -85,14 +85,14 @@
       }
     },
     "regional-mihomo-amazon": {
-      "input": 203,
-      "duplicates": 0,
-      "removed": 38,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 203,
       "merged": 0,
       "output": 165,
+      "removed": 38,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN-KEYWORD": 1,
         "DOMAIN-SUFFIX": 148,
@@ -116,14 +116,14 @@
       }
     },
     "regional-mihomo-facebook": {
-      "input": 570,
-      "duplicates": 0,
-      "removed": 7,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 570,
       "merged": 0,
       "output": 563,
+      "removed": 7,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN-KEYWORD": 2,
         "DOMAIN-SUFFIX": 537,
@@ -132,14 +132,14 @@
       }
     },
     "regional-mihomo-google": {
-      "input": 701,
-      "duplicates": 0,
-      "removed": 257,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 701,
       "merged": 0,
       "output": 444,
+      "removed": 257,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 1,
         "DOMAIN-KEYWORD": 5,
@@ -150,14 +150,14 @@
       }
     },
     "regional-mihomo-youtube": {
-      "input": 183,
-      "duplicates": 0,
-      "removed": 146,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 183,
       "merged": 0,
       "output": 37,
+      "removed": 146,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN-KEYWORD": 1,
         "DOMAIN-SUFFIX": 33,
@@ -166,14 +166,14 @@
       }
     },
     "regional-surge-amazon": {
-      "input": 206,
-      "duplicates": 0,
-      "removed": 38,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 206,
       "merged": 0,
       "output": 168,
+      "removed": 38,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN-KEYWORD": 1,
         "DOMAIN-SUFFIX": 148,
@@ -215,14 +215,14 @@
       }
     },
     "regional-surge-google": {
-      "input": 703,
-      "duplicates": 0,
-      "removed": 257,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 703,
       "merged": 0,
       "output": 446,
+      "removed": 257,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 1,
         "DOMAIN-KEYWORD": 5,
@@ -234,14 +234,14 @@
       }
     },
     "regional-surge-youtube": {
-      "input": 190,
-      "duplicates": 0,
-      "removed": 146,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 190,
       "merged": 0,
       "output": 44,
+      "removed": 146,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN-KEYWORD": 1,
         "DOMAIN-SUFFIX": 33,
@@ -251,14 +251,14 @@
       }
     },
     "adavenue": {
-      "input": 997,
-      "duplicates": 0,
-      "removed": 235,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 997,
       "merged": 0,
       "output": 762,
+      "removed": 235,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 738,
         "DOMAIN-KEYWORD": 4,
@@ -267,14 +267,14 @@
       }
     },
     "ai": {
-      "input": 61,
-      "duplicates": 0,
-      "removed": 3,
+      "add_type_removed": {},
       "added": 1,
+      "duplicates": 0,
+      "input": 61,
       "merged": 0,
       "output": 59,
+      "removed": 3,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 20,
         "DOMAIN-SUFFIX": 38,
@@ -282,16 +282,16 @@
       }
     },
     "non-ip-amazon": {
-      "input": 168,
-      "duplicates": 0,
-      "removed": 15,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 168,
       "merged": 0,
       "output": 153,
+      "removed": 15,
       "type_removed": {
         "IP-CIDR": 15
       },
-      "add_type_removed": {},
       "types": {
         "DOMAIN-KEYWORD": 1,
         "DOMAIN-SUFFIX": 148,
@@ -301,17 +301,17 @@
       }
     },
     "amazon": {
-      "input": 153,
-      "duplicates": 0,
-      "removed": 35,
+      "add_type_removed": {},
       "added": 1,
+      "duplicates": 0,
+      "input": 153,
       "merged": 0,
       "output": 119,
+      "removed": 35,
       "type_removed": {
         "PROCESS-NAME": 1,
         "USER-AGENT": 2
       },
-      "add_type_removed": {},
       "types": {
         "DOMAIN-KEYWORD": 1,
         "DOMAIN-SUFFIX": 117,
@@ -319,42 +319,42 @@
       }
     },
     "bahamut": {
-      "input": 5,
-      "duplicates": 0,
-      "removed": 0,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 5,
       "merged": 0,
       "output": 5,
+      "removed": 0,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 1,
         "DOMAIN-SUFFIX": 4
       }
     },
     "bilibili": {
-      "input": 6,
-      "duplicates": 0,
-      "removed": 0,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 6,
       "merged": 0,
       "output": 6,
+      "removed": 0,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 2,
         "DOMAIN-SUFFIX": 4
       }
     },
     "biliintl": {
-      "input": 12,
-      "duplicates": 0,
-      "removed": 0,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 12,
       "merged": 0,
       "output": 12,
+      "removed": 0,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 5,
         "DOMAIN-SUFFIX": 7
@@ -375,44 +375,44 @@
       }
     },
     "cf-preferred": {
-      "input": 9,
-      "duplicates": 0,
-      "removed": 0,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 9,
       "merged": 0,
       "output": 9,
+      "removed": 0,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 6,
         "DOMAIN-SUFFIX": 3
       }
     },
     "non-ip-cloudflare": {
-      "input": 65,
-      "duplicates": 0,
-      "removed": 22,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 65,
       "merged": 0,
       "output": 43,
+      "removed": 22,
       "type_removed": {
         "IP-CIDR": 15,
         "IP-CIDR6": 7
       },
-      "add_type_removed": {},
       "types": {
         "DOMAIN-SUFFIX": 43
       }
     },
     "cloudflare": {
-      "input": 43,
-      "duplicates": 0,
-      "removed": 5,
+      "add_type_removed": {},
       "added": 1,
+      "duplicates": 0,
+      "input": 43,
       "merged": 0,
       "output": 39,
+      "removed": 5,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN-SUFFIX": 39
       }
@@ -506,55 +506,55 @@
       }
     },
     "connectivity-check": {
-      "input": 28,
-      "duplicates": 0,
-      "removed": 8,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 28,
       "merged": 0,
       "output": 20,
+      "removed": 8,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 11,
         "DOMAIN-SUFFIX": 9
       }
     },
     "directsupplements": {
-      "input": 101,
-      "duplicates": 0,
-      "removed": 0,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 101,
       "merged": 0,
       "output": 101,
+      "removed": 0,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN-KEYWORD": 6,
         "DOMAIN-SUFFIX": 95
       }
     },
     "discord": {
-      "input": 29,
-      "duplicates": 0,
-      "removed": 4,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 29,
       "merged": 0,
       "output": 25,
+      "removed": 4,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN-SUFFIX": 25
       }
     },
     "domainset-apple_cdn": {
-      "input": 160,
-      "duplicates": 0,
-      "removed": 1,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 160,
       "merged": 0,
       "output": 159,
+      "removed": 1,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN-SUFFIX": 159
       }
@@ -574,30 +574,30 @@
       }
     },
     "domainset-download": {
-      "input": 1971,
-      "duplicates": 0,
-      "removed": 1,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 1971,
       "merged": 0,
       "output": 1970,
+      "removed": 1,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 1434,
         "DOMAIN-SUFFIX": 536
       }
     },
     "domestic": {
-      "input": 879,
-      "duplicates": 0,
-      "removed": 11,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 879,
       "merged": 0,
       "output": 868,
+      "removed": 11,
       "type_removed": {
         "USER-AGENT": 3
       },
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 28,
         "DOMAIN-SUFFIX": 839,
@@ -605,60 +605,60 @@
       }
     },
     "facebook": {
-      "input": 563,
-      "duplicates": 0,
-      "removed": 522,
+      "add_type_removed": {},
       "added": 2,
+      "duplicates": 0,
+      "input": 563,
       "merged": 0,
       "output": 43,
+      "removed": 522,
       "type_removed": {
         "IP-ASN": 1,
         "IP-CIDR": 23
       },
-      "add_type_removed": {},
       "types": {
         "DOMAIN-SUFFIX": 43
       }
     },
     "forcedirect": {
-      "input": 22,
-      "duplicates": 0,
-      "removed": 0,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 22,
       "merged": 0,
       "output": 22,
+      "removed": 0,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 1,
         "DOMAIN-SUFFIX": 21
       }
     },
     "github": {
-      "input": 31,
-      "duplicates": 0,
-      "removed": 6,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 31,
       "merged": 0,
       "output": 25,
+      "removed": 6,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN-SUFFIX": 25
       }
     },
     "non-ip-google": {
-      "input": 446,
-      "duplicates": 0,
-      "removed": 5,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 446,
       "merged": 0,
       "output": 441,
+      "removed": 5,
       "type_removed": {
         "IP-CIDR": 4,
         "IP-CIDR6": 1
       },
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 1,
         "DOMAIN-KEYWORD": 5,
@@ -668,17 +668,17 @@
       }
     },
     "google": {
-      "input": 441,
-      "duplicates": 0,
-      "removed": 127,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 441,
       "merged": 0,
       "output": 314,
+      "removed": 127,
       "type_removed": {
         "PROCESS-NAME": 5,
         "USER-AGENT": 3
       },
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 1,
         "DOMAIN-KEYWORD": 1,
@@ -686,31 +686,31 @@
       }
     },
     "twitter": {
-      "input": 33,
-      "duplicates": 0,
-      "removed": 9,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 33,
       "merged": 0,
       "output": 24,
+      "removed": 9,
       "type_removed": {
         "IP-CIDR": 6
       },
-      "add_type_removed": {},
       "types": {
         "DOMAIN-SUFFIX": 24
       }
     },
     "global": {
-      "input": 1279,
-      "duplicates": 0,
-      "removed": 135,
+      "add_type_removed": {},
       "added": 3,
+      "duplicates": 0,
+      "input": 1279,
       "merged": 0,
       "output": 1147,
+      "removed": 135,
       "type_removed": {
         "USER-AGENT": 1
       },
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 7,
         "DOMAIN-KEYWORD": 2,
@@ -718,61 +718,61 @@
       }
     },
     "lan": {
-      "input": 50,
-      "duplicates": 0,
-      "removed": 19,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 50,
       "merged": 0,
       "output": 31,
+      "removed": 19,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 3,
         "DOMAIN-SUFFIX": 28
       }
     },
     "microsoft": {
-      "input": 84,
-      "duplicates": 0,
-      "removed": 4,
+      "add_type_removed": {},
       "added": 7,
+      "duplicates": 0,
+      "input": 84,
       "merged": 0,
       "output": 87,
+      "removed": 4,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN-SUFFIX": 87
       }
     },
     "non-ip-facebook": {
-      "input": 563,
-      "duplicates": 0,
-      "removed": 24,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 563,
       "merged": 0,
       "output": 539,
+      "removed": 24,
       "type_removed": {
         "IP-ASN": 1,
         "IP-CIDR": 23
       },
-      "add_type_removed": {},
       "types": {
         "DOMAIN-KEYWORD": 2,
         "DOMAIN-SUFFIX": 537
       }
     },
     "non-ip-youtube": {
-      "input": 44,
-      "duplicates": 0,
-      "removed": 3,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 44,
       "merged": 0,
       "output": 41,
+      "removed": 3,
       "type_removed": {
         "IP-CIDR": 2,
         "IP-CIDR6": 1
       },
-      "add_type_removed": {},
       "types": {
         "DOMAIN-KEYWORD": 1,
         "DOMAIN-SUFFIX": 33,
@@ -780,97 +780,97 @@
       }
     },
     "proxydownload": {
-      "input": 24,
-      "duplicates": 0,
-      "removed": 0,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 24,
       "merged": 0,
       "output": 24,
+      "removed": 0,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 21,
         "DOMAIN-SUFFIX": 3
       }
     },
     "proxyforum": {
-      "input": 28,
-      "duplicates": 0,
-      "removed": 0,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 28,
       "merged": 0,
       "output": 28,
+      "removed": 0,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 1,
         "DOMAIN-SUFFIX": 27
       }
     },
     "proxyhk": {
-      "input": 66,
+      "input": 54,
       "duplicates": 0,
       "removed": 0,
       "added": 0,
       "merged": 0,
-      "output": 66,
+      "output": 54,
       "type_removed": {},
       "add_type_removed": {},
       "types": {
         "DOMAIN": 1,
         "DOMAIN-KEYWORD": 1,
-        "DOMAIN-SUFFIX": 64
+        "DOMAIN-SUFFIX": 52
       }
     },
     "proxyjp": {
-      "input": 17,
-      "duplicates": 0,
-      "removed": 0,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 17,
       "merged": 0,
       "output": 17,
+      "removed": 0,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN-SUFFIX": 17
       }
     },
     "proxymusic": {
-      "input": 42,
-      "duplicates": 0,
-      "removed": 0,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 42,
       "merged": 0,
       "output": 42,
+      "removed": 0,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 28,
         "DOMAIN-SUFFIX": 14
       }
     },
     "proxyus": {
-      "input": 70,
+      "input": 69,
       "duplicates": 0,
       "removed": 0,
       "added": 0,
       "merged": 0,
-      "output": 70,
+      "output": 69,
       "type_removed": {},
       "add_type_removed": {},
       "types": {
-        "DOMAIN-SUFFIX": 70
+        "DOMAIN-SUFFIX": 69
       }
     },
     "reddit": {
-      "input": 8,
-      "duplicates": 0,
-      "removed": 3,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 8,
       "merged": 0,
       "output": 5,
+      "removed": 3,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN-SUFFIX": 5
       }
@@ -943,17 +943,17 @@
       }
     },
     "streaming": {
-      "input": 336,
-      "duplicates": 0,
-      "removed": 109,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 336,
       "merged": 0,
       "output": 227,
+      "removed": 109,
       "type_removed": {
         "PROCESS-NAME": 14,
         "USER-AGENT": 49
       },
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 56,
         "DOMAIN-KEYWORD": 12,
@@ -961,18 +961,18 @@
       }
     },
     "youtube": {
-      "input": 44,
-      "duplicates": 0,
-      "removed": 29,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 44,
       "merged": 0,
       "output": 15,
+      "removed": 29,
       "type_removed": {
         "IP-CIDR": 2,
         "IP-CIDR6": 1,
         "USER-AGENT": 7
       },
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 2,
         "DOMAIN-SUFFIX": 13
@@ -3306,10 +3306,10 @@
     "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/refs/heads/master/List/non_ip/lan.conf": "68963030d848916178bef6f392d611e307b38eae147bf5ab416f43ebe008922d",
     "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/refs/heads/master/List/non_ip/microsoft.conf": "3de90401acbd7b9d4ea9cd4b81569ad719060530e7018a0ad5b4aa26d8341f76",
     "rules/ProxyDownload.list": "e3ca90298861f6a94fcf41a417eb2035f874f2f3da3c1c5f6f92a3954a51cc33",
-    "rules/ProxyHK.list": "fd32e62afd23fd72699bedfe72ce196b548dd92d5ad9a997ec0aedf31677f210",
+    "rules/ProxyHK.list": "096ad6aefdb683e4b379c1b48d5bf7054960f9c1cb08d1950fae37bcb78411ca",
     "rules/ProxyJP.list": "ae724500c3f26e33fea48f8f42f102568d675d386a15a70956fdc2b597c44a29",
     "rules/ProxyMusic.list": "e4fff38144cbef082df0c2c097dc929635f7d233c40f8d253d92ff22b09cb615",
-    "rules/ProxyUS.list": "a179a2e11f0bc8cfc73077bcee846b8f81b486cd621534d28342382d49340ea5",
+    "rules/ProxyUS.list": "21d6768712086d004769a080656622fd4561df8faef707557c7bf91677fa29f4",
     "https://ruleset.skk.moe/List/domainset/reject.conf": "2930582d091712dc0afc5a961585f681de8178f95f2692e2946f50e5b2b49e20",
     "https://ruleset.skk.moe/List/non_ip/domestic.conf": "2db55c064ee39f3dbde572d995939efb75e75444a8a8318618318d52747c709d",
     "https://ruleset.skk.moe/List/ip/reject.conf": "369b8b0b8a9fd0bcb8bb7779ecb79fc57a59283732ad03be92f8d542f27da3d2",
@@ -3792,22 +3792,22 @@
   ],
   "incremental": {
     "filter": {
-      "built": 57,
-      "reused": 3
+      "built": 11,
+      "reused": 49
     },
     "convert": {
-      "built": 138,
-      "reused": 15
+      "built": 16,
+      "reused": 137
     },
     "compile": {
-      "built": 212,
-      "reused": 0
+      "built": 24,
+      "reused": 188
     }
   },
   "provenance": {
-    "source_commit": "5d99307f87de6dc6da6ea56d50bed087cda1a7d0",
+    "source_commit": "04741741eb4ffff874a4eca782b31598251a342f",
     "upstream_commit": "4f3da8b4cd8b334a2412f9e7a7670f427b927632",
-    "github_run_id": "47457738028",
+    "github_run_id": "47477740803",
     "github_run_attempt": "1"
   },
   "complete": true,
@@ -3944,15 +3944,15 @@
     "rules/mihomo/ProxyDownload.yaml": "127de06dcb695456032727451418aba4addf1b8c7a4ffc9c34dab6c02a67409b",
     "rules/mihomo/ProxyForum.mrs": "33550d04663273267d33edd58fa7f6e111fe592bd2269cdf66c1cba4f94c500c",
     "rules/mihomo/ProxyForum.yaml": "afe1b168a09f2fe4123354bc328a38e60c80772e69782c387a439931d3b3dd4c",
-    "rules/mihomo/ProxyHK.full.yaml": "49d0766096513215edb8d946124bf98e257cc7c6524d4b0d6710adf8344969e0",
-    "rules/mihomo/ProxyHK.mrs": "060862531040da46764af7446275155bf3daffaa9e109311ecf9ce497d7df6a0",
-    "rules/mihomo/ProxyHK.yaml": "a07a76755a051046c327f41e8a9c3b082bdd71d56eadf15eb79154a1d73d61bd",
+    "rules/mihomo/ProxyHK.full.yaml": "1c15e1489b66b44947c40cdab9aad366d83762bc067c2fc65a1a79c140c7e4f8",
+    "rules/mihomo/ProxyHK.mrs": "9137cd33a343c30f4a7e2d7c1d2b541b797415d35985b546628310591d9a720d",
+    "rules/mihomo/ProxyHK.yaml": "46eb4ee68eceeb847db0829f3a3f9620d3461e6dfb491d979ca07a0f988a2a90",
     "rules/mihomo/ProxyJP.mrs": "6e127c1a78deed50df42e66d11e6e56c0ed05a74070cfc83100e0c55638642e8",
     "rules/mihomo/ProxyJP.yaml": "a44e6b7e1af3e7acbaf8a09ae0d775907a0634d40f55ea6203756206997a4937",
     "rules/mihomo/ProxyMusic.mrs": "61d0a8c984819ee4333fb1403a8ba9c11b6d18c863a7c23364e32532751116d7",
     "rules/mihomo/ProxyMusic.yaml": "b8b8e9b18e6858aedb38b2f014c1e54d9d6b4597ca3363a300cbe7b2f0957313",
-    "rules/mihomo/ProxyUS.mrs": "b65cc7bc13b888745743b63c1cd6bb5d4401f34808863d80e73d45c2df5be889",
-    "rules/mihomo/ProxyUS.yaml": "093d57f4b4937755632d476e81d72a2287beb25f868c44e00c6140bcbcbd7e85",
+    "rules/mihomo/ProxyUS.mrs": "757a0b9737da621e273a9802a902ee7af4af5ad10f9bca0689112079f5c8593f",
+    "rules/mihomo/ProxyUS.yaml": "82abb7f517f2ddf4a035d5272bd8c5cc2a6103dc0f5662f847eb8f173ae40d35",
     "rules/mihomo/RejectDesktop.mrs": "bdd6af562e12c7db8dc7cae462d262777101da000f8be78eecede702f4140f2e",
     "rules/mihomo/RejectDesktop.yaml": "21db12b18fe981ed99edd31b83990c34765e90bc363baac54626bf5c57e5a4ce",
     "rules/mihomo/RejectIP/sukka_reject_ip_contain_china.mrs": "6b2cd0de58b8824a2027d58d2b1ede869dc3818c66e6a2f7fd23e8b5174baeff",
@@ -4280,14 +4280,14 @@
     "rules/sing-box/ProxyDownload.srs": "feae36908ecded57d4326f0e480906e224b36bd09c9955cbc186144493c7f1cc",
     "rules/sing-box/ProxyForum.json": "fc406720b9fe59ede77f61fee0871f858e9d535d5a13293ad1b915f091ab35c4",
     "rules/sing-box/ProxyForum.srs": "c7fbd8d20b7715d83a15d2bcc94ac25080119447b3b5831de6da30e9f5d7dd18",
-    "rules/sing-box/ProxyHK.json": "db046e238bfc08edb295c4c8b5f9739a336ed49c2071d0d2e37c961f66a84faf",
-    "rules/sing-box/ProxyHK.srs": "16700097df98468b8317942bb1376e80951ce6962aba3be2ae9b098ff2d27aff",
+    "rules/sing-box/ProxyHK.json": "47586cfd94eb87e60ca3697d04b7cf37aa7c24a10712dffca5d7071d2757dc36",
+    "rules/sing-box/ProxyHK.srs": "f7a8dcf611e95fabef207b18057d62dd8196171a52d0553ba7d312b6ffed29f9",
     "rules/sing-box/ProxyJP.json": "43d0e38fc45e35f444c1bbf86d8a7ffbc96b79cc1d0f30dee733d40bcb218988",
     "rules/sing-box/ProxyJP.srs": "8d420cc9ef16c32d21ca423e9d42020b45ab73954251c236af87d7668bf56dad",
     "rules/sing-box/ProxyMusic.json": "c3da6e7e86d85fb3ec3427f2d1603a3805511173d617f5c2614e5c377481d2b9",
     "rules/sing-box/ProxyMusic.srs": "0a32c676bc6cd11b63676ad63e68b0c014c7d304dd224bda2ebda2ffa0549284",
-    "rules/sing-box/ProxyUS.json": "9484a48839c72bbc5220cb84abcd3367df93e50260827830255a85b57142aa53",
-    "rules/sing-box/ProxyUS.srs": "02b6f68556873a9a90f30a726f3a8b9d8f7c73681e982f264c849f71006ef3b1",
+    "rules/sing-box/ProxyUS.json": "fb883fef6f80d5fb93ca63785b2676b5433ac4514e0691804bef000c139fb066",
+    "rules/sing-box/ProxyUS.srs": "dbb9574cf1bbecce67321da006e28c695fc1e79064da9c71d374689fffcd02ca",
     "rules/sing-box/RejectDesktop.json": "2ccc07469ee759c9ca24da476d524f53da322be56cbec1a60d11e52af446b935",
     "rules/sing-box/RejectDesktop.srs": "f8705b6f760c081c49ae002b636a2462a8deecc0156e3481e563775f843fa9d7",
     "rules/sing-box/RejectIP/sukka_reject_ip_contain_china.json": "8c727121ded45490df71fb6c140e23053231fffe0c04c9b8a2147cad96f190c2",
@@ -4491,5 +4491,5 @@
     "rules/surge/original/Google.list": "4b08fd3ef47e2668d2a4bb79777773e2408394fdda60ac36014e1a4d3456ba6f",
     "rules/surge/original/YouTube.list": "42274e143447066e26e1ebbf21ae03ce6efb40827f41e2775a84fb16d390713d"
   },
-  "elapsed_seconds": 24.308
+  "elapsed_seconds": 19.997
 }
