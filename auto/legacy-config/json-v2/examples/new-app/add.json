@@ -1,5 +1,0 @@
-{
-  "description": "最后一条 IP 仍会被本配方 remove.json 的 types 剔除。",
-  "rules": ["DOMAIN-SUFFIX,manual.example", "IP-CIDR,198.51.100.0/24"],
-  "overrides_exclude": true
-}

@@ -65,7 +65,7 @@ def load_yaml(path: Path) -> dict[str, Any]:
     except ImportError as exc:
         raise RuntimeError(
             "Building Anywhere rule sets requires PyYAML. "
-            "Install it with: python -m pip install PyYAML"
+            "Install it from the repository root: python -m pip install -r requirements.txt"
         ) from exc
 
     with path.open("r", encoding="utf-8") as handle:

@@ -7,7 +7,7 @@
 在仓库根目录执行；Windows 控制台乱码时用 `python -X utf8`。
 
 ```sh
-python -m pip install -r auto/General/requirements.txt
+python -m pip install -r requirements.txt
 npm ci --prefix auto/General/rulekit/filter/cidr --ignore-scripts --no-audit --no-fund
 python auto/General/examples/run.py
 ```

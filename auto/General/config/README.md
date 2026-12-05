@@ -5,7 +5,7 @@
 新增任务复制 [完整模板](../examples/task-template.yaml)，修改唯一 id、sources 和输出，再运行：
 
 ```sh
-python -m pip install -r auto/General/requirements.txt
+python -m pip install -r requirements.txt
 python auto/build.py --jobs my-app --plan
 python auto/build.py --jobs my-app --output auto/General/.build/my-app
 ```
@@ -22,6 +22,6 @@ python auto/build.py --jobs my-app --output auto/General/.build/my-app
 | unsupported.yaml | 审核无法等价转换的具体规则及原因 |
 | compilers.yaml | 改编译器官方来源；保持动态正式版通道 |
 
-后五份属于共享构建设置，无需为每个任务复制。原多文件 JSON 已移至 `auto/legacy-config/json-v2/`，不会被默认构建读取。
+后五份属于共享构建设置，无需为每个任务复制。旧 JSON 配置已移除；如需对照旧配置，见 [字段迁移表](../docs/USAGE.md#旧-json-配置字段对照) 和 Git 历史。
 
 Zed 请打开仓库根目录，以加载 `.zed/settings.json` 的项目关联。该设置使用自动生成的任务 schema，防止 tasks 目录被识别成 Ansible；允许本仓库约定的可选空字段。错误说明见 [USAGE](../docs/USAGE.md#zed-提示-expected-one-of-array-null)。

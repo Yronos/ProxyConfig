@@ -1,8 +1,0 @@
-{
-  "id": "example-app",
-  "description": "复制整个目录到 config/recipes 后自动发现；为实际应用修改 ID、来源和输出。",
-  "sources": [
-    {"path": "auto/General/examples/input.list", "format": "rules"}
-  ],
-  "output": "rules/examples/ExampleApp.list"
-}

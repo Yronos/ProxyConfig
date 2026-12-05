@@ -41,7 +41,7 @@ FIELDS = {
         "split_ipv6": ("boolean", "true", "CIDR 分成基础名.txt 和基础名_ipv6.txt；false 输出到 output。"),
         "targets": ("array", "继承 pipeline.targets", "自动转换的客户端；显式 convert.outputs 优先控制映射，仍受全局目标限制。"),
         "filter": ("object", "{}", "兼容内联过滤；不能与同目录配置重复定义同一字段。"),
-        "legacy": ("string", "无", "兼容历史来源标签，仅元数据，不执行；正式配方已迁至 docs/legacy-map.json。"),
+        "legacy": ("string", "无", "兼容历史来源标签，仅保留为元数据，不读取或执行对应路径；新任务无需填写。"),
     },
     "filter": {
         "preset": ("string", "无", "配置加载时引用 policies.yaml 策略，同名字段覆盖预设；预设不得递归引用。直接 Python API 须传展开后的策略。"),

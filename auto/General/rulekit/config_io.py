@@ -15,7 +15,7 @@ def read_config(path):
         try:
             import yaml
         except ImportError as error:
-            raise ValueError('读取 YAML 需要 PyYAML：python -m pip install -r auto/General/requirements.txt') from error
+            raise ValueError('读取 YAML 需要 PyYAML：请在仓库根目录运行 python -m pip install -r requirements.txt') from error
 
         class ConfigLoader(yaml.SafeLoader):
             pass

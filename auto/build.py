@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""统一入口：python auto/build.py --help；使用说明见 General/README_V2.md。"""
+"""统一入口：python auto/build.py --help；使用说明见 General/README.md。"""
 from pathlib import Path
 import sys
 

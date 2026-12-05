@@ -1,9 +1,0 @@
-{
-  "rules": [
-    "DOMAIN,new.example",
-    "USER-AGENT,Added*",
-    "URL-REGEX,^https://new[.]example/",
-    "PROCESS-NAME,NewApp"
-  ],
-  "overrides_exclude": true
-}

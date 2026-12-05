@@ -222,7 +222,7 @@ CIDR 是例外处理阶段：先对 sources/references 做 difference 或 inters
 
 ## 高级接口与旧格式兼容
 
-Python API 与 convert.filter、upstream.filter 使用下表内联字段。日常任务统一使用上面的 filter/remove/add，不需要第二套文件。历史 version=2 JSON 仍可读取，归档不在默认发现目录。
+Python API 与 convert.filter、upstream.filter 使用下表内联字段。日常任务统一使用上面的 filter/remove/add，不需要第二套文件。历史 version=2 JSON 读取能力保留用于兼容回归；默认只发现当前 YAML 任务，旧配置需从 Git 历史查阅。
 
 | 内联/API 字段 | 类型 | 默认 | 含义 |
 | --- | --- | --- | --- |

@@ -1,11 +1,11 @@
 # 按步骤使用单任务 YAML
 
-命令均在仓库根目录执行。需要 Python 3.11+ 和 PyYAML；CIDR 集合运算另需 Node.js（工作流使用 22）及独立 npm 依赖；MRS/SRS 才需要客户端编译器。根 requirements.txt 服务 Anywhere，规则构建依赖在 auto/General/requirements.txt。
+命令均在仓库根目录执行。需要 Python 3.11+ 和 PyYAML；General 与 Anywhere 共用根目录的 [requirements.txt](../../../requirements.txt)，只需安装一次。CIDR 集合运算另需 Node.js（工作流使用 22）及独立 npm 依赖；MRS/SRS 才需要客户端编译器。旧实现及历史依赖表已从当前目录移除。
 
 ## 1. 安装并运行离线示例
 
 ```sh
-python -m pip install -r auto/General/requirements.txt
+python -m pip install -r requirements.txt
 python auto/build.py --plan
 python auto/build.py --config auto/General/examples/pipeline.yaml --offline
 ```
@@ -187,27 +187,11 @@ Copy-Item -LiteralPath auto/General/.build/compiler-lock.json -Destination auto/
 
 将代码和配置提交到开发分支后，源代码/配置相关 push 和 PR 运行 verify；不会从开发分支正式发布。纯说明变更运行 Rules documentation。
 
-在 Actions 选择 Rules v2，Run workflow 输入如下：
+在 Actions → Rules v2 → Run workflow 选择开发分支，使用 `profile=full`、`compile=true`、`upstream=true`、`publish=false` 完整预览。检查 build 成功、报告没有意外转换遗漏，再查看 artifact 中的规则和统计目录。verify 绿色只代表离线检查成功。
 
-| 输入 | 默认 | 含义 |
-| --- | --- | --- |
-| profile | full | full 执行过滤依赖链；local 仅转换已有文件 |
-| compile | true | 生成 MRS/SRS |
-| upstream | true | 检出并导入 Sukka 上游 |
-| publish | false | false 只生成预览 artifact；true 才尝试发布 |
-| rebuild | false | true 本轮不读写计算/编译缓存；不改变下载策略 |
+合并到 main 后，匹配工作流路径的变更会自动构建并发布。需要手动正式发布时选择 main 或 rm，并设 `publish=true`。无实质变化时成功结束但不新增提交。
 
-先使用 full + compile + upstream + publish=false，查看 build/publish 校验和 artifact。verify 绿色只代表验证步骤成功；完整预览还要检查 build 成功、报告没有意外转换遗漏。
-
-合并后的 main 相关源变更和定时任务会按现有正式策略发布；手动 publish=true 仅允许 main（默认分支 rm 的入口会明确检出 main）。发布任务独立取得写权限，与 GeoIP/Anywhere 共用发布并发组。
-
-无实质变化时 publish 成功结束但不会产生新的 Git commit。这是正常结果；Actions artifact 中仍有本轮报告。当前默认分支 rm 需要保留对应工作流入口；入口同步由仓库现有同步流程维护。
-
-长期仅保留 main 和 rm 两个分支：main 存放源码、配置、文档和发布产物；rm 保持默认分支，只同步 `.github/workflows/`，保留其自身 README，不合并 main 的其他文件。修改工作流后，Sync workflows 自动串行同步；也可手动运行该工作流补同步。rm 上的文档检查同样检出 main，因此不需要复制检查脚本。
-
-迁移分支、备份分支只有在其提交已经包含于 main 或 rm、完整发布和工作流同步成功后才清理。回溯使用提交 ID：重构前正式实现为 `fdd6086864b59143825b4d5d712d3c57a5099079`，旧流水线切换前 main 为 `ba2442b381a5a090f2fcfd13e78f79265e5260e4`，rm 为 `d051920db1679b77cb6c40c7e3e6cab23469ceef`。这些提交仍保留于分支历史，不依赖备份分支名。
-
-如果仓库的分支保护设置了必需检查，请在采用文档路径分流后核对要求的检查名：纯文档变更不会启动 Rules v2，不能要求它对每次文档提交都返回结果。
+工作流输入、main/rm 同步、订阅兼容、发布失败处理和回退统一见 [运行维护](OPERATIONS.md)。新增普通任务使用现有工作流，无需再建立一套入口。
 
 ## 5. 命令行参数
 
@@ -244,7 +228,7 @@ Copy-Item -LiteralPath auto/General/.build/compiler-lock.json -Destination auto/
 | 同上 | --branch | 仅 main，默认 main |
 | 同上 | --apply | 默认 false 只验证预览；指定后提交并正常推送 |
 | config_reference.py | --check | 校验参数文档和编辑器 schema；不带该参数则同时重新生成 |
-| check_independence.py | 无 | 临时副本中校验不依赖归档；无仓库修改 |
+| check_independence.py | 无 | 仅复制活动实现、配置及必要输入，在临时目录验证构建；无仓库修改 |
 | examples/run.py | --no-cidr | 跳过 Node.js 场景，仍验证其余示例 |
 | compare_outputs.py | --original / --generated | 原目录（默认仓库根）和新产物目录（必填）；比较各自 rules/ |
 | 同上 | --report | 可选 JSON 差异报告路径 |
@@ -269,10 +253,35 @@ SchemaStore 会将 `**/tasks/*.yaml` 和 `**/tasks/*.yml` 自动识别为 Ansibl
 
 ```sh
 python -m unittest discover -s auto/General/tests -v
+python -m unittest discover -s auto/Anywhere/tests -v
 node --test auto/General/rulekit/filter/cidr/operate.test.mjs
 python auto/General/examples/run.py
 python auto/General/tools/config_reference.py --check
 python auto/General/tools/check_independence.py
 ```
 
-历史目录删除见 LEGACY.md；正式环境原有切换与回退记录见 ../PRODUCTION.md。首次启用本次改进建议保存完整预览报告并比较订阅文件，再让后续自动更新接管。
+缓存清理与日期变化的判断见 [架构说明](ARCHITECTURE.md#增量构建与无变化发布)；历史文件恢复、依赖维护和正式回退见 [运行维护](OPERATIONS.md)。
+
+## 旧 JSON 配置字段对照
+
+活动配置已经迁移为单任务 YAML，现有任务无需再迁移。本表仅用于从 Git 历史复用旧配置：将一个任务原来的 job/filter/remove/add/convert 合在 `config/tasks/<名称>.yaml`；国家变体任务放在 `config/regional/`。不要只改扩展名，也不要同时扫描新旧任务而造成 ID 或输出冲突。
+
+| 旧位置 | 新任务 YAML 中的位置 |
+| --- | --- |
+| job.json：id / enabled / sources / references / output | 同名顶层字段 |
+| job.json：kind=rules | 不必填写；默认普通规则处理 |
+| job.json：kind=cidr、operation、split_ipv6 | `cidr.operation`、`cidr.split_ipv6` |
+| filter.json：mode、exact_match、preserve_source、coverage、coverage_scope、suffixes、suffix_to_domain、sort、merge_covered | `filter` 下的同名字段 |
+| filter.json：地区预设、threshold 与域名分类列表 | `regional` 下同名字段；不必再写 mode=regional |
+| remove.json：types / rules / coverage / contains / markers | `remove` 下同名字段 |
+| add.json：rules / overrides_exclude | `add` 下同名字段 |
+| convert.json：outputs / local / filter | `convert` 下同名字段；日常过滤统一写顶层 filter/remove/add |
+| 独立转换 JSON：source | 顶层 `sources` 的一个数组项 |
+| 独立转换：filter.drop_types / remove / add | 顶层 `remove.types` / `remove.rules` / `add.rules` |
+| job.targets 或主配置隐式推导的转换输出 | 显式填写 `convert.outputs`；留空不会自动转换 |
+| 主配置 recipe_dirs + conversion_dirs | `task_dirs: [tasks, regional]` |
+| policies / compatibility / unsupported / compilers 的 JSON 文件 | 对应同名 `.yaml` |
+
+迁移时保留原任务的匹配方式。`exact_match` 默认 value；新模板显式设置 line 与 `preserve_source=true`，不会自动改变其他任务。空字段、追加优先级和 local 模式的边界见第 2 节；特别是 `remove.types` 只作用于所属任务，追加也不能恢复禁用类型。
+
+旧 JSON 读取能力保留用于历史回归。恢复旧版本时应连同配套代码、主配置和目录一起恢复；无论使用哪种格式，构建和发布 checkout 的配置摘要都必须一致。

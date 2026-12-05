@@ -58,7 +58,7 @@ def render():
               '- coverage_scope=all 增加单个 CIDR 完整覆盖与其他类型等值匹配，不推断通配符、正则、GEOIP/ASN 的跨类型包含关系。',
               '- preserve_source 只控制 LIST 原行保留，客户端格式转换仍受目标支持范围限制。', '',
               '## 高级接口与旧格式兼容', '',
-              'Python API 与 convert.filter、upstream.filter 使用下表内联字段。日常任务统一使用上面的 filter/remove/add，不需要第二套文件。历史 version=2 JSON 仍可读取，归档不在默认发现目录。', '',
+              'Python API 与 convert.filter、upstream.filter 使用下表内联字段。日常任务统一使用上面的 filter/remove/add，不需要第二套文件。历史 version=2 JSON 读取能力保留用于兼容回归；默认只发现当前 YAML 任务，旧配置需从 Git 历史查阅。', '',
               '| 内联/API 字段 | 类型 | 默认 | 含义 |', '| --- | --- | --- | --- |']
     for key, (typ, default, meaning) in FIELDS['filter'].items():
         lines.append(f'| `{key}` | {typ} | {default} | {meaning.replace("|", " / ")} |')
