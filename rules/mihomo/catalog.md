@@ -1,6 +1,6 @@
 # mihomo Routing Rule Sets
 
-共 111 个规则集，749,780 条规则，主动剔除 ≥ 222,126 条，转换跳过 2 条。
+共 111 个规则集，749,926 条规则，主动剔除 ≥ 222,126 条，转换跳过 2 条。
 
 统计仅包含本轮构建产物；不同规则集之间未全局去重。
 
@@ -53,17 +53,17 @@ RULES 按完整 YAML 的 payload 条目计数；YAML/MRS 以及 domain/ipcidr �
 | [rule-set/cdn](rule-set/cdn.yaml) | 任务 domainset-cdn；domain | 4,699 | 1 | 0 | [YAML domain](rule-set/cdn.yaml) / [MRS domain](rule-set/cdn.mrs) |
 | [rule-set/download](rule-set/download.yaml) | 任务 domainset-download；domain | 1,970 | 1 | 0 | [YAML domain](rule-set/download.yaml) / [MRS domain](rule-set/download.mrs) |
 | [sukka/domainset/apple_cdn](sukka/domainset/apple_cdn.yaml) | Sukka 上游转换；domain | 159 | 1 | 0 | [YAML domain](sukka/domainset/apple_cdn.yaml) / [MRS domain](sukka/domainset/apple_cdn.mrs) / [原始 TXT](sukka/domainset/apple_cdn.txt) |
-| [sukka/domainset/cdn](sukka/domainset/cdn.yaml) | Sukka 上游转换；domain | 4,699 | 1 | 0 | [YAML domain](sukka/domainset/cdn.yaml) / [MRS domain](sukka/domainset/cdn.mrs) / [原始 TXT](sukka/domainset/cdn.txt) |
+| [sukka/domainset/cdn](sukka/domainset/cdn.yaml) | Sukka 上游转换；domain | 4,700 | 1 | 0 | [YAML domain](sukka/domainset/cdn.yaml) / [MRS domain](sukka/domainset/cdn.mrs) / [原始 TXT](sukka/domainset/cdn.txt) |
 | [sukka/domainset/clash_fake_ip_filter](sukka/domainset/clash_fake_ip_filter.yaml) | Sukka 上游转换；domain | 26 | 1 | 0 | [YAML domain](sukka/domainset/clash_fake_ip_filter.yaml) / [MRS domain](sukka/domainset/clash_fake_ip_filter.mrs) / [原始 TXT](sukka/domainset/clash_fake_ip_filter.txt) |
 | [sukka/domainset/download](sukka/domainset/download.yaml) | Sukka 上游转换；domain | 1,970 | 1 | 0 | [YAML domain](sukka/domainset/download.yaml) / [MRS domain](sukka/domainset/download.mrs) / [原始 TXT](sukka/domainset/download.txt) |
 | [sukka/domainset/game-download](sukka/domainset/game-download.yaml) | Sukka 上游转换；domain | 52 | 1 | 0 | [YAML domain](sukka/domainset/game-download.yaml) / [MRS domain](sukka/domainset/game-download.mrs) / [原始 TXT](sukka/domainset/game-download.txt) |
 | [sukka/domainset/icloud_private_relay](sukka/domainset/icloud_private_relay.yaml) | Sukka 上游转换；domain | 6 | 1 | 0 | [YAML domain](sukka/domainset/icloud_private_relay.yaml) / [MRS domain](sukka/domainset/icloud_private_relay.mrs) / [原始 TXT](sukka/domainset/icloud_private_relay.txt) |
-| [sukka/domainset/reject](sukka/domainset/reject.yaml) | Sukka 上游转换；domain | 149,302 | 1 | 0 | [YAML domain](sukka/domainset/reject.yaml) / [MRS domain](sukka/domainset/reject.mrs) / [原始 TXT](sukka/domainset/reject.txt) |
-| [sukka/domainset/reject_extra](sukka/domainset/reject_extra.yaml) | Sukka 上游转换；domain | 359,109 | 1 | 0 | [YAML domain](sukka/domainset/reject_extra.yaml) / [MRS domain](sukka/domainset/reject_extra.mrs) / [原始 TXT](sukka/domainset/reject_extra.txt) |
-| [sukka/domainset/reject_phishing](sukka/domainset/reject_phishing.yaml) | Sukka 上游转换；domain | 126,216 | 1 | 0 | [YAML domain](sukka/domainset/reject_phishing.yaml) / [MRS domain](sukka/domainset/reject_phishing.mrs) / [原始 TXT](sukka/domainset/reject_phishing.txt) |
+| [sukka/domainset/reject](sukka/domainset/reject.yaml) | Sukka 上游转换；domain | 149,227 | 1 | 0 | [YAML domain](sukka/domainset/reject.yaml) / [MRS domain](sukka/domainset/reject.mrs) / [原始 TXT](sukka/domainset/reject.txt) |
+| [sukka/domainset/reject_extra](sukka/domainset/reject_extra.yaml) | Sukka 上游转换；domain | 359,311 | 1 | 0 | [YAML domain](sukka/domainset/reject_extra.yaml) / [MRS domain](sukka/domainset/reject_extra.mrs) / [原始 TXT](sukka/domainset/reject_extra.txt) |
+| [sukka/domainset/reject_phishing](sukka/domainset/reject_phishing.yaml) | Sukka 上游转换；domain | 126,218 | 1 | 0 | [YAML domain](sukka/domainset/reject_phishing.yaml) / [MRS domain](sukka/domainset/reject_phishing.mrs) / [原始 TXT](sukka/domainset/reject_phishing.txt) |
 | [sukka/domainset/reject_sukka](sukka/domainset/reject_sukka.yaml) | Sukka 上游转换；classical | 0 | 0 | 0 | [YAML classical](sukka/domainset/reject_sukka.yaml) / [原始 TXT](sukka/domainset/reject_sukka.txt) |
 | [sukka/domainset/speedtest](sukka/domainset/speedtest.yaml) | Sukka 上游转换；domain | 3,522 | 6 | 0 | [YAML domain](sukka/domainset/speedtest.yaml) / [MRS domain](sukka/domainset/speedtest.mrs) / [原始 TXT](sukka/domainset/speedtest.txt) |
-| [sukka/ip/ai](sukka/ip/ai.full.yaml) | Sukka 上游转换；classical；含子集，规则数按完整 YAML | 576 | 1 | 0 | [YAML classical 完整](sukka/ip/ai.full.yaml) / [YAML ipcidr 子集 575](sukka/ip/ai.yaml) / [MRS ipcidr 子集 575](sukka/ip/ai.mrs) / [原始 TXT](sukka/ip/ai.txt) |
+| [sukka/ip/ai](sukka/ip/ai.full.yaml) | Sukka 上游转换；classical；含子集，规则数按完整 YAML | 592 | 1 | 0 | [YAML classical 完整](sukka/ip/ai.full.yaml) / [YAML ipcidr 子集 591](sukka/ip/ai.yaml) / [MRS ipcidr 子集 591](sukka/ip/ai.mrs) / [原始 TXT](sukka/ip/ai.txt) |
 | [sukka/ip/apple_services](sukka/ip/apple_services.full.yaml) | Sukka 上游转换；classical；含子集，规则数按完整 YAML | 10 | 1 | 0 | [YAML classical 完整](sukka/ip/apple_services.full.yaml) / [YAML ipcidr 子集 10](sukka/ip/apple_services.yaml) / [MRS ipcidr 子集 10](sukka/ip/apple_services.mrs) / [原始 TXT](sukka/ip/apple_services.txt) |
 | [sukka/ip/cdn](sukka/ip/cdn.yaml) | Sukka 上游转换；ipcidr | 3 | 1 | 0 | [YAML ipcidr](sukka/ip/cdn.yaml) / [MRS ipcidr](sukka/ip/cdn.mrs) / [原始 TXT](sukka/ip/cdn.txt) |
 | [sukka/ip/china_ip](sukka/ip/china_ip.yaml) | Sukka 上游转换；ipcidr | 3,880 | 0 | 0 | [YAML ipcidr](sukka/ip/china_ip.yaml) / [MRS ipcidr](sukka/ip/china_ip.mrs) / [原始 TXT](sukka/ip/china_ip.txt) |

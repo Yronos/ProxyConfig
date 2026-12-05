@@ -816,11 +816,5 @@
     "behavior": "domain",
     "mrs_subset": false,
     "binary": "rules/mihomo/sukka/non_ip/telegram.mrs"
-  },
-  "rules/mihomo/connectivity_check.yaml": {
-    "behavior": "domain",
-    "mrs_subset": false,
-    "binary": "rules/mihomo/connectivity_check.mrs",
-    "alias_of": "rules/mihomo/lite/connectivity_check.yaml"
   }
 }
