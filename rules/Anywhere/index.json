@@ -1,18 +1,22 @@
 {
   "generated_for": "Anywhere Routing Rule Set",
   "total_rule_sets": 24,
-  "total_rules": 8596,
+  "total_rules": 8582,
   "total_skipped": 15,
-  "total_removed": 0,
-  "removed_unknown": 8,
+  "total_removed": 8,
+  "removed_unknown": 0,
   "rule_sets": [
     {
       "name": "AI",
       "description": "常见 AI 服务",
-      "rules": 60,
+      "rules": 59,
       "skipped": 1,
-      "removed": null,
-      "filter": {},
+      "removed": 1,
+      "filter": {
+        "markers_removed": 1,
+        "duplicates": 0,
+        "excluded_values_removed": 0
+      },
       "files": [
         "AI.arrs"
       ],
@@ -26,10 +30,14 @@
     {
       "name": "Apple_CDN",
       "description": "This file contains Apple's domains using their China mainland CDN servers.",
-      "rules": 160,
+      "rules": 159,
       "skipped": 0,
-      "removed": null,
-      "filter": {},
+      "removed": 1,
+      "filter": {
+        "markers_removed": 1,
+        "duplicates": 0,
+        "excluded_values_removed": 0
+      },
       "files": [
         "Apple_CDN.arrs"
       ],
@@ -41,10 +49,14 @@
     {
       "name": "Apple_CN",
       "description": "This file contains domains of Apple, Inc that have host service specific for the Mainland China.",
-      "rules": 10,
+      "rules": 9,
       "skipped": 0,
-      "removed": null,
-      "filter": {},
+      "removed": 1,
+      "filter": {
+        "markers_removed": 1,
+        "duplicates": 0,
+        "excluded_values_removed": 0
+      },
       "files": [
         "Apple_CN.arrs"
       ],
@@ -56,10 +68,14 @@
     {
       "name": "Apple_Services",
       "description": "This file contains domains of Apple, Inc.",
-      "rules": 18,
+      "rules": 17,
       "skipped": 8,
-      "removed": null,
-      "filter": {},
+      "removed": 1,
+      "filter": {
+        "markers_removed": 1,
+        "duplicates": 0,
+        "excluded_values_removed": 0
+      },
       "files": [
         "Apple_Services.arrs"
       ],
@@ -73,10 +89,14 @@
     {
       "name": "Global",
       "description": "常见国际服务",
-      "rules": 1278,
+      "rules": 1277,
       "skipped": 1,
-      "removed": null,
-      "filter": {},
+      "removed": 1,
+      "filter": {
+        "markers_removed": 1,
+        "duplicates": 0,
+        "excluded_values_removed": 0
+      },
       "files": [
         "Global.arrs"
       ],
@@ -147,10 +167,14 @@
     {
       "name": "ProxyHK",
       "description": "ProxyHK rules",
-      "rules": 35,
+      "rules": 31,
       "skipped": 0,
-      "removed": null,
-      "filter": {},
+      "removed": 0,
+      "filter": {
+        "markers_removed": 0,
+        "duplicates": 0,
+        "excluded_values_removed": 0
+      },
       "files": [
         "ProxyHK.arrs"
       ],
@@ -411,10 +435,14 @@
     {
       "name": "Domestic",
       "description": "中国大陆常见域名",
-      "rules": 875,
+      "rules": 874,
       "skipped": 4,
-      "removed": null,
-      "filter": {},
+      "removed": 1,
+      "filter": {
+        "markers_removed": 1,
+        "duplicates": 0,
+        "excluded_values_removed": 0
+      },
       "files": [
         "Domestic.arrs"
       ],
@@ -429,10 +457,14 @@
     {
       "name": "IP_Domestic",
       "description": "中国大陆 IPv4 / IPv6 地址",
-      "rules": 5168,
+      "rules": 5164,
       "skipped": 0,
-      "removed": null,
-      "filter": {},
+      "removed": 2,
+      "filter": {
+        "markers_removed": 2,
+        "duplicates": 0,
+        "excluded_values_removed": 0
+      },
       "files": [
         "IP_Domestic.arrs"
       ],

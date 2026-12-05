@@ -1,7 +1,7 @@
 # NAME: Domestic
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: 中国大陆常见域名
-# RULES: 875
+# RULES: 874
 # SKIPPED: 4
 # SKIPPED-TYPES: DOMAIN-WILDCARD=1, USER-AGENT=3
 # SOURCES:
@@ -9,7 +9,6 @@
 
 name = Domestic
 routing = 1
-2,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 2,3.cn
 2,6.cn
 2,t.cn
