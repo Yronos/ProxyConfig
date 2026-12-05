@@ -23,15 +23,16 @@ ALIASES = {
     "IP6-CIDR": "IP-CIDR6",
 }
 
-SOURCE_MARKER_DOMAINS = {
-    "this_rule_set_is_made_by_sukkaw",
-    "this_ruleset_is_made_by_sukkaw",
-    "this_ruleset_is_made_by_sukkaw.ruleset.skk.moe",
-    "th1s_rule5et_1s_m4d3_by_5ukk4w_ruleset.skk.moe",
-    "this_rule_set_is_made_by_sukkaw.skk.moe",
-    "7h1s_rul35et_i5_mad3_by_5ukk4w-ruleset.skk.moe",
-    "7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe",
-}
+# 与 General 的标记策略一致：规则值小写、去掉 -_. 后按包含匹配。
+# 保留 by 前缀，避免仅出现作者名的普通域名被删除；无需枚举完整标记域名。
+SOURCE_MARKER_KEYWORDS = ("by5ukk4w", "bysukk4w", "bysukka")
+_SOURCE_MARKER_TRANSLATION = str.maketrans("", "", "-_.")
+
+
+def is_source_marker(value: str) -> bool:
+    """Match author-marker fragments despite case, separator or suffix changes."""
+    compact = value.lower().translate(_SOURCE_MARKER_TRANSLATION)
+    return any(marker in compact for marker in SOURCE_MARKER_KEYWORDS)
 
 
 def clean_line(raw: str) -> str | None:
@@ -231,28 +232,36 @@ def convert_line(line: str) -> tuple[tuple[int, str] | None, str | None]:
 
 def convert_lines(
     lines: Iterable[str],
+    *, stats: dict[str, int] | None = None,
 ) -> tuple[list[tuple[int, str]], dict[str, int]]:
     """Convert, normalize and deduplicate multiple source rules."""
     rules: list[tuple[int, str]] = []
     seen: set[tuple[int, str]] = set()
     unsupported: dict[str, int] = {}
+    counts = {"markers_removed": 0, "duplicates": 0}
 
     for line in lines:
         converted, skipped_type = convert_line(line)
 
         if (
             converted is not None
-            and converted[1].lower() in SOURCE_MARKER_DOMAINS
+            and converted[0] in (2, 3)
+            and is_source_marker(converted[1])
         ):
+            counts["markers_removed"] += 1
             continue
 
         if converted is not None:
             if converted not in seen:
                 seen.add(converted)
                 rules.append(converted)
+            else:
+                counts["duplicates"] += 1
             continue
 
         if skipped_type:
             unsupported[skipped_type] = unsupported.get(skipped_type, 0) + 1
 
+    if stats is not None:
+        stats.update(counts)
     return rules, unsupported

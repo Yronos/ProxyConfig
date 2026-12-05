@@ -11,8 +11,10 @@ import time
 import urllib.error
 import urllib.request
 from dataclasses import dataclass, field
+from html import escape
 from pathlib import Path
 from typing import Any
+from urllib.parse import quote
 
 from .converter import convert_lines
 
@@ -51,6 +53,9 @@ class BuiltRuleSet:
     skipped_count: int
     unsupported_types: dict[str, int]
     sources: list[str] = field(default_factory=list)
+    removed_count: int | None = 0
+    output_paths: list[Path] = field(default_factory=list)
+    filter_stats: dict[str, int] = field(default_factory=dict)
 
 
 def load_yaml(path: Path) -> dict[str, Any]:
@@ -384,7 +389,9 @@ def build_rule_set(config: RuleSetConfig) -> BuiltRuleSet:
         all_lines.extend(lines)
         source_labels.append(label)
 
-    rules, unsupported = convert_lines(all_lines)
+    filter_stats: dict[str, int] = {}
+    rules, unsupported = convert_lines(all_lines, stats=filter_stats)
+    before_exclusion = len(rules)
 
     if config.excluded_values:
         rules = [
@@ -392,6 +399,7 @@ def build_rule_set(config: RuleSetConfig) -> BuiltRuleSet:
             for rule in rules
             if rule[1].lower() not in config.excluded_values
         ]
+    filter_stats['excluded_values_removed'] = before_exclusion - len(rules)
 
     if not rules:
         raise ValueError(f"{config.name}: no valid Anywhere rules were produced")
@@ -445,6 +453,9 @@ def build_rule_set(config: RuleSetConfig) -> BuiltRuleSet:
         skipped_count=skipped_count,
         unsupported_types=unsupported,
         sources=source_labels,
+        removed_count=filter_stats['markers_removed'] + filter_stats['excluded_values_removed'],
+        output_paths=outputs,
+        filter_stats=filter_stats,
     )
 
 
@@ -456,12 +467,18 @@ def write_index(results: list[BuiltRuleSet]) -> None:
         "total_rule_sets": len(results),
         "total_rules": sum(result.rule_count for result in results),
         "total_skipped": sum(result.skipped_count for result in results),
+        "total_removed": sum(result.removed_count or 0 for result in results),
+        "removed_unknown": sum(result.removed_count is None for result in results),
         "rule_sets": [
             {
                 "name": result.name,
                 "description": result.description,
                 "rules": result.rule_count,
                 "skipped": result.skipped_count,
+                "removed": result.removed_count,
+                "filter": result.filter_stats,
+                "files": [path.relative_to(OUTPUT_DIR).as_posix()
+                          for path in (result.output_paths or [result.output_path])],
                 "unsupported_types": result.unsupported_types,
                 "sources": result.sources,
             }
@@ -477,21 +494,41 @@ def write_index(results: list[BuiltRuleSet]) -> None:
 
 def write_catalog(results: list[BuiltRuleSet]) -> None:
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+    def cell(value: str) -> str:
+        return escape(' '.join(value.split()), quote=False).replace('|', '&#124;').replace('`', '&#96;').replace('[', '&#91;').replace(']', '&#93;')
+
+    def link(label: str, path: Path) -> str:
+        return f'[{cell(label)}]({quote(path.relative_to(OUTPUT_DIR).as_posix(), safe="/.-_")})'
+
+    removed = sum(result.removed_count or 0 for result in results)
+    unknown = any(result.removed_count is None for result in results)
 
     lines = [
         "# Anywhere Routing Rule Sets",
         "",
         f"共 {len(results)} 个规则集，"
-        f"{sum(result.rule_count for result in results):,} 条规则。",
+        f"{sum(result.rule_count for result in results):,} 条规则，主动剔除 {'≥ ' if unknown else ''}{removed:,} 条，"
+        f"转换跳过 {sum(result.skipped_count for result in results):,} 条。",
         "",
-        "| NAME | DESCRIPTION | RULES | SKIPPED |",
-        "| --- | --- | ---: | ---: |",
+        "统计仅包含本轮构建产物；不同规则集之间未全局去重。",
+        "",
+        "REMOVED 统计本次转换清理的构建者标记和 excluded_values 命中项，不含去重或上游已完成的筛选。"
+        "SKIPPED 统计不支持或无效的源规则。历史产物缺少剔除记录时显示 —，汇总仅包含已知项。",
+        "",
+        "RULES 按最终 ARRS 条目计数；分片合计一次，FILES 列出全部分片，NAME 链接到首个文件。",
+        "",
+        "| NAME | DESCRIPTION | RULES | REMOVED | SKIPPED | FILES |",
+        "| --- | --- | ---: | ---: | ---: | --- |",
     ]
 
-    for result in results:
+    for result in sorted(results, key=lambda item: item.name):
+        paths = result.output_paths or [result.output_path]
+        files = ' / '.join(link('ARRS' if len(paths) == 1 else f'ARRS {index}/{len(paths)}', path)
+                           for index, path in enumerate(paths, start=1))
+        removed_text = '—' if result.removed_count is None else f'{result.removed_count:,}'
         lines.append(
-            f"| `{result.name}` | {result.description} | "
-            f"{result.rule_count:,} | {result.skipped_count:,} |"
+            f"| {link(result.name, paths[0])} | {cell(result.description)} | "
+            f"{result.rule_count:,} | {removed_text} | {result.skipped_count:,} | {files} |"
         )
 
     (OUTPUT_DIR / "catalog.md").write_text(
@@ -551,6 +588,7 @@ def main() -> int:
             results.append(result)
             print(
                 f"    {result.rule_count:,} rules, "
+                f"{result.removed_count:,} removed, "
                 f"{result.skipped_count:,} skipped"
             )
 

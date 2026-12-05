@@ -42,7 +42,8 @@ def convert(rules):
     content = {"version": 2, "rules": [{field: list(values)} for field, values in groups.items()]}
     # 不生成 [{}]：空规则对象会匹配所有流量。
     return [{"suffix": ".json", "content": json.dumps(content, ensure_ascii=False, indent=2) + "\n",
-             "compile": bool(groups), "subset": False}], unsupported
+             "compile": bool(groups), "subset": False,
+             "rule_count": sum(len(values) for values in groups.values())}], unsupported
 
 
 def compile_command(binary, source, target, behavior=None):

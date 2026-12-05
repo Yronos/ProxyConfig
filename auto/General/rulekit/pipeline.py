@@ -10,6 +10,7 @@ import shutil
 import subprocess
 import tempfile
 import time
+import yaml
 
 from .config import plan, producer
 from .convert import load_adapter, render_list
@@ -22,6 +23,7 @@ from .cache import BuildCache
 from .compiler import Compiler
 from .fingerprints import digest, implementation, rule_data
 from .sources import Sources, atomic_write, safe_path
+from .catalog import count_sing_box, render_catalogs
 
 
 @contextmanager
@@ -84,7 +86,7 @@ class Builder:
         self.report = {"version": 2, "jobs": {}, "artifacts": [], "unsupported": {}, "inputs": {}, "compilers": {},
                        "config_sha256": hashlib.sha256(json.dumps(config, sort_keys=True).encode()).hexdigest()}
         self.report.update(compile_requested=compile, allowed_unsupported={}, unexpected_unsupported={},
-                           native_filter={}, aliases={}, snapshots=[], targets=self.targets)
+                           native_filter={}, filtering={}, aliases={}, snapshots=[], targets=self.targets)
         self.report["incremental"] = self.incremental
         self.adapters = {name: load_adapter(name) for name in self.targets}
 
@@ -123,10 +125,11 @@ class Builder:
         self.written.add(relative)
         return path
 
-    def convert(self, rules, outputs):
+    def convert(self, rules, outputs, *, filtering=None):
         for app, base in outputs.items():
             if app not in self.targets:
                 continue
+            self.report['filtering'][base] = filtering if filtering is not None else {'removed': 0}
             adapter = self.adapters[app]
             key = digest({"code": self.code["convert"], "app": app, "rules": rule_data(rules)})
             cached = self.cache.get("convert", key)
@@ -156,7 +159,7 @@ class Builder:
                 relative = base + artifact["suffix"]
                 path = self.write(relative, artifact["content"])
                 info = {k: v for k, v in artifact.items() if k not in {"content", "suffix", "compile"}}
-                info.update({"path": relative, "app": app, "compiled": False})
+                info.update({"path": relative, "app": app, "base": base, "compiled": False})
                 info['compile_required'] = bool(artifact['compile'])
                 if info.get('complete_suffix'):
                     info['complete'] = base + info.pop('complete_suffix')
@@ -219,16 +222,26 @@ class Builder:
     def native(self, source, relative, app, behavior=None, markers=()):
         content = source.read_text(encoding="utf-8-sig")
         self.report["inputs"]["native:" + relative] = hashlib.sha256(content.encode()).hexdigest()
+        self.report['native_filter'][relative] = {'removed': 0}
         if app == "sing-box":
             data = json.loads(content)
             if not isinstance(data.get("version"), int) or not isinstance(data.get("rules"), list):
                 raise ValueError(f"无效的原生 sing-box 规则集: {source}")
             if markers:
+                before = count_sing_box(data)
                 data, removed = clean_markers(data, markers)
-                self.report['native_filter'][relative] = {'markers_removed': len(removed)}
+                self.report['native_filter'][relative] = {'markers_removed': len(removed),
+                                                         'removed': before - count_sing_box(data)}
                 content = json.dumps(data, ensure_ascii=False, indent=2) + '\n'
+            rule_count = count_sing_box(data)
+        else:
+            data = yaml.safe_load(content)
+            if not isinstance(data, dict) or not isinstance(data.get('payload'), list):
+                raise ValueError(f"无效的原生 mihomo 规则集: {source}")
+            rule_count = len(data['payload'])
         path = self.write(relative, content)
-        info = {"path": relative, "app": app, "native": True, "compiled": False}
+        info = {"path": relative, "app": app, "native": True, "compiled": False,
+                "base": str(Path(relative).with_suffix('')).replace('\\', '/'), "rule_count": rule_count}
         if behavior:
             info["behavior"] = behavior
         # sing-box 支持真实的空 rules 数组，编译后保持旧 SRS 地址且不会匹配任何流量。
@@ -287,9 +300,19 @@ class Builder:
             else:
                 local_source = conversion.get("local_source", source) if profile == "local" else source
                 rules = self.read(local_source, use_jobs=profile == "full")
+            # 只累计此任务与紧接着的转换过滤；不重复追溯依赖任务已完成的筛选。
+            removed = self.report['jobs'].get(ident, {}).get('removed') if ident else 0
+            if profile == 'local' and conversion.get('local_source'):
+                removed = None
+            filtering = {'removed': removed}
+            if ident:
+                filtering['job'] = ident
             if conversion.get("filter"):
-                rules, _ = apply(rules, conversion["filter"])
-            self.convert(rules, conversion["outputs"])
+                rules, stats = apply(rules, conversion["filter"])
+                filtering['post_filter'] = stats
+                if removed is not None:
+                    filtering['removed'] += stats['removed']
+            self.convert(rules, conversion["outputs"], filtering=filtering)
             for app in conversion["outputs"]:
                 source_output = self.config["jobs"][ident].get("output") if ident else source.get("path")
                 converted.add((source_output, app))
@@ -300,7 +323,8 @@ class Builder:
                     if (job["output"], app) in converted:
                         continue
                     relative = Path(job["output"]).relative_to("rules").with_suffix("").as_posix()
-                    self.convert(self.results[ident], {app: f"rules/{app}/{relative}"})
+                    self.convert(self.results[ident], {app: f"rules/{app}/{relative}"},
+                                 filtering={'job': ident, 'removed': self.report['jobs'][ident].get('removed')})
         if selected is None:
             for entry in self.config.get("manual", []):
                 if entry["app"] in self.targets:
@@ -330,10 +354,14 @@ class Builder:
                 self.report['aliases'][destination] = source
                 original = next((x for x in self.report['artifacts'] if x['path'] == source), None)
                 if original:
-                    info = {**original, 'path': destination, 'alias_of': source}
+                    info = {**original, 'path': destination, 'alias_of': source,
+                            'base': str(Path(destination).with_suffix('')).replace('\\', '/')}
                     if info.get('binary'):
                         info['binary'] = str(Path(destination).with_suffix(Path(info['binary']).suffix)).replace('\\', '/')
                     self.report['artifacts'].append(info)
+        catalogs, self.report['catalogs'] = render_catalogs(self.report, self.config, self.written)
+        for name, content in catalogs.items():
+            self.write(name, content)
         self.report["files"] = {name: hashlib.sha256(safe_path(stage, name).read_bytes()).hexdigest() for name in sorted(self.written)}
         self.report["elapsed_seconds"] = round(time.perf_counter() - started, 3)
         self.write("build-report.json", json.dumps(self.report, ensure_ascii=False, indent=2) + "\n")
@@ -369,5 +397,6 @@ class Builder:
                         self.write(snapshot, content)
                         self.report['snapshots'].append(snapshot)
                     rules = parse(content, "auto")
-                    rules, _ = apply(rules, entry.get("filter", {}))
-                    self.convert(rules, {app: f"rules/{app}/sukka/{relative.with_suffix('').as_posix()}"})
+                    rules, stats = apply(rules, entry.get("filter", {}))
+                    self.convert(rules, {app: f"rules/{app}/sukka/{relative.with_suffix('').as_posix()}"},
+                                 filtering={'removed': stats['removed'], 'filter': stats})

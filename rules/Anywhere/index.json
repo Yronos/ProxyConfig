@@ -3,12 +3,19 @@
   "total_rule_sets": 24,
   "total_rules": 8596,
   "total_skipped": 15,
+  "total_removed": 0,
+  "removed_unknown": 8,
   "rule_sets": [
     {
       "name": "AI",
       "description": "常见 AI 服务",
       "rules": 60,
       "skipped": 1,
+      "removed": null,
+      "filter": {},
+      "files": [
+        "AI.arrs"
+      ],
       "unsupported_types": {
         "URL-REGEX": 1
       },
@@ -21,6 +28,11 @@
       "description": "This file contains Apple's domains using their China mainland CDN servers.",
       "rules": 160,
       "skipped": 0,
+      "removed": null,
+      "filter": {},
+      "files": [
+        "Apple_CDN.arrs"
+      ],
       "unsupported_types": {},
       "sources": [
         "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/refs/heads/master/List/domainset/apple_cdn.conf"
@@ -31,6 +43,11 @@
       "description": "This file contains domains of Apple, Inc that have host service specific for the Mainland China.",
       "rules": 10,
       "skipped": 0,
+      "removed": null,
+      "filter": {},
+      "files": [
+        "Apple_CN.arrs"
+      ],
       "unsupported_types": {},
       "sources": [
         "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/refs/heads/master/List/non_ip/apple_cn.conf"
@@ -41,6 +58,11 @@
       "description": "This file contains domains of Apple, Inc.",
       "rules": 18,
       "skipped": 8,
+      "removed": null,
+      "filter": {},
+      "files": [
+        "Apple_Services.arrs"
+      ],
       "unsupported_types": {
         "PROCESS-NAME": 8
       },
@@ -53,6 +75,11 @@
       "description": "常见国际服务",
       "rules": 1278,
       "skipped": 1,
+      "removed": null,
+      "filter": {},
+      "files": [
+        "Global.arrs"
+      ],
       "unsupported_types": {
         "USER-AGENT": 1
       },
@@ -65,6 +92,15 @@
       "description": "ForceDirect rules",
       "rules": 18,
       "skipped": 0,
+      "removed": 0,
+      "filter": {
+        "markers_removed": 0,
+        "duplicates": 0,
+        "excluded_values_removed": 0
+      },
+      "files": [
+        "ForceDirect.arrs"
+      ],
       "unsupported_types": {},
       "sources": [
         "mobile/ForceDirect.list"
@@ -75,6 +111,15 @@
       "description": "DirectSupplements rules",
       "rules": 57,
       "skipped": 0,
+      "removed": 0,
+      "filter": {
+        "markers_removed": 0,
+        "duplicates": 0,
+        "excluded_values_removed": 0
+      },
+      "files": [
+        "DirectSupplements.arrs"
+      ],
       "unsupported_types": {},
       "sources": [
         "mobile/DirectSupplements.list"
@@ -85,6 +130,15 @@
       "description": "ProxyForum rules",
       "rules": 16,
       "skipped": 0,
+      "removed": 0,
+      "filter": {
+        "markers_removed": 0,
+        "duplicates": 0,
+        "excluded_values_removed": 0
+      },
+      "files": [
+        "ProxyForum.arrs"
+      ],
       "unsupported_types": {},
       "sources": [
         "mobile/ProxyForum.list"
@@ -95,6 +149,11 @@
       "description": "ProxyHK rules",
       "rules": 35,
       "skipped": 0,
+      "removed": null,
+      "filter": {},
+      "files": [
+        "ProxyHK.arrs"
+      ],
       "unsupported_types": {},
       "sources": [
         "mobile/ProxyHK.list"
@@ -105,6 +164,15 @@
       "description": "ProxyJP rules",
       "rules": 9,
       "skipped": 0,
+      "removed": 0,
+      "filter": {
+        "markers_removed": 0,
+        "duplicates": 0,
+        "excluded_values_removed": 0
+      },
+      "files": [
+        "ProxyJP.arrs"
+      ],
       "unsupported_types": {},
       "sources": [
         "mobile/ProxyJP.list"
@@ -115,6 +183,15 @@
       "description": "ProxyUS rules",
       "rules": 32,
       "skipped": 0,
+      "removed": 0,
+      "filter": {
+        "markers_removed": 0,
+        "duplicates": 0,
+        "excluded_values_removed": 0
+      },
+      "files": [
+        "ProxyUS.arrs"
+      ],
       "unsupported_types": {},
       "sources": [
         "mobile/ProxyUS.list"
@@ -125,6 +202,15 @@
       "description": "lite Bilibili rules",
       "rules": 6,
       "skipped": 0,
+      "removed": 0,
+      "filter": {
+        "markers_removed": 0,
+        "duplicates": 0,
+        "excluded_values_removed": 0
+      },
+      "files": [
+        "Bilibili_lite.arrs"
+      ],
       "unsupported_types": {},
       "sources": [
         "lite/Bilibili.list"
@@ -135,6 +221,15 @@
       "description": "lite CDN rules",
       "rules": 358,
       "skipped": 0,
+      "removed": 0,
+      "filter": {
+        "markers_removed": 0,
+        "duplicates": 0,
+        "excluded_values_removed": 0
+      },
+      "files": [
+        "CDN_lite.arrs"
+      ],
       "unsupported_types": {},
       "sources": [
         "lite/CDN.list"
@@ -145,6 +240,15 @@
       "description": "lite GitHub rules",
       "rules": 25,
       "skipped": 0,
+      "removed": 0,
+      "filter": {
+        "markers_removed": 0,
+        "duplicates": 0,
+        "excluded_values_removed": 0
+      },
+      "files": [
+        "GitHub.arrs"
+      ],
       "unsupported_types": {},
       "sources": [
         "lite/GitHub.list"
@@ -155,6 +259,15 @@
       "description": "Bahamut rules",
       "rules": 5,
       "skipped": 0,
+      "removed": 0,
+      "filter": {
+        "markers_removed": 0,
+        "duplicates": 0,
+        "excluded_values_removed": 0
+      },
+      "files": [
+        "Bahamut.arrs"
+      ],
       "unsupported_types": {},
       "sources": [
         "Bahamut.list"
@@ -165,6 +278,15 @@
       "description": "lite Discord rules",
       "rules": 25,
       "skipped": 0,
+      "removed": 0,
+      "filter": {
+        "markers_removed": 0,
+        "duplicates": 0,
+        "excluded_values_removed": 0
+      },
+      "files": [
+        "Discord.arrs"
+      ],
       "unsupported_types": {},
       "sources": [
         "lite/Discord.list"
@@ -175,6 +297,15 @@
       "description": "lite Meta rules",
       "rules": 43,
       "skipped": 0,
+      "removed": 0,
+      "filter": {
+        "markers_removed": 0,
+        "duplicates": 0,
+        "excluded_values_removed": 0
+      },
+      "files": [
+        "Meta.arrs"
+      ],
       "unsupported_types": {},
       "sources": [
         "lite/Meta.list"
@@ -185,6 +316,15 @@
       "description": "lite Cloudflare rules",
       "rules": 39,
       "skipped": 0,
+      "removed": 0,
+      "filter": {
+        "markers_removed": 0,
+        "duplicates": 0,
+        "excluded_values_removed": 0
+      },
+      "files": [
+        "Cloudflare.arrs"
+      ],
       "unsupported_types": {},
       "sources": [
         "lite/Cloudflare.list"
@@ -195,6 +335,15 @@
       "description": "lite Amazon rules",
       "rules": 118,
       "skipped": 1,
+      "removed": 0,
+      "filter": {
+        "markers_removed": 0,
+        "duplicates": 0,
+        "excluded_values_removed": 0
+      },
+      "files": [
+        "Amazon.arrs"
+      ],
       "unsupported_types": {
         "URL-REGEX": 1
       },
@@ -207,6 +356,15 @@
       "description": "lite Reddit rules",
       "rules": 5,
       "skipped": 0,
+      "removed": 0,
+      "filter": {
+        "markers_removed": 0,
+        "duplicates": 0,
+        "excluded_values_removed": 0
+      },
+      "files": [
+        "Reddit.arrs"
+      ],
       "unsupported_types": {},
       "sources": [
         "lite/Reddit.list"
@@ -217,6 +375,15 @@
       "description": "lite Streaming rules",
       "rules": 227,
       "skipped": 0,
+      "removed": 0,
+      "filter": {
+        "markers_removed": 0,
+        "duplicates": 0,
+        "excluded_values_removed": 0
+      },
+      "files": [
+        "Streaming.arrs"
+      ],
       "unsupported_types": {},
       "sources": [
         "lite/Streaming.list"
@@ -227,6 +394,15 @@
       "description": "lite WeChat rules",
       "rules": 9,
       "skipped": 0,
+      "removed": 0,
+      "filter": {
+        "markers_removed": 0,
+        "duplicates": 0,
+        "excluded_values_removed": 0
+      },
+      "files": [
+        "WeChat.arrs"
+      ],
       "unsupported_types": {},
       "sources": [
         "lite/WeChat.list"
@@ -237,6 +413,11 @@
       "description": "中国大陆常见域名",
       "rules": 875,
       "skipped": 4,
+      "removed": null,
+      "filter": {},
+      "files": [
+        "Domestic.arrs"
+      ],
       "unsupported_types": {
         "DOMAIN-WILDCARD": 1,
         "USER-AGENT": 3
@@ -250,6 +431,11 @@
       "description": "中国大陆 IPv4 / IPv6 地址",
       "rules": 5168,
       "skipped": 0,
+      "removed": null,
+      "filter": {},
+      "files": [
+        "IP_Domestic.arrs"
+      ],
       "unsupported_types": {},
       "sources": [
         "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/refs/heads/master/List/ip/china_ip.conf",

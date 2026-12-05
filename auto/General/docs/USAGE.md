@@ -12,6 +12,8 @@ python auto/build.py --config auto/General/examples/pipeline.yaml --offline
 
 `--plan` 校验配置并显示顺序，不下载、不写产物。示例输出在 `.build/example/`，默认构建在 `.build/current/`。查看 `build-report.json` 中的任务、过滤统计、转换遗漏和文件摘要；`mihomo-providers.json` 说明各输出的实际 behavior。
 
+直观统计入口是输出目录内的 `rules/catalog.md`，客户端明细在 `rules/mihomo/catalog.md` 和 `rules/sing-box/catalog.md`。表格展示名称、来源说明、规则数、主动剔除数、转换跳过数和产物链接，Anywhere 也使用相同列；计数边界见 [统计目录](CATALOGS.md)。
+
 ## 2. 复制一份 YAML 新增任务
 
 在 PowerShell 中执行：

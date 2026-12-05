@@ -50,7 +50,8 @@ class YamlTaskTest(unittest.TestCase):
         for profile in ('full', 'local'):
             with self.subTest(profile=profile):
                 result = self.build(profile)
-                self.assertEqual(set(result['files']), {'rules/sing-box/example.json'})
+                self.assertEqual(set(result['files']), {'rules/sing-box/example.json',
+                                                        'rules/catalog.md', 'rules/sing-box/catalog.md'})
                 output = json.loads((self.root / 'out/rules/sing-box/example.json').read_text())
                 self.assertEqual(output['rules'], [{'domain': ['a.example.com', 'manual.test']}])
                 self.assertEqual(result['jobs']['example']['add_type_removed'], {'USER-AGENT': 1})

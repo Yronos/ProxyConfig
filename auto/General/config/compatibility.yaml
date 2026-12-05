@@ -6,7 +6,6 @@ mihomo:
   rules/mihomo/Bahamut: domain
   rules/mihomo/Biliintl: domain
   rules/mihomo/cf_preferred: domain
-  rules/mihomo/connectivity_check: domain
   rules/mihomo/DirectSupplements: domain
   rules/mihomo/ForceDirect: domain
   rules/mihomo/lite/AI: domain
@@ -103,9 +102,7 @@ mihomo:
   rules/mihomo/sukka/non_ip/telegram: domain
 
 # 兼容目标文件到当前产物文件的映射；复制完整字节，不引用历史脚本。
-aliases:
-  rules/mihomo/connectivity_check.yaml: rules/mihomo/lite/connectivity_check.yaml
-  rules/mihomo/connectivity_check.mrs: rules/mihomo/lite/connectivity_check.mrs
+aliases: {}
 
 # 待退役路径到 retired 对象的映射；文件摘要不符拒绝删除。
 retired:

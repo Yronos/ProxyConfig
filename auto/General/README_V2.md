@@ -11,6 +11,7 @@
 | 查看输入、配置与精确预期输出 | [可运行示例](examples/README.md) |
 | 了解旧 JSON 字段如何合入 YAML | [迁移说明](MIGRATION.md) |
 | 理解目录职责和完整执行顺序 | [目录与流程](docs/ARCHITECTURE.md) |
+| 查看规则数量、主动剔除、转换跳过与下载目录 | [统计目录](docs/CATALOGS.md) |
 | 在 Python 中调用公共方法 | [API](docs/API.md) |
 | 理解缓存、日期变化和无变化发布 | [增量构建](docs/INCREMENTAL.md) |
 | 查看本轮迁移验证和上线状态 | [YAML 重构验证](docs/YAML_MIGRATION.md) |
@@ -24,5 +25,7 @@ python auto/build.py --config auto/General/examples/pipeline.yaml --offline
 ```
 
 默认输出位于 `auto/General/.build/current/`，不会覆盖仓库规则。类型删除写在当前任务的 `remove.types`；只转换已有文件时留空 `output`，填写 `convert.outputs`。不需要转换时留空整个 `convert`，不会隐式生成客户端文件。
+
+构建后可打开输出目录内的 `rules/catalog.md`、`rules/mihomo/catalog.md` 和 `rules/sing-box/catalog.md` 查看表格统计与产物链接；完整发布时自动更新仓库同名文件。Anywhere 独立工作流使用相同表格列，GeoIP 保持原有统计形式。
 
 本目录 [README.md](README.md) 保留用户需求原文。DEPLOYMENT、VERIFICATION 和 GITHUB_OUTPUT_REVIEW 是各轮历史记录；本轮 YAML 改动的验证不代表已经推送或上线，状态以 YAML_MIGRATION 为准。

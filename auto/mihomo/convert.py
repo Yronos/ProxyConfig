@@ -27,12 +27,12 @@ def convert(rules):
     behavior = "domain" if all_domain else "ipcidr" if all_ip else "classical"
     values = domain if all_domain else cidr if all_ip else [r.render() for r in supported]
     outputs = [{"suffix": ".yaml", "content": yaml_payload(values), "behavior": behavior,
-                "compile": behavior != "classical" and bool(values), "subset": False}]
+                "compile": behavior != "classical" and bool(values), "subset": False, "rule_count": len(values)}]
     if behavior == "classical":
         for suffix, group, kind in [(".domain.yaml", domain, "domain"), (".ipcidr.yaml", cidr, "ipcidr")]:
             if group:
                 outputs.append({"suffix": suffix, "content": yaml_payload(group), "behavior": kind,
-                                "compile": True, "subset": True})
+                                "compile": True, "subset": True, "rule_count": len(group)})
     return outputs, unsupported
 
 

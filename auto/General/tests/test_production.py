@@ -174,6 +174,24 @@ class PublisherTest(unittest.TestCase):
             publication_plan(self.bundle, self.root, self.commit)
         self.assertFalse((self.root/'rules/example.list').exists())
 
+    def test_catalogs_are_published_verified_and_removed_with_owned_outputs(self):
+        name = 'rules/mihomo/catalog.md'
+        content = b'# mihomo Routing Rule Sets\n'
+        self.write(self.bundle, name, content)
+        self.report['files'][name] = hashlib.sha256(content).hexdigest()
+        self.save_report()
+        changed, deleted = publication_plan(self.bundle, self.root, self.commit)
+        self.assertEqual(changed[name], content)
+        apply_files(self.root, changed, deleted)
+        self.write(self.bundle, name, b'corrupt')
+        with self.assertRaisesRegex(ValueError, '摘要'):
+            publication_plan(self.bundle, self.root, self.commit)
+        (self.bundle / name).unlink()
+        del self.report['files'][name]
+        self.save_report()
+        _, deleted = publication_plan(self.bundle, self.root, self.commit)
+        self.assertIn(name, deleted)
+
     def test_run_metadata_alone_does_not_publish(self):
         apply_files(self.root, *publication_plan(self.bundle, self.root, self.commit))
         self.report['provenance'].update(github_run_id='new-run', upstream_commit='b' * 40)
