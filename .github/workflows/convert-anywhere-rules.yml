@@ -49,6 +49,9 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install PyYAML
 
+      - name: Test Anywhere converter
+        run: python -m unittest discover -s auto/Anywhere/tests -v
+
       - name: Build Anywhere rules
         shell: bash
         run: |
