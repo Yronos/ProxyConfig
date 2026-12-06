@@ -1,6 +1,6 @@
 # Anywhere Routing Rule Sets
 
-共 24 个规则集，8,582 条规则，主动剔除 8 条，转换跳过 15 条。
+共 24 个规则集，8,585 条规则，主动剔除 8 条，转换跳过 15 条。
 
 统计仅包含本轮构建产物；不同规则集之间未全局去重。
 
@@ -25,7 +25,7 @@ RULES 按最终 ARRS 条目计数；分片合计一次，FILES 列出全部分�
 | [ForceDirect](ForceDirect.arrs) | ForceDirect rules | 18 | 0 | 0 | [ARRS](ForceDirect.arrs) |
 | [GitHub](GitHub.arrs) | lite GitHub rules | 25 | 0 | 0 | [ARRS](GitHub.arrs) |
 | [Global](Global.arrs) | 常见国际服务 | 1,277 | 1 | 1 | [ARRS](Global.arrs) |
-| [IP_Domestic](IP_Domestic.arrs) | 中国大陆 IPv4 / IPv6 地址 | 5,164 | 2 | 0 | [ARRS](IP_Domestic.arrs) |
+| [IP_Domestic](IP_Domestic.arrs) | 中国大陆 IPv4 / IPv6 地址 | 5,167 | 2 | 0 | [ARRS](IP_Domestic.arrs) |
 | [Meta](Meta.arrs) | lite Meta rules | 43 | 0 | 0 | [ARRS](Meta.arrs) |
 | [ProxyForum](ProxyForum.arrs) | ProxyForum rules | 16 | 0 | 0 | [ARRS](ProxyForum.arrs) |
 | [ProxyHK](ProxyHK.arrs) | ProxyHK rules | 31 | 0 | 0 | [ARRS](ProxyHK.arrs) |
