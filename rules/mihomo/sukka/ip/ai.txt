@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - AI IP CIDR
-# Last Updated: 2026-12-05T06:56:40.955Z
-# Size: 593
+# Last Updated: 2026-12-05T23:13:50.840Z
+# Size: 600
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -9,9 +9,9 @@
 # This file contains IP ranges used by AI services, including ChatGPT Voice.
 #
 # This file contains data from:
-#   - https://openai.com/chatgpt-voice.json (last updated: 2026-12-05T01:30:49.256Z)
+#   - https://openai.com/chatgpt-voice.json (last updated: 2026-12-05T21:31:16.426Z)
 #
-# $content-hash-v1$:bANjlC102ifCqohE5Hy5699lddpMqCEYcxQWcvxfwUw$
+# $content-hash-v1$:sCALGIQl4B4bs4J04vLNC9JY_GDn359OVXyFKOYSI6Q$
 #########################################
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 IP-CIDR,4.150.28.152/32,no-resolve
@@ -390,6 +390,7 @@ IP-CIDR,52.180.153.90/32,no-resolve
 IP-CIDR,52.182.134.239/32,no-resolve
 IP-CIDR,52.187.232.160/32,no-resolve
 IP-CIDR,52.188.65.158/32,no-resolve
+IP-CIDR,52.188.105.61/32,no-resolve
 IP-CIDR,52.188.151.95/32,no-resolve
 IP-CIDR,52.190.199.20/32,no-resolve
 IP-CIDR,52.225.92.238/32,no-resolve
@@ -510,6 +511,8 @@ IP-CIDR,134.138.49.230/32,no-resolve
 IP-CIDR,134.138.49.233/32,no-resolve
 IP-CIDR,134.138.50.85/32,no-resolve
 IP-CIDR,134.138.50.120/31,no-resolve
+IP-CIDR,134.138.50.163/32,no-resolve
+IP-CIDR,134.138.50.173/32,no-resolve
 IP-CIDR,134.138.50.190/32,no-resolve
 IP-CIDR,134.138.50.236/32,no-resolve
 IP-CIDR,134.138.52.114/32,no-resolve
@@ -535,10 +538,14 @@ IP-CIDR,158.158.47.203/32,no-resolve
 IP-CIDR,158.158.50.123/32,no-resolve
 IP-CIDR,158.158.54.76/32,no-resolve
 IP-CIDR,158.158.72.151/32,no-resolve
+IP-CIDR,158.158.72.175/32,no-resolve
+IP-CIDR,158.158.72.202/32,no-resolve
 IP-CIDR,158.158.96.28/32,no-resolve
 IP-CIDR,158.158.98.53/32,no-resolve
 IP-CIDR,158.158.101.5/32,no-resolve
 IP-CIDR,158.158.104.5/32,no-resolve
+IP-CIDR,172.128.34.220/31,no-resolve
+IP-CIDR,172.128.34.224/31,no-resolve
 IP-CIDR,172.132.24.11/32,no-resolve
 IP-CIDR,172.166.108.88/32,no-resolve
 IP-CIDR,172.167.99.101/32,no-resolve
