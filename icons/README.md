@@ -1,5 +1,7 @@
 # All icons are provided by the following contributors.
 
+Anywhere 规则集可在 `auto/Anywhere/config.yaml` 的 `icons.light` / `icons.dark` 中引用这里的图片，构建时自动编码并嵌入 ARRS。配置、清除图标及发布步骤见 [Anywhere 使用说明](../auto/Anywhere/README.md)。
+
 Author：[GitHub lige47](https://github.com/lige47)
 
 Repository：[lige47‘s icon](https://github.com/lige47/lige_icon)
