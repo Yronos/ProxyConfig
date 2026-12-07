@@ -2,14 +2,14 @@
   "version": 2,
   "jobs": {
     "regional-loon-amazon": {
-      "input": 205,
-      "duplicates": 0,
-      "removed": 38,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 205,
       "merged": 0,
       "output": 167,
+      "removed": 38,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN-KEYWORD": 1,
         "DOMAIN-SUFFIX": 148,
@@ -19,14 +19,14 @@
       }
     },
     "regional-loon-cloudflare": {
-      "input": 65,
-      "duplicates": 0,
-      "removed": 0,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 65,
       "merged": 0,
       "output": 65,
+      "removed": 0,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN-SUFFIX": 43,
         "IP-CIDR": 15,
@@ -34,14 +34,14 @@
       }
     },
     "regional-loon-facebook": {
-      "input": 570,
-      "duplicates": 0,
-      "removed": 7,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 570,
       "merged": 0,
       "output": 563,
+      "removed": 7,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN-KEYWORD": 2,
         "DOMAIN-SUFFIX": 537,
@@ -50,14 +50,14 @@
       }
     },
     "regional-loon-google": {
-      "input": 698,
-      "duplicates": 0,
-      "removed": 257,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 698,
       "merged": 0,
       "output": 441,
+      "removed": 257,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 1,
         "DOMAIN-KEYWORD": 5,
@@ -68,14 +68,14 @@
       }
     },
     "regional-loon-youtube": {
-      "input": 190,
-      "duplicates": 0,
-      "removed": 146,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 190,
       "merged": 0,
       "output": 44,
+      "removed": 146,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN-KEYWORD": 1,
         "DOMAIN-SUFFIX": 33,
@@ -85,14 +85,14 @@
       }
     },
     "regional-mihomo-amazon": {
-      "input": 203,
-      "duplicates": 0,
-      "removed": 38,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 203,
       "merged": 0,
       "output": 165,
+      "removed": 38,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN-KEYWORD": 1,
         "DOMAIN-SUFFIX": 148,
@@ -116,14 +116,14 @@
       }
     },
     "regional-mihomo-facebook": {
-      "input": 570,
-      "duplicates": 0,
-      "removed": 7,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 570,
       "merged": 0,
       "output": 563,
+      "removed": 7,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN-KEYWORD": 2,
         "DOMAIN-SUFFIX": 537,
@@ -132,14 +132,14 @@
       }
     },
     "regional-mihomo-google": {
-      "input": 701,
-      "duplicates": 0,
-      "removed": 257,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 701,
       "merged": 0,
       "output": 444,
+      "removed": 257,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 1,
         "DOMAIN-KEYWORD": 5,
@@ -150,14 +150,14 @@
       }
     },
     "regional-mihomo-youtube": {
-      "input": 183,
-      "duplicates": 0,
-      "removed": 146,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 183,
       "merged": 0,
       "output": 37,
+      "removed": 146,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN-KEYWORD": 1,
         "DOMAIN-SUFFIX": 33,
@@ -166,14 +166,14 @@
       }
     },
     "regional-surge-amazon": {
-      "input": 206,
-      "duplicates": 0,
-      "removed": 38,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 206,
       "merged": 0,
       "output": 168,
+      "removed": 38,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN-KEYWORD": 1,
         "DOMAIN-SUFFIX": 148,
@@ -215,14 +215,14 @@
       }
     },
     "regional-surge-google": {
-      "input": 703,
-      "duplicates": 0,
-      "removed": 257,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 703,
       "merged": 0,
       "output": 446,
+      "removed": 257,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 1,
         "DOMAIN-KEYWORD": 5,
@@ -234,14 +234,14 @@
       }
     },
     "regional-surge-youtube": {
-      "input": 190,
-      "duplicates": 0,
-      "removed": 146,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 190,
       "merged": 0,
       "output": 44,
+      "removed": 146,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN-KEYWORD": 1,
         "DOMAIN-SUFFIX": 33,
@@ -251,14 +251,14 @@
       }
     },
     "adavenue": {
-      "input": 997,
-      "duplicates": 0,
-      "removed": 235,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 997,
       "merged": 0,
       "output": 762,
+      "removed": 235,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 738,
         "DOMAIN-KEYWORD": 4,
@@ -267,14 +267,14 @@
       }
     },
     "ai": {
-      "input": 61,
-      "duplicates": 0,
-      "removed": 3,
+      "add_type_removed": {},
       "added": 1,
+      "duplicates": 0,
+      "input": 61,
       "merged": 0,
       "output": 59,
+      "removed": 3,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 20,
         "DOMAIN-SUFFIX": 38,
@@ -282,16 +282,16 @@
       }
     },
     "non-ip-amazon": {
-      "input": 168,
-      "duplicates": 0,
-      "removed": 15,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 168,
       "merged": 0,
       "output": 153,
+      "removed": 15,
       "type_removed": {
         "IP-CIDR": 15
       },
-      "add_type_removed": {},
       "types": {
         "DOMAIN-KEYWORD": 1,
         "DOMAIN-SUFFIX": 148,
@@ -301,17 +301,17 @@
       }
     },
     "amazon": {
-      "input": 153,
-      "duplicates": 0,
-      "removed": 35,
+      "add_type_removed": {},
       "added": 1,
+      "duplicates": 0,
+      "input": 153,
       "merged": 0,
       "output": 119,
+      "removed": 35,
       "type_removed": {
         "PROCESS-NAME": 1,
         "USER-AGENT": 2
       },
-      "add_type_removed": {},
       "types": {
         "DOMAIN-KEYWORD": 1,
         "DOMAIN-SUFFIX": 117,
@@ -319,118 +319,118 @@
       }
     },
     "bahamut": {
-      "input": 5,
-      "duplicates": 0,
-      "removed": 0,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 5,
       "merged": 0,
       "output": 5,
+      "removed": 0,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 1,
         "DOMAIN-SUFFIX": 4
       }
     },
     "bilibili": {
-      "input": 6,
-      "duplicates": 0,
-      "removed": 0,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 6,
       "merged": 0,
       "output": 6,
+      "removed": 0,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 2,
         "DOMAIN-SUFFIX": 4
       }
     },
     "biliintl": {
-      "input": 12,
-      "duplicates": 0,
-      "removed": 0,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 12,
       "merged": 0,
       "output": 12,
+      "removed": 0,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 5,
         "DOMAIN-SUFFIX": 7
       }
     },
     "cdn": {
-      "input": 4704,
-      "duplicates": 0,
-      "removed": 4346,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 4704,
       "merged": 0,
       "output": 358,
+      "removed": 4346,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 247,
         "DOMAIN-SUFFIX": 111
       }
     },
     "cf-preferred": {
-      "input": 9,
-      "duplicates": 0,
-      "removed": 0,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 9,
       "merged": 0,
       "output": 9,
+      "removed": 0,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 6,
         "DOMAIN-SUFFIX": 3
       }
     },
     "non-ip-cloudflare": {
-      "input": 65,
-      "duplicates": 0,
-      "removed": 22,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 65,
       "merged": 0,
       "output": 43,
+      "removed": 22,
       "type_removed": {
         "IP-CIDR": 15,
         "IP-CIDR6": 7
       },
-      "add_type_removed": {},
       "types": {
         "DOMAIN-SUFFIX": 43
       }
     },
     "cloudflare": {
-      "input": 43,
-      "duplicates": 0,
-      "removed": 5,
+      "add_type_removed": {},
       "added": 1,
+      "duplicates": 0,
+      "input": 43,
       "merged": 0,
       "output": 39,
+      "removed": 5,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN-SUFFIX": 39
       }
     },
     "cloudip-aliyun": {
-      "input": 225,
-      "output": 151,
-      "operation": "difference",
       "ignored_non_ip": [],
+      "input": 225,
+      "operation": "difference",
+      "output": 151,
       "post_filter": {
-        "input": 151,
-        "duplicates": 0,
-        "removed": 0,
+        "add_type_removed": {},
         "added": 0,
+        "duplicates": 0,
+        "input": 151,
         "merged": 0,
         "output": 151,
+        "removed": 0,
         "type_removed": {},
-        "add_type_removed": {},
         "types": {
           "IP-CIDR": 151
         }
@@ -440,19 +440,19 @@
       }
     },
     "cloudip-bytedance": {
-      "input": 124,
-      "output": 86,
-      "operation": "difference",
       "ignored_non_ip": [],
+      "input": 124,
+      "operation": "difference",
+      "output": 86,
       "post_filter": {
-        "input": 86,
-        "duplicates": 0,
-        "removed": 0,
+        "add_type_removed": {},
         "added": 0,
+        "duplicates": 0,
+        "input": 86,
         "merged": 0,
         "output": 86,
+        "removed": 0,
         "type_removed": {},
-        "add_type_removed": {},
         "types": {
           "IP-CIDR": 86
         }
@@ -462,19 +462,19 @@
       }
     },
     "cloudip-huawei": {
-      "input": 101,
-      "output": 48,
-      "operation": "difference",
       "ignored_non_ip": [],
+      "input": 101,
+      "operation": "difference",
+      "output": 48,
       "post_filter": {
-        "input": 48,
-        "duplicates": 0,
-        "removed": 0,
+        "add_type_removed": {},
         "added": 0,
+        "duplicates": 0,
+        "input": 48,
         "merged": 0,
         "output": 48,
+        "removed": 0,
         "type_removed": {},
-        "add_type_removed": {},
         "types": {
           "IP-CIDR": 48
         }
@@ -484,19 +484,19 @@
       }
     },
     "cloudip-tencent": {
-      "input": 379,
-      "output": 305,
-      "operation": "difference",
       "ignored_non_ip": [],
+      "input": 379,
+      "operation": "difference",
+      "output": 305,
       "post_filter": {
-        "input": 305,
-        "duplicates": 0,
-        "removed": 0,
+        "add_type_removed": {},
         "added": 0,
+        "duplicates": 0,
+        "input": 305,
         "merged": 0,
         "output": 305,
+        "removed": 0,
         "type_removed": {},
-        "add_type_removed": {},
         "types": {
           "IP-CIDR": 305
         }
@@ -506,98 +506,98 @@
       }
     },
     "connectivity-check": {
-      "input": 28,
-      "duplicates": 0,
-      "removed": 8,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 28,
       "merged": 0,
       "output": 20,
+      "removed": 8,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 11,
         "DOMAIN-SUFFIX": 9
       }
     },
     "directsupplements": {
-      "input": 101,
-      "duplicates": 0,
-      "removed": 0,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 101,
       "merged": 0,
       "output": 101,
+      "removed": 0,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN-KEYWORD": 6,
         "DOMAIN-SUFFIX": 95
       }
     },
     "discord": {
-      "input": 29,
-      "duplicates": 0,
-      "removed": 4,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 29,
       "merged": 0,
       "output": 25,
+      "removed": 4,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN-SUFFIX": 25
       }
     },
     "domainset-apple_cdn": {
-      "input": 160,
-      "duplicates": 0,
-      "removed": 1,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 160,
       "merged": 0,
       "output": 159,
+      "removed": 1,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN-SUFFIX": 159
       }
     },
     "domainset-cdn": {
-      "input": 4704,
-      "duplicates": 0,
-      "removed": 1,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 4704,
       "merged": 0,
       "output": 4703,
+      "removed": 1,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 3469,
         "DOMAIN-SUFFIX": 1234
       }
     },
     "domainset-download": {
-      "input": 1971,
-      "duplicates": 0,
-      "removed": 1,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 1971,
       "merged": 0,
       "output": 1970,
+      "removed": 1,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 1434,
         "DOMAIN-SUFFIX": 536
       }
     },
     "domestic": {
-      "input": 879,
-      "duplicates": 0,
-      "removed": 11,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 879,
       "merged": 0,
       "output": 868,
+      "removed": 11,
       "type_removed": {
         "USER-AGENT": 3
       },
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 28,
         "DOMAIN-SUFFIX": 839,
@@ -605,60 +605,60 @@
       }
     },
     "facebook": {
-      "input": 563,
-      "duplicates": 0,
-      "removed": 522,
+      "add_type_removed": {},
       "added": 2,
+      "duplicates": 0,
+      "input": 563,
       "merged": 0,
       "output": 43,
+      "removed": 522,
       "type_removed": {
         "IP-ASN": 1,
         "IP-CIDR": 23
       },
-      "add_type_removed": {},
       "types": {
         "DOMAIN-SUFFIX": 43
       }
     },
     "forcedirect": {
-      "input": 22,
-      "duplicates": 0,
-      "removed": 0,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 22,
       "merged": 0,
       "output": 22,
+      "removed": 0,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 1,
         "DOMAIN-SUFFIX": 21
       }
     },
     "github": {
-      "input": 31,
-      "duplicates": 0,
-      "removed": 6,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 31,
       "merged": 0,
       "output": 25,
+      "removed": 6,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN-SUFFIX": 25
       }
     },
     "non-ip-google": {
-      "input": 446,
-      "duplicates": 0,
-      "removed": 5,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 446,
       "merged": 0,
       "output": 441,
+      "removed": 5,
       "type_removed": {
         "IP-CIDR": 4,
         "IP-CIDR6": 1
       },
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 1,
         "DOMAIN-KEYWORD": 5,
@@ -668,17 +668,17 @@
       }
     },
     "google": {
-      "input": 441,
-      "duplicates": 0,
-      "removed": 127,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 441,
       "merged": 0,
       "output": 314,
+      "removed": 127,
       "type_removed": {
         "PROCESS-NAME": 5,
         "USER-AGENT": 3
       },
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 1,
         "DOMAIN-KEYWORD": 1,
@@ -686,31 +686,31 @@
       }
     },
     "twitter": {
-      "input": 33,
-      "duplicates": 0,
-      "removed": 9,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 33,
       "merged": 0,
       "output": 24,
+      "removed": 9,
       "type_removed": {
         "IP-CIDR": 6
       },
-      "add_type_removed": {},
       "types": {
         "DOMAIN-SUFFIX": 24
       }
     },
     "global": {
-      "input": 1279,
-      "duplicates": 0,
-      "removed": 135,
+      "add_type_removed": {},
       "added": 3,
+      "duplicates": 0,
+      "input": 1279,
       "merged": 0,
       "output": 1147,
+      "removed": 135,
       "type_removed": {
         "USER-AGENT": 1
       },
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 7,
         "DOMAIN-KEYWORD": 2,
@@ -718,61 +718,61 @@
       }
     },
     "lan": {
-      "input": 50,
-      "duplicates": 0,
-      "removed": 19,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 50,
       "merged": 0,
       "output": 31,
+      "removed": 19,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 3,
         "DOMAIN-SUFFIX": 28
       }
     },
     "microsoft": {
-      "input": 84,
-      "duplicates": 0,
-      "removed": 4,
+      "add_type_removed": {},
       "added": 7,
+      "duplicates": 0,
+      "input": 84,
       "merged": 0,
       "output": 87,
+      "removed": 4,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN-SUFFIX": 87
       }
     },
     "non-ip-facebook": {
-      "input": 563,
-      "duplicates": 0,
-      "removed": 24,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 563,
       "merged": 0,
       "output": 539,
+      "removed": 24,
       "type_removed": {
         "IP-ASN": 1,
         "IP-CIDR": 23
       },
-      "add_type_removed": {},
       "types": {
         "DOMAIN-KEYWORD": 2,
         "DOMAIN-SUFFIX": 537
       }
     },
     "non-ip-youtube": {
-      "input": 44,
-      "duplicates": 0,
-      "removed": 3,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 44,
       "merged": 0,
       "output": 41,
+      "removed": 3,
       "type_removed": {
         "IP-CIDR": 2,
         "IP-CIDR6": 1
       },
-      "add_type_removed": {},
       "types": {
         "DOMAIN-KEYWORD": 1,
         "DOMAIN-SUFFIX": 33,
@@ -780,42 +780,42 @@
       }
     },
     "proxydownload": {
-      "input": 24,
-      "duplicates": 0,
-      "removed": 0,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 24,
       "merged": 0,
       "output": 24,
+      "removed": 0,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 21,
         "DOMAIN-SUFFIX": 3
       }
     },
     "proxyforum": {
-      "input": 28,
-      "duplicates": 0,
-      "removed": 0,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 28,
       "merged": 0,
       "output": 28,
+      "removed": 0,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 1,
         "DOMAIN-SUFFIX": 27
       }
     },
     "proxyhk": {
-      "input": 54,
-      "duplicates": 0,
-      "removed": 0,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 54,
       "merged": 0,
       "output": 54,
+      "removed": 0,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 1,
         "DOMAIN-KEYWORD": 1,
@@ -823,62 +823,62 @@
       }
     },
     "proxyjp": {
-      "input": 17,
-      "duplicates": 0,
-      "removed": 0,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 17,
       "merged": 0,
       "output": 17,
+      "removed": 0,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN-SUFFIX": 17
       }
     },
     "proxymusic": {
-      "input": 42,
-      "duplicates": 0,
-      "removed": 0,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 42,
       "merged": 0,
       "output": 42,
+      "removed": 0,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 28,
         "DOMAIN-SUFFIX": 14
       }
     },
     "proxyus": {
-      "input": 69,
-      "duplicates": 0,
-      "removed": 0,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 69,
       "merged": 0,
       "output": 69,
+      "removed": 0,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN-SUFFIX": 69
       }
     },
     "reddit": {
-      "input": 8,
-      "duplicates": 0,
-      "removed": 3,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 8,
       "merged": 0,
       "output": 5,
+      "removed": 3,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN-SUFFIX": 5
       }
     },
     "reject-desktop": {
-      "input": 149498,
+      "input": 149577,
       "duplicates": 0,
-      "removed": 147521,
+      "removed": 147600,
       "added": 0,
       "merged": 0,
       "output": 1977,
@@ -890,23 +890,20 @@
       }
     },
     "reject-white": {
-      "input": 149498,
+      "input": 149577,
       "duplicates": 0,
-      "removed": 69269,
+      "removed": 69316,
       "added": 0,
       "merged": 0,
-      "output": 80229,
+      "output": 80261,
       "type_removed": {},
       "add_type_removed": {},
       "types": {
-        "DOMAIN": 1055,
-        "DOMAIN-SUFFIX": 79174
+        "DOMAIN": 1056,
+        "DOMAIN-SUFFIX": 79205
       }
     },
     "rejectip": {
-      "input": 779,
-      "output": 147,
-      "operation": "intersection",
       "ignored_non_ip": [
         "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
         "IP-ASN,1012",
@@ -925,15 +922,18 @@
         "IP-ASN,60539",
         "IP-ASN,60842"
       ],
+      "input": 779,
+      "operation": "intersection",
+      "output": 147,
       "post_filter": {
-        "input": 147,
-        "duplicates": 0,
-        "removed": 0,
+        "add_type_removed": {},
         "added": 0,
+        "duplicates": 0,
+        "input": 147,
         "merged": 0,
         "output": 147,
+        "removed": 0,
         "type_removed": {},
-        "add_type_removed": {},
         "types": {
           "IP-CIDR": 147
         }
@@ -943,17 +943,17 @@
       }
     },
     "streaming": {
-      "input": 336,
-      "duplicates": 0,
-      "removed": 109,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 336,
       "merged": 0,
       "output": 227,
+      "removed": 109,
       "type_removed": {
         "PROCESS-NAME": 14,
         "USER-AGENT": 49
       },
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 56,
         "DOMAIN-KEYWORD": 12,
@@ -961,18 +961,18 @@
       }
     },
     "youtube": {
-      "input": 44,
-      "duplicates": 0,
-      "removed": 29,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 44,
       "merged": 0,
       "output": 15,
+      "removed": 29,
       "type_removed": {
         "IP-CIDR": 2,
         "IP-CIDR6": 1,
         "USER-AGENT": 7
       },
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 2,
         "DOMAIN-SUFFIX": 13
@@ -981,8 +981,8 @@
   },
   "artifacts": [
     {
-      "subset": false,
       "rule_count": 444,
+      "subset": false,
       "path": "rules/sing-box/Google.json",
       "app": "sing-box",
       "base": "rules/sing-box/Google",
@@ -991,8 +991,8 @@
       "binary": "rules/sing-box/Google.srs"
     },
     {
-      "subset": false,
       "rule_count": 37,
+      "subset": false,
       "path": "rules/sing-box/YouTube.json",
       "app": "sing-box",
       "base": "rules/sing-box/YouTube",
@@ -1002,8 +1002,8 @@
     },
     {
       "behavior": "classical",
-      "subset": false,
       "rule_count": 762,
+      "subset": false,
       "path": "rules/mihomo/RejectSupplements.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/RejectSupplements",
@@ -1012,8 +1012,8 @@
     },
     {
       "behavior": "domain",
-      "subset": true,
       "rule_count": 745,
+      "subset": true,
       "path": "rules/mihomo/RejectSupplements.domain.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/RejectSupplements",
@@ -1023,8 +1023,8 @@
     },
     {
       "behavior": "ipcidr",
-      "subset": true,
       "rule_count": 13,
+      "subset": true,
       "path": "rules/mihomo/RejectSupplements.ipcidr.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/RejectSupplements",
@@ -1033,8 +1033,8 @@
       "binary": "rules/mihomo/RejectSupplements.ipcidr.mrs"
     },
     {
-      "subset": false,
       "rule_count": 762,
+      "subset": false,
       "path": "rules/sing-box/RejectSupplements.json",
       "app": "sing-box",
       "base": "rules/sing-box/RejectSupplements",
@@ -1044,8 +1044,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 58,
+      "subset": false,
       "path": "rules/mihomo/lite/AI.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/lite/AI",
@@ -1054,8 +1054,8 @@
       "binary": "rules/mihomo/lite/AI.mrs"
     },
     {
-      "subset": false,
       "rule_count": 58,
+      "subset": false,
       "path": "rules/sing-box/lite/AI.json",
       "app": "sing-box",
       "base": "rules/sing-box/lite/AI",
@@ -1065,8 +1065,8 @@
     },
     {
       "behavior": "classical",
-      "subset": false,
       "rule_count": 118,
+      "subset": false,
       "path": "rules/mihomo/lite/Amazon.full.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/lite/Amazon",
@@ -1075,8 +1075,8 @@
     },
     {
       "behavior": "domain",
-      "subset": true,
       "rule_count": 117,
+      "subset": true,
       "compatibility": true,
       "path": "rules/mihomo/lite/Amazon.yaml",
       "app": "mihomo",
@@ -1087,8 +1087,8 @@
       "binary": "rules/mihomo/lite/Amazon.mrs"
     },
     {
-      "subset": false,
       "rule_count": 118,
+      "subset": false,
       "path": "rules/sing-box/lite/Amazon.json",
       "app": "sing-box",
       "base": "rules/sing-box/lite/Amazon",
@@ -1098,8 +1098,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 5,
+      "subset": false,
       "path": "rules/mihomo/Bahamut.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/Bahamut",
@@ -1108,8 +1108,8 @@
       "binary": "rules/mihomo/Bahamut.mrs"
     },
     {
-      "subset": false,
       "rule_count": 5,
+      "subset": false,
       "path": "rules/sing-box/Bahamut.json",
       "app": "sing-box",
       "base": "rules/sing-box/Bahamut",
@@ -1119,8 +1119,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 6,
+      "subset": false,
       "path": "rules/mihomo/lite/Bilibili.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/lite/Bilibili",
@@ -1129,8 +1129,8 @@
       "binary": "rules/mihomo/lite/Bilibili.mrs"
     },
     {
-      "subset": false,
       "rule_count": 6,
+      "subset": false,
       "path": "rules/sing-box/lite/Bilibili.json",
       "app": "sing-box",
       "base": "rules/sing-box/lite/Bilibili",
@@ -1140,8 +1140,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 12,
+      "subset": false,
       "path": "rules/mihomo/Biliintl.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/Biliintl",
@@ -1150,8 +1150,8 @@
       "binary": "rules/mihomo/Biliintl.mrs"
     },
     {
-      "subset": false,
       "rule_count": 12,
+      "subset": false,
       "path": "rules/sing-box/Biliintl.json",
       "app": "sing-box",
       "base": "rules/sing-box/Biliintl",
@@ -1161,8 +1161,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 358,
+      "subset": false,
       "path": "rules/mihomo/lite/CDN.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/lite/CDN",
@@ -1171,8 +1171,8 @@
       "binary": "rules/mihomo/lite/CDN.mrs"
     },
     {
-      "subset": false,
       "rule_count": 358,
+      "subset": false,
       "path": "rules/sing-box/lite/CDN.json",
       "app": "sing-box",
       "base": "rules/sing-box/lite/CDN",
@@ -1182,8 +1182,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 9,
+      "subset": false,
       "path": "rules/mihomo/cf_preferred.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/cf_preferred",
@@ -1192,8 +1192,8 @@
       "binary": "rules/mihomo/cf_preferred.mrs"
     },
     {
-      "subset": false,
       "rule_count": 9,
+      "subset": false,
       "path": "rules/sing-box/cf_preferred.json",
       "app": "sing-box",
       "base": "rules/sing-box/cf_preferred",
@@ -1203,8 +1203,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 39,
+      "subset": false,
       "path": "rules/mihomo/lite/Cloudflare.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/lite/Cloudflare",
@@ -1213,8 +1213,8 @@
       "binary": "rules/mihomo/lite/Cloudflare.mrs"
     },
     {
-      "subset": false,
       "rule_count": 39,
+      "subset": false,
       "path": "rules/sing-box/lite/Cloudflare.json",
       "app": "sing-box",
       "base": "rules/sing-box/lite/Cloudflare",
@@ -1224,8 +1224,8 @@
     },
     {
       "behavior": "ipcidr",
-      "subset": false,
       "rule_count": 151,
+      "subset": false,
       "path": "rules/mihomo/CloudIP/aliyun_non_china.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/CloudIP/aliyun_non_china",
@@ -1234,8 +1234,8 @@
       "binary": "rules/mihomo/CloudIP/aliyun_non_china.mrs"
     },
     {
-      "subset": false,
       "rule_count": 151,
+      "subset": false,
       "path": "rules/sing-box/CloudIP/aliyun_non_china.json",
       "app": "sing-box",
       "base": "rules/sing-box/CloudIP/aliyun_non_china",
@@ -1245,8 +1245,8 @@
     },
     {
       "behavior": "ipcidr",
-      "subset": false,
       "rule_count": 86,
+      "subset": false,
       "path": "rules/mihomo/CloudIP/bytedance_non_china.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/CloudIP/bytedance_non_china",
@@ -1255,8 +1255,8 @@
       "binary": "rules/mihomo/CloudIP/bytedance_non_china.mrs"
     },
     {
-      "subset": false,
       "rule_count": 86,
+      "subset": false,
       "path": "rules/sing-box/CloudIP/bytedance_non_china.json",
       "app": "sing-box",
       "base": "rules/sing-box/CloudIP/bytedance_non_china",
@@ -1266,8 +1266,8 @@
     },
     {
       "behavior": "ipcidr",
-      "subset": false,
       "rule_count": 48,
+      "subset": false,
       "path": "rules/mihomo/CloudIP/huawei_non_china.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/CloudIP/huawei_non_china",
@@ -1276,8 +1276,8 @@
       "binary": "rules/mihomo/CloudIP/huawei_non_china.mrs"
     },
     {
-      "subset": false,
       "rule_count": 48,
+      "subset": false,
       "path": "rules/sing-box/CloudIP/huawei_non_china.json",
       "app": "sing-box",
       "base": "rules/sing-box/CloudIP/huawei_non_china",
@@ -1287,8 +1287,8 @@
     },
     {
       "behavior": "ipcidr",
-      "subset": false,
       "rule_count": 305,
+      "subset": false,
       "path": "rules/mihomo/CloudIP/tencent_non_china.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/CloudIP/tencent_non_china",
@@ -1297,8 +1297,8 @@
       "binary": "rules/mihomo/CloudIP/tencent_non_china.mrs"
     },
     {
-      "subset": false,
       "rule_count": 305,
+      "subset": false,
       "path": "rules/sing-box/CloudIP/tencent_non_china.json",
       "app": "sing-box",
       "base": "rules/sing-box/CloudIP/tencent_non_china",
@@ -1308,8 +1308,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 20,
+      "subset": false,
       "path": "rules/mihomo/lite/connectivity_check.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/lite/connectivity_check",
@@ -1318,8 +1318,8 @@
       "binary": "rules/mihomo/lite/connectivity_check.mrs"
     },
     {
-      "subset": false,
       "rule_count": 20,
+      "subset": false,
       "path": "rules/sing-box/lite/connectivity_check.json",
       "app": "sing-box",
       "base": "rules/sing-box/lite/connectivity_check",
@@ -1329,8 +1329,8 @@
     },
     {
       "behavior": "classical",
-      "subset": false,
       "rule_count": 101,
+      "subset": false,
       "path": "rules/mihomo/DirectSupplements.full.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/DirectSupplements",
@@ -1339,8 +1339,8 @@
     },
     {
       "behavior": "domain",
-      "subset": true,
       "rule_count": 95,
+      "subset": true,
       "compatibility": true,
       "path": "rules/mihomo/DirectSupplements.yaml",
       "app": "mihomo",
@@ -1351,8 +1351,8 @@
       "binary": "rules/mihomo/DirectSupplements.mrs"
     },
     {
-      "subset": false,
       "rule_count": 101,
+      "subset": false,
       "path": "rules/sing-box/DirectSupplements.json",
       "app": "sing-box",
       "base": "rules/sing-box/DirectSupplements",
@@ -1362,8 +1362,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 25,
+      "subset": false,
       "path": "rules/mihomo/lite/Discord.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/lite/Discord",
@@ -1372,8 +1372,8 @@
       "binary": "rules/mihomo/lite/Discord.mrs"
     },
     {
-      "subset": false,
       "rule_count": 25,
+      "subset": false,
       "path": "rules/sing-box/lite/Discord.json",
       "app": "sing-box",
       "base": "rules/sing-box/lite/Discord",
@@ -1383,8 +1383,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 159,
+      "subset": false,
       "path": "rules/mihomo/rule-set/apple_cdn.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/rule-set/apple_cdn",
@@ -1393,8 +1393,8 @@
       "binary": "rules/mihomo/rule-set/apple_cdn.mrs"
     },
     {
-      "subset": false,
       "rule_count": 159,
+      "subset": false,
       "path": "rules/sing-box/rule-set/apple_cdn.json",
       "app": "sing-box",
       "base": "rules/sing-box/rule-set/apple_cdn",
@@ -1404,8 +1404,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 4703,
+      "subset": false,
       "path": "rules/mihomo/rule-set/cdn.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/rule-set/cdn",
@@ -1414,8 +1414,8 @@
       "binary": "rules/mihomo/rule-set/cdn.mrs"
     },
     {
-      "subset": false,
       "rule_count": 4703,
+      "subset": false,
       "path": "rules/sing-box/rule-set/cdn.json",
       "app": "sing-box",
       "base": "rules/sing-box/rule-set/cdn",
@@ -1425,8 +1425,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 1970,
+      "subset": false,
       "path": "rules/mihomo/rule-set/download.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/rule-set/download",
@@ -1435,8 +1435,8 @@
       "binary": "rules/mihomo/rule-set/download.mrs"
     },
     {
-      "subset": false,
       "rule_count": 1970,
+      "subset": false,
       "path": "rules/sing-box/rule-set/download.json",
       "app": "sing-box",
       "base": "rules/sing-box/rule-set/download",
@@ -1446,8 +1446,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 868,
+      "subset": false,
       "path": "rules/mihomo/lite/Domestic.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/lite/Domestic",
@@ -1456,8 +1456,8 @@
       "binary": "rules/mihomo/lite/Domestic.mrs"
     },
     {
-      "subset": false,
       "rule_count": 868,
+      "subset": false,
       "path": "rules/sing-box/lite/Domestic.json",
       "app": "sing-box",
       "base": "rules/sing-box/lite/Domestic",
@@ -1467,8 +1467,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 43,
+      "subset": false,
       "path": "rules/mihomo/lite/Meta.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/lite/Meta",
@@ -1477,8 +1477,8 @@
       "binary": "rules/mihomo/lite/Meta.mrs"
     },
     {
-      "subset": false,
       "rule_count": 43,
+      "subset": false,
       "path": "rules/sing-box/lite/Meta.json",
       "app": "sing-box",
       "base": "rules/sing-box/lite/Meta",
@@ -1488,8 +1488,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 22,
+      "subset": false,
       "path": "rules/mihomo/ForceDirect.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/ForceDirect",
@@ -1498,8 +1498,8 @@
       "binary": "rules/mihomo/ForceDirect.mrs"
     },
     {
-      "subset": false,
       "rule_count": 22,
+      "subset": false,
       "path": "rules/sing-box/ForceDirect.json",
       "app": "sing-box",
       "base": "rules/sing-box/ForceDirect",
@@ -1509,8 +1509,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 25,
+      "subset": false,
       "path": "rules/mihomo/lite/GitHub.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/lite/GitHub",
@@ -1519,8 +1519,8 @@
       "binary": "rules/mihomo/lite/GitHub.mrs"
     },
     {
-      "subset": false,
       "rule_count": 25,
+      "subset": false,
       "path": "rules/sing-box/lite/GitHub.json",
       "app": "sing-box",
       "base": "rules/sing-box/lite/GitHub",
@@ -1530,8 +1530,8 @@
     },
     {
       "behavior": "classical",
-      "subset": false,
       "rule_count": 1147,
+      "subset": false,
       "path": "rules/mihomo/lite/Global.full.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/lite/Global",
@@ -1540,8 +1540,8 @@
     },
     {
       "behavior": "domain",
-      "subset": true,
       "rule_count": 1145,
+      "subset": true,
       "compatibility": true,
       "path": "rules/mihomo/lite/Global.yaml",
       "app": "mihomo",
@@ -1552,8 +1552,8 @@
       "binary": "rules/mihomo/lite/Global.mrs"
     },
     {
-      "subset": false,
       "rule_count": 1147,
+      "subset": false,
       "path": "rules/sing-box/lite/Global.json",
       "app": "sing-box",
       "base": "rules/sing-box/lite/Global",
@@ -1563,8 +1563,8 @@
     },
     {
       "behavior": "classical",
-      "subset": false,
       "rule_count": 314,
+      "subset": false,
       "path": "rules/mihomo/lite/Google.full.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/lite/Google",
@@ -1573,8 +1573,8 @@
     },
     {
       "behavior": "domain",
-      "subset": true,
       "rule_count": 313,
+      "subset": true,
       "compatibility": true,
       "path": "rules/mihomo/lite/Google.yaml",
       "app": "mihomo",
@@ -1585,8 +1585,8 @@
       "binary": "rules/mihomo/lite/Google.mrs"
     },
     {
-      "subset": false,
       "rule_count": 314,
+      "subset": false,
       "path": "rules/sing-box/lite/Google.json",
       "app": "sing-box",
       "base": "rules/sing-box/lite/Google",
@@ -1596,8 +1596,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 31,
+      "subset": false,
       "path": "rules/mihomo/lite/Lan.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/lite/Lan",
@@ -1606,8 +1606,8 @@
       "binary": "rules/mihomo/lite/Lan.mrs"
     },
     {
-      "subset": false,
       "rule_count": 31,
+      "subset": false,
       "path": "rules/sing-box/lite/Lan.json",
       "app": "sing-box",
       "base": "rules/sing-box/lite/Lan",
@@ -1617,8 +1617,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 87,
+      "subset": false,
       "path": "rules/mihomo/lite/Microsoft.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/lite/Microsoft",
@@ -1627,8 +1627,8 @@
       "binary": "rules/mihomo/lite/Microsoft.mrs"
     },
     {
-      "subset": false,
       "rule_count": 87,
+      "subset": false,
       "path": "rules/sing-box/lite/Microsoft.json",
       "app": "sing-box",
       "base": "rules/sing-box/lite/Microsoft",
@@ -1638,8 +1638,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 24,
+      "subset": false,
       "path": "rules/mihomo/ProxyDownload.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/ProxyDownload",
@@ -1648,8 +1648,8 @@
       "binary": "rules/mihomo/ProxyDownload.mrs"
     },
     {
-      "subset": false,
       "rule_count": 24,
+      "subset": false,
       "path": "rules/sing-box/ProxyDownload.json",
       "app": "sing-box",
       "base": "rules/sing-box/ProxyDownload",
@@ -1659,8 +1659,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 28,
+      "subset": false,
       "path": "rules/mihomo/ProxyForum.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/ProxyForum",
@@ -1669,8 +1669,8 @@
       "binary": "rules/mihomo/ProxyForum.mrs"
     },
     {
-      "subset": false,
       "rule_count": 28,
+      "subset": false,
       "path": "rules/sing-box/ProxyForum.json",
       "app": "sing-box",
       "base": "rules/sing-box/ProxyForum",
@@ -1680,8 +1680,8 @@
     },
     {
       "behavior": "classical",
-      "subset": false,
       "rule_count": 54,
+      "subset": false,
       "path": "rules/mihomo/ProxyHK.full.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/ProxyHK",
@@ -1690,8 +1690,8 @@
     },
     {
       "behavior": "domain",
-      "subset": true,
       "rule_count": 53,
+      "subset": true,
       "compatibility": true,
       "path": "rules/mihomo/ProxyHK.yaml",
       "app": "mihomo",
@@ -1702,8 +1702,8 @@
       "binary": "rules/mihomo/ProxyHK.mrs"
     },
     {
-      "subset": false,
       "rule_count": 54,
+      "subset": false,
       "path": "rules/sing-box/ProxyHK.json",
       "app": "sing-box",
       "base": "rules/sing-box/ProxyHK",
@@ -1713,8 +1713,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 17,
+      "subset": false,
       "path": "rules/mihomo/ProxyJP.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/ProxyJP",
@@ -1723,8 +1723,8 @@
       "binary": "rules/mihomo/ProxyJP.mrs"
     },
     {
-      "subset": false,
       "rule_count": 17,
+      "subset": false,
       "path": "rules/sing-box/ProxyJP.json",
       "app": "sing-box",
       "base": "rules/sing-box/ProxyJP",
@@ -1734,8 +1734,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 42,
+      "subset": false,
       "path": "rules/mihomo/ProxyMusic.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/ProxyMusic",
@@ -1744,8 +1744,8 @@
       "binary": "rules/mihomo/ProxyMusic.mrs"
     },
     {
-      "subset": false,
       "rule_count": 42,
+      "subset": false,
       "path": "rules/sing-box/ProxyMusic.json",
       "app": "sing-box",
       "base": "rules/sing-box/ProxyMusic",
@@ -1755,8 +1755,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 69,
+      "subset": false,
       "path": "rules/mihomo/ProxyUS.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/ProxyUS",
@@ -1765,8 +1765,8 @@
       "binary": "rules/mihomo/ProxyUS.mrs"
     },
     {
-      "subset": false,
       "rule_count": 69,
+      "subset": false,
       "path": "rules/sing-box/ProxyUS.json",
       "app": "sing-box",
       "base": "rules/sing-box/ProxyUS",
@@ -1776,8 +1776,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 5,
+      "subset": false,
       "path": "rules/mihomo/lite/Reddit.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/lite/Reddit",
@@ -1786,8 +1786,8 @@
       "binary": "rules/mihomo/lite/Reddit.mrs"
     },
     {
-      "subset": false,
       "rule_count": 5,
+      "subset": false,
       "path": "rules/sing-box/lite/Reddit.json",
       "app": "sing-box",
       "base": "rules/sing-box/lite/Reddit",
@@ -1797,8 +1797,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 1977,
+      "subset": false,
       "path": "rules/mihomo/RejectDesktop.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/RejectDesktop",
@@ -1807,8 +1807,8 @@
       "binary": "rules/mihomo/RejectDesktop.mrs"
     },
     {
-      "subset": false,
       "rule_count": 1977,
+      "subset": false,
       "path": "rules/sing-box/RejectDesktop.json",
       "app": "sing-box",
       "base": "rules/sing-box/RejectDesktop",
@@ -1819,7 +1819,7 @@
     {
       "behavior": "domain",
       "subset": false,
-      "rule_count": 80229,
+      "rule_count": 80261,
       "path": "rules/mihomo/lite/reject.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/lite/reject",
@@ -1829,7 +1829,7 @@
     },
     {
       "subset": false,
-      "rule_count": 80229,
+      "rule_count": 80261,
       "path": "rules/sing-box/lite/reject.json",
       "app": "sing-box",
       "base": "rules/sing-box/lite/reject",
@@ -1839,8 +1839,8 @@
     },
     {
       "behavior": "ipcidr",
-      "subset": false,
       "rule_count": 147,
+      "subset": false,
       "path": "rules/mihomo/RejectIP/sukka_reject_ip_contain_china.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/RejectIP/sukka_reject_ip_contain_china",
@@ -1849,8 +1849,8 @@
       "binary": "rules/mihomo/RejectIP/sukka_reject_ip_contain_china.mrs"
     },
     {
-      "subset": false,
       "rule_count": 147,
+      "subset": false,
       "path": "rules/sing-box/RejectIP/sukka_reject_ip_contain_china.json",
       "app": "sing-box",
       "base": "rules/sing-box/RejectIP/sukka_reject_ip_contain_china",
@@ -1860,8 +1860,8 @@
     },
     {
       "behavior": "classical",
-      "subset": false,
       "rule_count": 227,
+      "subset": false,
       "path": "rules/mihomo/lite/Streaming.full.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/lite/Streaming",
@@ -1870,8 +1870,8 @@
     },
     {
       "behavior": "domain",
-      "subset": true,
       "rule_count": 215,
+      "subset": true,
       "compatibility": true,
       "path": "rules/mihomo/lite/Streaming.yaml",
       "app": "mihomo",
@@ -1882,8 +1882,8 @@
       "binary": "rules/mihomo/lite/Streaming.mrs"
     },
     {
-      "subset": false,
       "rule_count": 227,
+      "subset": false,
       "path": "rules/sing-box/lite/Streaming.json",
       "app": "sing-box",
       "base": "rules/sing-box/lite/Streaming",
@@ -1893,8 +1893,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 24,
+      "subset": false,
       "path": "rules/mihomo/lite/Twitter.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/lite/Twitter",
@@ -1903,8 +1903,8 @@
       "binary": "rules/mihomo/lite/Twitter.mrs"
     },
     {
-      "subset": false,
       "rule_count": 24,
+      "subset": false,
       "path": "rules/sing-box/lite/Twitter.json",
       "app": "sing-box",
       "base": "rules/sing-box/lite/Twitter",
@@ -1914,8 +1914,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 15,
+      "subset": false,
       "path": "rules/mihomo/lite/YouTube.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/lite/YouTube",
@@ -1924,8 +1924,8 @@
       "binary": "rules/mihomo/lite/YouTube.mrs"
     },
     {
-      "subset": false,
       "rule_count": 15,
+      "subset": false,
       "path": "rules/sing-box/lite/YouTube.json",
       "app": "sing-box",
       "base": "rules/sing-box/lite/YouTube",
@@ -1967,8 +1967,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 26,
+      "subset": false,
       "path": "rules/mihomo/sukka/domainset/clash_fake_ip_filter.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/domainset/clash_fake_ip_filter",
@@ -1989,8 +1989,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 52,
+      "subset": false,
       "path": "rules/mihomo/sukka/domainset/game-download.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/domainset/game-download",
@@ -2000,8 +2000,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 6,
+      "subset": false,
       "path": "rules/mihomo/sukka/domainset/icloud_private_relay.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/domainset/icloud_private_relay",
@@ -2012,7 +2012,7 @@
     {
       "behavior": "domain",
       "subset": false,
-      "rule_count": 149497,
+      "rule_count": 149576,
       "path": "rules/mihomo/sukka/domainset/reject.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/domainset/reject",
@@ -2023,7 +2023,7 @@
     {
       "behavior": "domain",
       "subset": false,
-      "rule_count": 359240,
+      "rule_count": 359143,
       "path": "rules/mihomo/sukka/domainset/reject_extra.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/domainset/reject_extra",
@@ -2034,7 +2034,7 @@
     {
       "behavior": "domain",
       "subset": false,
-      "rule_count": 125938,
+      "rule_count": 125712,
       "path": "rules/mihomo/sukka/domainset/reject_phishing.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/domainset/reject_phishing",
@@ -2044,8 +2044,8 @@
     },
     {
       "behavior": "classical",
-      "subset": false,
       "rule_count": 0,
+      "subset": false,
       "path": "rules/mihomo/sukka/domainset/reject_sukka.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/domainset/reject_sukka",
@@ -2054,8 +2054,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 3525,
+      "subset": false,
       "path": "rules/mihomo/sukka/domainset/speedtest.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/domainset/speedtest",
@@ -2065,8 +2065,8 @@
     },
     {
       "behavior": "classical",
-      "subset": false,
       "rule_count": 599,
+      "subset": false,
       "path": "rules/mihomo/sukka/ip/ai.full.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/ip/ai",
@@ -2075,8 +2075,8 @@
     },
     {
       "behavior": "ipcidr",
-      "subset": true,
       "rule_count": 598,
+      "subset": true,
       "previous_behavior": "domain",
       "compatibility": true,
       "path": "rules/mihomo/sukka/ip/ai.yaml",
@@ -2089,8 +2089,8 @@
     },
     {
       "behavior": "classical",
-      "subset": false,
       "rule_count": 10,
+      "subset": false,
       "path": "rules/mihomo/sukka/ip/apple_services.full.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/ip/apple_services",
@@ -2099,8 +2099,8 @@
     },
     {
       "behavior": "ipcidr",
-      "subset": true,
       "rule_count": 10,
+      "subset": true,
       "previous_behavior": "domain",
       "compatibility": true,
       "path": "rules/mihomo/sukka/ip/apple_services.yaml",
@@ -2113,8 +2113,8 @@
     },
     {
       "behavior": "ipcidr",
-      "subset": false,
       "rule_count": 3,
+      "subset": false,
       "previous_behavior": "domain",
       "path": "rules/mihomo/sukka/ip/cdn.yaml",
       "app": "mihomo",
@@ -2125,8 +2125,8 @@
     },
     {
       "behavior": "ipcidr",
-      "subset": false,
       "rule_count": 3880,
+      "subset": false,
       "path": "rules/mihomo/sukka/ip/china_ip.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/ip/china_ip",
@@ -2136,8 +2136,8 @@
     },
     {
       "behavior": "ipcidr",
-      "subset": false,
       "rule_count": 1287,
+      "subset": false,
       "path": "rules/mihomo/sukka/ip/china_ip_ipv6.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/ip/china_ip_ipv6",
@@ -2147,8 +2147,8 @@
     },
     {
       "behavior": "classical",
-      "subset": false,
       "rule_count": 2,
+      "subset": false,
       "path": "rules/mihomo/sukka/ip/domestic.full.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/ip/domestic",
@@ -2157,8 +2157,8 @@
     },
     {
       "behavior": "ipcidr",
-      "subset": true,
       "rule_count": 2,
+      "subset": true,
       "previous_behavior": "domain",
       "compatibility": true,
       "path": "rules/mihomo/sukka/ip/domestic.yaml",
@@ -2171,8 +2171,8 @@
     },
     {
       "behavior": "classical",
-      "subset": false,
       "rule_count": 11,
+      "subset": false,
       "path": "rules/mihomo/sukka/ip/download.full.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/ip/download",
@@ -2181,8 +2181,8 @@
     },
     {
       "behavior": "ipcidr",
-      "subset": true,
       "rule_count": 11,
+      "subset": true,
       "previous_behavior": "domain",
       "compatibility": true,
       "path": "rules/mihomo/sukka/ip/download.yaml",
@@ -2195,8 +2195,8 @@
     },
     {
       "behavior": "ipcidr",
-      "subset": false,
       "rule_count": 11,
+      "subset": false,
       "previous_behavior": "domain",
       "path": "rules/mihomo/sukka/ip/lan.yaml",
       "app": "mihomo",
@@ -2207,8 +2207,8 @@
     },
     {
       "behavior": "classical",
-      "subset": false,
       "rule_count": 17,
+      "subset": false,
       "path": "rules/mihomo/sukka/ip/neteasemusic.full.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/ip/neteasemusic",
@@ -2217,8 +2217,8 @@
     },
     {
       "behavior": "ipcidr",
-      "subset": true,
       "rule_count": 17,
+      "subset": true,
       "previous_behavior": "domain",
       "compatibility": true,
       "path": "rules/mihomo/sukka/ip/neteasemusic.yaml",
@@ -2231,8 +2231,8 @@
     },
     {
       "behavior": "classical",
-      "subset": false,
       "rule_count": 778,
+      "subset": false,
       "path": "rules/mihomo/sukka/ip/reject.full.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/ip/reject",
@@ -2241,8 +2241,8 @@
     },
     {
       "behavior": "ipcidr",
-      "subset": true,
       "rule_count": 763,
+      "subset": true,
       "previous_behavior": "domain",
       "compatibility": true,
       "path": "rules/mihomo/sukka/ip/reject.yaml",
@@ -2255,8 +2255,8 @@
     },
     {
       "behavior": "classical",
-      "subset": false,
       "rule_count": 19,
+      "subset": false,
       "path": "rules/mihomo/sukka/ip/stream.full.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/ip/stream",
@@ -2265,8 +2265,8 @@
     },
     {
       "behavior": "ipcidr",
-      "subset": true,
       "rule_count": 19,
+      "subset": true,
       "previous_behavior": "domain",
       "compatibility": true,
       "path": "rules/mihomo/sukka/ip/stream.yaml",
@@ -2355,8 +2355,8 @@
     },
     {
       "behavior": "classical",
-      "subset": false,
       "rule_count": 14,
+      "subset": false,
       "path": "rules/mihomo/sukka/ip/telegram.full.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/ip/telegram",
@@ -2365,8 +2365,8 @@
     },
     {
       "behavior": "ipcidr",
-      "subset": true,
       "rule_count": 14,
+      "subset": true,
       "compatibility": true,
       "path": "rules/mihomo/sukka/ip/telegram.yaml",
       "app": "mihomo",
@@ -2378,8 +2378,8 @@
     },
     {
       "behavior": "classical",
-      "subset": false,
       "rule_count": 5,
+      "subset": false,
       "previous_behavior": "domain",
       "path": "rules/mihomo/sukka/ip/telegram_asn.yaml",
       "app": "mihomo",
@@ -2413,8 +2413,8 @@
     },
     {
       "behavior": "classical",
-      "subset": false,
       "rule_count": 59,
+      "subset": false,
       "path": "rules/mihomo/sukka/non_ip/ai.full.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/non_ip/ai",
@@ -2423,8 +2423,8 @@
     },
     {
       "behavior": "domain",
-      "subset": true,
       "rule_count": 57,
+      "subset": true,
       "compatibility": true,
       "path": "rules/mihomo/sukka/non_ip/ai.yaml",
       "app": "mihomo",
@@ -2446,8 +2446,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 9,
+      "subset": false,
       "path": "rules/mihomo/sukka/non_ip/apple_cn.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/non_ip/apple_cn",
@@ -2457,8 +2457,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 5,
+      "subset": false,
       "path": "rules/mihomo/sukka/non_ip/apple_intelligence.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/non_ip/apple_intelligence",
@@ -2468,8 +2468,8 @@
     },
     {
       "behavior": "classical",
-      "subset": false,
       "rule_count": 25,
+      "subset": false,
       "path": "rules/mihomo/sukka/non_ip/apple_services.full.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/non_ip/apple_services",
@@ -2478,8 +2478,8 @@
     },
     {
       "behavior": "domain",
-      "subset": true,
       "rule_count": 16,
+      "subset": true,
       "compatibility": true,
       "path": "rules/mihomo/sukka/non_ip/apple_services.yaml",
       "app": "mihomo",
@@ -2491,8 +2491,8 @@
     },
     {
       "behavior": "ipcidr",
-      "subset": true,
       "rule_count": 1,
+      "subset": true,
       "path": "rules/mihomo/sukka/non_ip/apple_services.ipcidr.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/non_ip/apple_services",
@@ -2502,8 +2502,8 @@
     },
     {
       "behavior": "classical",
-      "subset": false,
       "rule_count": 85,
+      "subset": false,
       "path": "rules/mihomo/sukka/non_ip/cdn.full.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/non_ip/cdn",
@@ -2512,8 +2512,8 @@
     },
     {
       "behavior": "domain",
-      "subset": true,
       "rule_count": 65,
+      "subset": true,
       "compatibility": true,
       "path": "rules/mihomo/sukka/non_ip/cdn.yaml",
       "app": "mihomo",
@@ -2536,8 +2536,8 @@
     },
     {
       "behavior": "classical",
-      "subset": false,
       "rule_count": 218,
+      "subset": false,
       "path": "rules/mihomo/sukka/non_ip/direct.full.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/non_ip/direct",
@@ -2546,8 +2546,8 @@
     },
     {
       "behavior": "domain",
-      "subset": true,
       "rule_count": 173,
+      "subset": true,
       "compatibility": true,
       "path": "rules/mihomo/sukka/non_ip/direct.yaml",
       "app": "mihomo",
@@ -2559,8 +2559,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 875,
+      "subset": false,
       "path": "rules/mihomo/sukka/non_ip/domestic.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/non_ip/domestic",
@@ -2570,8 +2570,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 46,
+      "subset": false,
       "path": "rules/mihomo/sukka/non_ip/domestic_cdn.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/non_ip/domestic_cdn",
@@ -2581,8 +2581,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 9,
+      "subset": false,
       "path": "rules/mihomo/sukka/non_ip/download.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/non_ip/download",
@@ -2592,8 +2592,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 1,
+      "subset": false,
       "path": "rules/mihomo/sukka/non_ip/gitlab.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/non_ip/gitlab",
@@ -2603,8 +2603,8 @@
     },
     {
       "behavior": "classical",
-      "subset": false,
       "rule_count": 1277,
+      "subset": false,
       "path": "rules/mihomo/sukka/non_ip/global.full.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/non_ip/global",
@@ -2613,8 +2613,8 @@
     },
     {
       "behavior": "domain",
-      "subset": true,
       "rule_count": 1268,
+      "subset": true,
       "compatibility": true,
       "path": "rules/mihomo/sukka/non_ip/global.yaml",
       "app": "mihomo",
@@ -2636,8 +2636,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 49,
+      "subset": false,
       "path": "rules/mihomo/sukka/non_ip/lan.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/non_ip/lan",
@@ -2647,8 +2647,8 @@
     },
     {
       "behavior": "classical",
-      "subset": false,
       "rule_count": 83,
+      "subset": false,
       "path": "rules/mihomo/sukka/non_ip/microsoft.full.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/non_ip/microsoft",
@@ -2657,8 +2657,8 @@
     },
     {
       "behavior": "domain",
-      "subset": true,
       "rule_count": 80,
+      "subset": true,
       "compatibility": true,
       "path": "rules/mihomo/sukka/non_ip/microsoft.yaml",
       "app": "mihomo",
@@ -2670,8 +2670,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 50,
+      "subset": false,
       "path": "rules/mihomo/sukka/non_ip/microsoft_cdn.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/non_ip/microsoft_cdn",
@@ -2681,8 +2681,8 @@
     },
     {
       "behavior": "classical",
-      "subset": false,
       "rule_count": 2,
+      "subset": false,
       "path": "rules/mihomo/sukka/non_ip/my_direct.full.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/non_ip/my_direct",
@@ -2691,8 +2691,8 @@
     },
     {
       "behavior": "domain",
-      "subset": true,
       "rule_count": 1,
+      "subset": true,
       "compatibility": true,
       "path": "rules/mihomo/sukka/non_ip/my_direct.yaml",
       "app": "mihomo",
@@ -2704,8 +2704,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 7,
+      "subset": false,
       "path": "rules/mihomo/sukka/non_ip/my_git.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/non_ip/my_git",
@@ -2715,8 +2715,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 15,
+      "subset": false,
       "path": "rules/mihomo/sukka/non_ip/my_plus.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/non_ip/my_plus",
@@ -2726,8 +2726,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 16,
+      "subset": false,
       "path": "rules/mihomo/sukka/non_ip/my_proxy.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/non_ip/my_proxy",
@@ -2737,8 +2737,8 @@
     },
     {
       "behavior": "classical",
-      "subset": false,
       "rule_count": 54,
+      "subset": false,
       "path": "rules/mihomo/sukka/non_ip/my_reject.full.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/non_ip/my_reject",
@@ -2747,8 +2747,8 @@
     },
     {
       "behavior": "domain",
-      "subset": true,
       "rule_count": 44,
+      "subset": true,
       "compatibility": true,
       "path": "rules/mihomo/sukka/non_ip/my_reject.yaml",
       "app": "mihomo",
@@ -2760,8 +2760,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 12,
+      "subset": false,
       "path": "rules/mihomo/sukka/non_ip/my_tw.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/non_ip/my_tw",
@@ -2771,8 +2771,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 6,
+      "subset": false,
       "path": "rules/mihomo/sukka/non_ip/my_us.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/non_ip/my_us",
@@ -2782,8 +2782,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 2,
+      "subset": false,
       "path": "rules/mihomo/sukka/non_ip/neteasemusic.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/non_ip/neteasemusic",
@@ -2793,8 +2793,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 30,
+      "subset": false,
       "path": "rules/mihomo/sukka/non_ip/reject-drop.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/non_ip/reject-drop",
@@ -2804,8 +2804,8 @@
     },
     {
       "behavior": "classical",
-      "subset": false,
       "rule_count": 50,
+      "subset": false,
       "path": "rules/mihomo/sukka/non_ip/reject-no-drop.full.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/non_ip/reject-no-drop",
@@ -2814,8 +2814,8 @@
     },
     {
       "behavior": "domain",
-      "subset": true,
       "rule_count": 48,
+      "subset": true,
       "compatibility": true,
       "path": "rules/mihomo/sukka/non_ip/reject-no-drop.yaml",
       "app": "mihomo",
@@ -2838,8 +2838,8 @@
     },
     {
       "behavior": "classical",
-      "subset": false,
       "rule_count": 366,
+      "subset": false,
       "path": "rules/mihomo/sukka/non_ip/reject.full.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/non_ip/reject",
@@ -2848,8 +2848,8 @@
     },
     {
       "behavior": "domain",
-      "subset": true,
       "rule_count": 172,
+      "subset": true,
       "compatibility": true,
       "path": "rules/mihomo/sukka/non_ip/reject.yaml",
       "app": "mihomo",
@@ -2861,8 +2861,8 @@
     },
     {
       "behavior": "ipcidr",
-      "subset": true,
       "rule_count": 51,
+      "subset": true,
       "path": "rules/mihomo/sukka/non_ip/reject.ipcidr.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/non_ip/reject",
@@ -2872,8 +2872,8 @@
     },
     {
       "behavior": "classical",
-      "subset": false,
       "rule_count": 12,
+      "subset": false,
       "path": "rules/mihomo/sukka/non_ip/sogouinput.full.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/non_ip/sogouinput",
@@ -2882,8 +2882,8 @@
     },
     {
       "behavior": "domain",
-      "subset": true,
       "rule_count": 9,
+      "subset": true,
       "compatibility": true,
       "path": "rules/mihomo/sukka/non_ip/sogouinput.yaml",
       "app": "mihomo",
@@ -2895,8 +2895,8 @@
     },
     {
       "behavior": "classical",
-      "subset": false,
       "rule_count": 286,
+      "subset": false,
       "path": "rules/mihomo/sukka/non_ip/stream.full.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/non_ip/stream",
@@ -2905,8 +2905,8 @@
     },
     {
       "behavior": "domain",
-      "subset": true,
       "rule_count": 258,
+      "subset": true,
       "compatibility": true,
       "path": "rules/mihomo/sukka/non_ip/stream.yaml",
       "app": "mihomo",
@@ -2918,8 +2918,8 @@
     },
     {
       "behavior": "classical",
-      "subset": false,
       "rule_count": 6,
+      "subset": false,
       "path": "rules/mihomo/sukka/non_ip/stream_biliintl.full.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/non_ip/stream_biliintl",
@@ -2928,8 +2928,8 @@
     },
     {
       "behavior": "domain",
-      "subset": true,
       "rule_count": 5,
+      "subset": true,
       "compatibility": true,
       "path": "rules/mihomo/sukka/non_ip/stream_biliintl.yaml",
       "app": "mihomo",
@@ -2941,8 +2941,8 @@
     },
     {
       "behavior": "classical",
-      "subset": false,
       "rule_count": 8,
+      "subset": false,
       "path": "rules/mihomo/sukka/non_ip/stream_eu.full.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/non_ip/stream_eu",
@@ -2951,8 +2951,8 @@
     },
     {
       "behavior": "domain",
-      "subset": true,
       "rule_count": 6,
+      "subset": true,
       "compatibility": true,
       "path": "rules/mihomo/sukka/non_ip/stream_eu.yaml",
       "app": "mihomo",
@@ -2964,8 +2964,8 @@
     },
     {
       "behavior": "classical",
-      "subset": false,
       "rule_count": 34,
+      "subset": false,
       "path": "rules/mihomo/sukka/non_ip/stream_hk.full.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/non_ip/stream_hk",
@@ -2974,8 +2974,8 @@
     },
     {
       "behavior": "domain",
-      "subset": true,
       "rule_count": 27,
+      "subset": true,
       "compatibility": true,
       "path": "rules/mihomo/sukka/non_ip/stream_hk.yaml",
       "app": "mihomo",
@@ -2987,8 +2987,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 25,
+      "subset": false,
       "path": "rules/mihomo/sukka/non_ip/stream_jp.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/non_ip/stream_jp",
@@ -2998,8 +2998,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 2,
+      "subset": false,
       "path": "rules/mihomo/sukka/non_ip/stream_kr.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/non_ip/stream_kr",
@@ -3009,8 +3009,8 @@
     },
     {
       "behavior": "classical",
-      "subset": false,
       "rule_count": 34,
+      "subset": false,
       "path": "rules/mihomo/sukka/non_ip/stream_tw.full.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/non_ip/stream_tw",
@@ -3019,8 +3019,8 @@
     },
     {
       "behavior": "domain",
-      "subset": true,
       "rule_count": 33,
+      "subset": true,
       "compatibility": true,
       "path": "rules/mihomo/sukka/non_ip/stream_tw.yaml",
       "app": "mihomo",
@@ -3032,8 +3032,8 @@
     },
     {
       "behavior": "classical",
-      "subset": false,
       "rule_count": 43,
+      "subset": false,
       "path": "rules/mihomo/sukka/non_ip/stream_us.full.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/non_ip/stream_us",
@@ -3042,8 +3042,8 @@
     },
     {
       "behavior": "domain",
-      "subset": true,
       "rule_count": 42,
+      "subset": true,
       "compatibility": true,
       "path": "rules/mihomo/sukka/non_ip/stream_us.yaml",
       "app": "mihomo",
@@ -3055,8 +3055,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 14,
+      "subset": false,
       "path": "rules/mihomo/sukka/non_ip/telegram.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/non_ip/telegram",
@@ -3120,7 +3120,7 @@
       "native": true,
       "compiled": true,
       "base": "rules/sing-box/sukka/domainset/reject",
-      "rule_count": 149713,
+      "rule_count": 149792,
       "compile_required": true,
       "binary": "rules/sing-box/sukka/domainset/reject.srs"
     },
@@ -3130,7 +3130,7 @@
       "native": true,
       "compiled": true,
       "base": "rules/sing-box/sukka/domainset/reject_extra",
-      "rule_count": 359435,
+      "rule_count": 359338,
       "compile_required": true,
       "binary": "rules/sing-box/sukka/domainset/reject_extra.srs"
     },
@@ -3140,7 +3140,7 @@
       "native": true,
       "compiled": true,
       "base": "rules/sing-box/sukka/domainset/reject_phishing",
-      "rule_count": 126133,
+      "rule_count": 125907,
       "compile_required": true,
       "binary": "rules/sing-box/sukka/domainset/reject_phishing.srs"
     },
@@ -3816,7 +3816,7 @@
     "rules/ProxyJP.list": "ae724500c3f26e33fea48f8f42f102568d675d386a15a70956fdc2b597c44a29",
     "rules/ProxyMusic.list": "e4fff38144cbef082df0c2c097dc929635f7d233c40f8d253d92ff22b09cb615",
     "rules/ProxyUS.list": "21d6768712086d004769a080656622fd4561df8faef707557c7bf91677fa29f4",
-    "https://ruleset.skk.moe/List/domainset/reject.conf": "ea278e8dc8b24f9119828b4d38a5d0250ceb41ad505c6ced77014a7b9834f765",
+    "https://ruleset.skk.moe/List/domainset/reject.conf": "f4a2f90d14eff009bb9b6266a32dc40f0dafd085a3072c2ca63fc08045b9a22c",
     "https://ruleset.skk.moe/List/non_ip/domestic.conf": "2db55c064ee39f3dbde572d995939efb75e75444a8a8318618318d52747c709d",
     "https://ruleset.skk.moe/List/ip/reject.conf": "369b8b0b8a9fd0bcb8bb7779ecb79fc57a59283732ad03be92f8d542f27da3d2",
     "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/refs/heads/master/List/non_ip/stream.conf": "0a4b1e5d25f198831865c1f4d278f94e83a495c3da361230e458ac7bfc45f18a",
@@ -3827,9 +3827,9 @@
     "upstream:mihomo/domainset/download.txt": "dde78ce4a7cfadca067025cb434a2d91ff632ed3196121039a94834449c26e3e",
     "upstream:mihomo/domainset/game-download.txt": "a3138ec83d585a3ba4614b9d1348d78c215ea96945df777a9d0485d0e6a74cf9",
     "upstream:mihomo/domainset/icloud_private_relay.txt": "39c16f98f7866a2bb1c79703b67fc843484787076cc26aab2fba67843d0cad42",
-    "upstream:mihomo/domainset/reject.txt": "adc7ff9a977cb735ecc1b259d718670b8f981731160a778e7a079ddd0cd9cc1c",
-    "upstream:mihomo/domainset/reject_extra.txt": "95f6ee902b036fa157030086eb4ff937dd76699d67324dfcef87fe6b27bd8adf",
-    "upstream:mihomo/domainset/reject_phishing.txt": "7bf5f2f87d8f2ce36afe567560e70e6fdbbdb833a32351062d8da716f42d358c",
+    "upstream:mihomo/domainset/reject.txt": "7738be004ef84d013b5edafdbff3cad12c17d55f52dbd5058e3288b704be6291",
+    "upstream:mihomo/domainset/reject_extra.txt": "0e74ce38b18c3b6a5c5061db2fa769d1c051183a68749360459a18f5bf9e03f7",
+    "upstream:mihomo/domainset/reject_phishing.txt": "bf81e40b40903d535b95008544373f20de682bfe9cfeb9997138d64eaa36cb35",
     "upstream:mihomo/domainset/reject_sukka.txt": "3ed8b018cfb4c387c4d6642bffd935a0b2c5dade3f1df49d97e1d4c3611a12ee",
     "upstream:mihomo/domainset/speedtest.txt": "cd7f0c6b443caf62a240577727c3a4bcf0235b8f62f6f292c9fd77d391df5fb9",
     "upstream:mihomo/ip/ai.txt": "4db6fdf982fa6576cf7181903fcdf6f8740c497a90b16b85f2586cdba220ec4e",
@@ -3897,9 +3897,9 @@
     "native:rules/sing-box/sukka/domainset/download.json": "d243a77d10829885ea499a7a01ff7546e0b2143ebe449b1f32068860ef51653e",
     "native:rules/sing-box/sukka/domainset/game-download.json": "9128966c2b5335d0c09361afd4fc0b5bd06800e78c601a9ead85c31d84bf8fb1",
     "native:rules/sing-box/sukka/domainset/icloud_private_relay.json": "39425034394356ef7efe363f16fdc6fbce2fa6900dfd427b3117e3fbf944a9be",
-    "native:rules/sing-box/sukka/domainset/reject.json": "51a5fc016266c13d6d80863f668b8cc6972120d521f134bddd1507caba714748",
-    "native:rules/sing-box/sukka/domainset/reject_extra.json": "034f509546f67e91eebc55bc29583127efb94dbc8f2ec6f1eef41ae25e9723b4",
-    "native:rules/sing-box/sukka/domainset/reject_phishing.json": "e5dc9a05b930049f10bddb3a771e613aa829d1d5814d3900e15616c50954e905",
+    "native:rules/sing-box/sukka/domainset/reject.json": "694385c686656306c15dd9a024e81a4b3c5f22f7715058d183d95f4e98e1105b",
+    "native:rules/sing-box/sukka/domainset/reject_extra.json": "f3e2771b9f334edaf47774c71e4d9d5cd6ebd039be9e314d9ca7d681ba6d0cc0",
+    "native:rules/sing-box/sukka/domainset/reject_phishing.json": "74633ac078b64347e8e4a64626f79c209bc75f2e9b1ff92b5ee0524520f06a8c",
     "native:rules/sing-box/sukka/domainset/speedtest.json": "5b680a1c36f4c0c061d3c4daf0b12bde3258ff1ca358e8baf1ef84879bb82b7a",
     "native:rules/sing-box/sukka/ip/ai.json": "ed6c8f07801d4a4e2423e59da0021b24bf1424ea5bc6d97b96dbcde8dc8371a8",
     "native:rules/sing-box/sukka/ip/apple_services.json": "cbfb5d1cbf4be14d051930817398274f76328bd11a34de97e18c26d9b784fa58",
@@ -3962,7 +3962,7 @@
     "native:rules/sing-box/sukka/non_ip/telegram.json": "297ea958724d70909f25fe519c1433984457508d8785fb4c22bd24b05c8dfaad"
   },
   "compilers": {
-    "sing-box": "sing-box version 1.14.7\n\nEnvironment: go1.26.11 linux/amd64\nTags: with_gvisor,with_quic,with_dhcp,with_wireguard,with_utls,with_acme,with_clash_api,with_tailscale,with_ccm,with_ocm,with_cloudflared,with_naive_outbound,with_usbip,with_openvpn,with_openconnect,badlinkname,tfogo_checklinkname0,with_purego\nRevision: 36c518d82febfc36a2ce65ab5557ab14948e9afa\nCGO: disabled",
+    "sing-box": "sing-box version 1.14.8\n\nEnvironment: go1.26.11 linux/amd64\nTags: with_gvisor,with_quic,with_dhcp,with_wireguard,with_utls,with_acme,with_clash_api,with_tailscale,with_ccm,with_ocm,with_cloudflared,with_naive_outbound,with_usbip,with_openvpn,with_openconnect,badlinkname,tfogo_checklinkname0,with_purego\nRevision: b5576563db0e9cd475f2140d40c269e99dab0085\nCGO: disabled",
     "mihomo": "Mihomo Meta v1.19.34 linux amd64 with go1.26.11 Wed Nov 11 06:48:49 UTC 2026\nUse tags: with_gvisor"
   },
   "config_sha256": "dbc914cbed907ed4eae56d7a1b607201cd75e2b4152fe339f50ecf9b46d8da6c",
@@ -4553,19 +4553,19 @@
       "job": "reddit"
     },
     "rules/mihomo/RejectDesktop": {
-      "removed": 147521,
+      "removed": 147600,
       "job": "reject-desktop"
     },
     "rules/sing-box/RejectDesktop": {
-      "removed": 147521,
+      "removed": 147600,
       "job": "reject-desktop"
     },
     "rules/mihomo/lite/reject": {
-      "removed": 69269,
+      "removed": 69316,
       "job": "reject-white"
     },
     "rules/sing-box/lite/reject": {
-      "removed": 69269,
+      "removed": 69316,
       "job": "reject-white"
     },
     "rules/mihomo/RejectIP/sukka_reject_ip_contain_china": {
@@ -4703,50 +4703,50 @@
     "rules/mihomo/sukka/domainset/reject": {
       "removed": 1,
       "filter": {
-        "input": 149498,
+        "input": 149577,
         "duplicates": 0,
         "removed": 1,
         "added": 0,
         "merged": 0,
-        "output": 149497,
+        "output": 149576,
         "type_removed": {},
         "add_type_removed": {},
         "types": {
-          "DOMAIN": 1144,
-          "DOMAIN-SUFFIX": 148353
+          "DOMAIN": 1145,
+          "DOMAIN-SUFFIX": 148431
         }
       }
     },
     "rules/mihomo/sukka/domainset/reject_extra": {
       "removed": 1,
       "filter": {
-        "input": 359241,
+        "input": 359144,
         "duplicates": 0,
         "removed": 1,
         "added": 0,
         "merged": 0,
-        "output": 359240,
+        "output": 359143,
         "type_removed": {},
         "add_type_removed": {},
         "types": {
           "DOMAIN": 14,
-          "DOMAIN-SUFFIX": 359226
+          "DOMAIN-SUFFIX": 359129
         }
       }
     },
     "rules/mihomo/sukka/domainset/reject_phishing": {
       "removed": 1,
       "filter": {
-        "input": 125939,
+        "input": 125713,
         "duplicates": 0,
         "removed": 1,
         "added": 0,
         "merged": 0,
-        "output": 125938,
+        "output": 125712,
         "type_removed": {},
         "add_type_removed": {},
         "types": {
-          "DOMAIN-SUFFIX": 125938
+          "DOMAIN-SUFFIX": 125712
         }
       }
     },
@@ -5880,22 +5880,22 @@
   ],
   "incremental": {
     "filter": {
-      "built": 57,
-      "reused": 3
+      "built": 2,
+      "reused": 58
     },
     "convert": {
-      "built": 138,
-      "reused": 15
+      "built": 5,
+      "reused": 148
     },
     "compile": {
-      "built": 212,
-      "reused": 0
+      "built": 115,
+      "reused": 97
     }
   },
   "provenance": {
-    "source_commit": "c20284c7e7ba3630b08141502a64cfa1fa55c707",
-    "upstream_commit": "fae50c97e7edf1e588feb6b3e9bf1330052267e2",
-    "github_run_id": "47585320639",
+    "source_commit": "787598cf2a79b4571056ab37e45ebbe7076c4370",
+    "upstream_commit": "d3b7e535466eea1ecd241168f9b7ab5f41698deb",
+    "github_run_id": "47720575476",
     "github_run_attempt": "1"
   },
   "complete": true,
@@ -5963,29 +5963,29 @@
     "youtube"
   ],
   "compiler_sha256": {
-    "sing-box": "9e78e52b356858f8175d60277010067b0962c85d80b07a9e641e9653153c3649",
+    "sing-box": "f2cee371635fc99156d6c86258d9edad03caa36091f62c96eef9817aa7aad48c",
     "mihomo": "0a68807c7c93963bb66d07717fe0f3ac3945b422b525f8a1e19438d278d7ae11"
   },
   "catalogs": {
     "rules/mihomo/catalog.md": {
       "rule_sets": 111,
-      "rules": 749911,
+      "rules": 749699,
       "skipped": 2,
-      "removed": 222475,
+      "removed": 222601,
       "removed_unknown": 5
     },
     "rules/sing-box/catalog.md": {
       "rule_sets": 111,
-      "rules": 750952,
+      "rules": 750740,
       "skipped": 2,
-      "removed": 222945,
+      "removed": 223071,
       "removed_unknown": 5
     },
     "rules/catalog.md": {
       "rule_sets": 53,
-      "rules": 99000,
+      "rules": 99032,
       "skipped": 0,
-      "removed": 223816,
+      "removed": 223942,
       "removed_unknown": 10
     }
   },
@@ -6002,7 +6002,7 @@
     "rules/RejectIP/sukka_reject_ip_contain_china.txt": "40fecbbafbb6ad297dc487f3f61fb4964a968b3ee77976662c91d7049e4e9c06",
     "rules/RejectIP/sukka_reject_ip_contain_china_ipv6.txt": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
     "rules/RejectSupplements.list": "b83e04d43fc5db628b0693d7e4ae4119006b301352b17c7eb9839e118a7ecfe8",
-    "rules/catalog.md": "f1b733a4220751f96c620e7e17e97b53899090689134134fbf4caf18abe30582",
+    "rules/catalog.md": "6a2d49878850c9207afbcb619b2678733a5e8c0b83149babe452acc8072b5e5b",
     "rules/lite/AI.list": "5a058ba63e623aa5241fd35d3c5930c213900157a614cb3d3b3e2f86cbed95da",
     "rules/lite/Amazon.list": "3ef2a9d8cbf76111bd2ebe57fdccecab1b37e5e8bb17880990c124aa0e8ecbe5",
     "rules/lite/CDN.list": "d1c840b51a40ea9c4089d6fd32fc645ce0c60b595aaea149b38958bb8481bcb3",
@@ -6020,7 +6020,7 @@
     "rules/lite/Twitter.list": "7117aaea546431daab5bdf376e7e3add925313cfdda6aec191a73087f448388a",
     "rules/lite/YouTube.list": "843b9a19d421441724402933fa3d68bd5e6efd9006c49c01e892751ea8f5bfcc",
     "rules/lite/connectivity_check.list": "7a8f561b95b471cd83483e6961936415b165cd7e13e0725c6ed98d49b1c98caa",
-    "rules/lite/reject.list": "f8a97c848db0e20d861558819c1abe686ae422c3d6503f7e1b1b228f96f9fd8a",
+    "rules/lite/reject.list": "ddfed43c0bc758bf0f2ef3e74a9148e5622688142662f329c417cd89d9772f5b",
     "rules/loon/Amazon.list": "daa189d6d46ebd0cc21104b12c0343c863a3f8384c8b420af2bc5926362f873e",
     "rules/loon/Cloudflare.list": "b7f20a1a2c13766388e08a3118b897f911e68935695fc189b1613c7854aa35d4",
     "rules/loon/Facebook.list": "488bc72c5e01baed07842801d7d1565ceeaf1fd843a1ce38adffe88cfd86d62f",
@@ -6075,7 +6075,7 @@
     "rules/mihomo/RejectSupplements.ipcidr.yaml": "3eaacae86cb69343bfc908ae18cecee301db67927883bad65d2c3ebb3780d131",
     "rules/mihomo/RejectSupplements.yaml": "89ca615293ca6b3cf65250dc7c6a5be3c92c28dcaab9675c4b4a4bd2d1976fd5",
     "rules/mihomo/YouTube.list": "5168cec08d2f3817f317103b1faf2108218466d315fad2ea7416ba9469f101ed",
-    "rules/mihomo/catalog.md": "15e18ed8ee542b1ad9c0c31dee0fab5ff5d3516e34e085d2af4b37b1294cbfe5",
+    "rules/mihomo/catalog.md": "e2eb360db137ead70ba06341243d3c3b1bead676d9a054457c688aa39620df11",
     "rules/mihomo/cf_preferred.mrs": "d31c72bfd93da913ffb43755d27d8ac6066b07f3d9402cdcea7192c115acb213",
     "rules/mihomo/cf_preferred.yaml": "350df7d7e383b2038790820bb594780f006bd1db7c85c1db273b2f6f11cad260",
     "rules/mihomo/lite/AI.mrs": "acddbd3768127a67c1e021709e5bdcf93908f24ad11bc1e814c0e925bcca0bcc",
@@ -6118,8 +6118,8 @@
     "rules/mihomo/lite/YouTube.yaml": "7dce33cbf5d0244cfa7aa5df0d94ac2586dff56711cfe783bebb20be57e543bb",
     "rules/mihomo/lite/connectivity_check.mrs": "10f0c049e434c6117a9a201f7b0acf4cd72c521e31f08ded83956c05cc6e8063",
     "rules/mihomo/lite/connectivity_check.yaml": "5d4c786042e09ff123712913bb3c9ca7c9a746913ab0fcc601f93d4ee9514d1f",
-    "rules/mihomo/lite/reject.mrs": "f36ed2fe2eafa6497d44f3f070a8c73cd59275ebdf1c83d29f6aae0a2c3f2d3e",
-    "rules/mihomo/lite/reject.yaml": "bb78c0c5242122e12f0fad3bba470200044047beb0f63e72fe58f012a3ad5196",
+    "rules/mihomo/lite/reject.mrs": "b4c3194180bdf76cc98a05ff7bd7131255b64a67db7d62161e57902b447c40dc",
+    "rules/mihomo/lite/reject.yaml": "cb56889b851aa571e46d397b77eb1e4ddf322eb033e4f852d41f9d2ddbde4772",
     "rules/mihomo/original/Amazon.list": "7a025b3f8a88dfe9fe5157398c637edf2372f24c28d72871845b0651419847ff",
     "rules/mihomo/original/Cloudflare.list": "167324d60eabc110e16496a7b12f077ec0e66f7b00524a919af10d6065086db6",
     "rules/mihomo/original/Facebook.list": "747563c96825bbd5f868be955543b0ca1979064e7b094f8aab08aafbce577c36",
@@ -6149,15 +6149,15 @@
     "rules/mihomo/sukka/domainset/icloud_private_relay.mrs": "a422f9b726bca3d7294d0291a4f0d91dc1b7bdede6fe23bb1ddfdbdd575e25a9",
     "rules/mihomo/sukka/domainset/icloud_private_relay.txt": "39c16f98f7866a2bb1c79703b67fc843484787076cc26aab2fba67843d0cad42",
     "rules/mihomo/sukka/domainset/icloud_private_relay.yaml": "543eff4c5da49beed4264aa6f3abb56506e5f96117d7a4dadc1f5b6e5826b843",
-    "rules/mihomo/sukka/domainset/reject.mrs": "3aa8818b0cfba5443f2084eb98a65ae1aae17bfc3a8d171828e19ef0ff539168",
-    "rules/mihomo/sukka/domainset/reject.txt": "adc7ff9a977cb735ecc1b259d718670b8f981731160a778e7a079ddd0cd9cc1c",
-    "rules/mihomo/sukka/domainset/reject.yaml": "f19c2d7b30a2a9754783393cd3ccc6f1466c35bab51438eb8857c36097cddce1",
-    "rules/mihomo/sukka/domainset/reject_extra.mrs": "8724d7aadb39dcac815883ff16cd980e39337dbe0d8a80d488332b844552ab08",
-    "rules/mihomo/sukka/domainset/reject_extra.txt": "95f6ee902b036fa157030086eb4ff937dd76699d67324dfcef87fe6b27bd8adf",
-    "rules/mihomo/sukka/domainset/reject_extra.yaml": "85bbfacec2aa6deee6800f29bdb9aad11745ab7d0bbe19d9e33c197ba95dc055",
-    "rules/mihomo/sukka/domainset/reject_phishing.mrs": "145aeca8aaf79c0f3dba37b117dd43bb8ddca28303748dfd3dc67f7921af6ae2",
-    "rules/mihomo/sukka/domainset/reject_phishing.txt": "7bf5f2f87d8f2ce36afe567560e70e6fdbbdb833a32351062d8da716f42d358c",
-    "rules/mihomo/sukka/domainset/reject_phishing.yaml": "e52fc2c797c9c8312d27175ef923f1b2c6c9425cf86f19c23480f74b58a7bc86",
+    "rules/mihomo/sukka/domainset/reject.mrs": "9974be400409548718e6c153864ed4243be98718d8961aee26dabecac23f977e",
+    "rules/mihomo/sukka/domainset/reject.txt": "7738be004ef84d013b5edafdbff3cad12c17d55f52dbd5058e3288b704be6291",
+    "rules/mihomo/sukka/domainset/reject.yaml": "eeb6545948572b686e142c4ee262af3ca983fee637a3a4dd23f12b485672dcce",
+    "rules/mihomo/sukka/domainset/reject_extra.mrs": "7b2e35c32ed5adf5b67d8dfa204ea786d14bc7ef829716d88e27ed45a12e4031",
+    "rules/mihomo/sukka/domainset/reject_extra.txt": "0e74ce38b18c3b6a5c5061db2fa769d1c051183a68749360459a18f5bf9e03f7",
+    "rules/mihomo/sukka/domainset/reject_extra.yaml": "b1c6212418eb16b14e3b2ebc597d240f262c2de51fc1709506754918c89c7c1e",
+    "rules/mihomo/sukka/domainset/reject_phishing.mrs": "998102b62f7a46cddccb4985331b555b9d9868927712c865565cd580cc723d24",
+    "rules/mihomo/sukka/domainset/reject_phishing.txt": "bf81e40b40903d535b95008544373f20de682bfe9cfeb9997138d64eaa36cb35",
+    "rules/mihomo/sukka/domainset/reject_phishing.yaml": "8c951dd903208351726bce6410449a3ed776f920198cf9929661651a8761b450",
     "rules/mihomo/sukka/domainset/reject_sukka.txt": "3ed8b018cfb4c387c4d6642bffd935a0b2c5dade3f1df49d97e1d4c3611a12ee",
     "rules/mihomo/sukka/domainset/reject_sukka.yaml": "0b2efabe5f713ed12bd02e9d9b6bee10d365dfd03845745f5ce7805ba44afae4",
     "rules/mihomo/sukka/domainset/speedtest.mrs": "7fc728a2106d5407cdd5c052657b953aca9d7910103db079b79ede3be99b7878",
@@ -6407,7 +6407,7 @@
     "rules/sing-box/RejectSupplements.srs": "19b18980ffc708d72eda7822f746bef59b353244fd369da9ed0857f16c67c07f",
     "rules/sing-box/YouTube.json": "5feff25b2d478e4a98bc3892c7ef7dd8ef0363d876a157b1a7fabb4a1da84f4c",
     "rules/sing-box/YouTube.srs": "615718914b4cce051498e039bc3045ed4f225c328673aed51d40c95eaec6b87f",
-    "rules/sing-box/catalog.md": "75c346044e585cd09a5b53a828f018a82d202afe69502bddf4edf341413969f8",
+    "rules/sing-box/catalog.md": "39c919d5161bfb2e918589a810227ef5f1e14b6fcadf3b94a774d671a7e2ce11",
     "rules/sing-box/cf_preferred.json": "b7c17840091c07e36f02231e029643d4c0dd25f9014d2e2ed01a1ceb5e48a60c",
     "rules/sing-box/cf_preferred.srs": "970d1eea764b400ebdc713b7314ec1cdb116b03de22d7016e97669cb6f8fb6a2",
     "rules/sing-box/lite/AI.json": "8847ed98b622c8d2fa1104d297f2451f9887685653e1a4a855cee19105e1c4b0",
@@ -6446,8 +6446,8 @@
     "rules/sing-box/lite/YouTube.srs": "55db20391ded4a77bc85aaac50cfbd6be4bae1d85ad8769754a00c9054cb3e69",
     "rules/sing-box/lite/connectivity_check.json": "8aa25678ea72529bc32a5ad920bc73c9a0eb14051a426c47a084cdd9d30ec2ac",
     "rules/sing-box/lite/connectivity_check.srs": "e8685a09ec517be07255ef884fa9b16bb516cb6bc25b8b1f02cb03066c0aa7f8",
-    "rules/sing-box/lite/reject.json": "852c834128a70cd706c735605754dabd1f65cc9ea53c295514213fba4d0880cb",
-    "rules/sing-box/lite/reject.srs": "cf3a4364edc5da3f385a349094148c6e0da7f42e7d77732d592bddb94262dd6a",
+    "rules/sing-box/lite/reject.json": "b03366c5cab2a517e62ee80100917f4c7c599f319ffdc2c6bf2ff80200836afc",
+    "rules/sing-box/lite/reject.srs": "fa6053e6858b6955011a557627936a98a5d13bf4aaf2037ffec891625d1db899",
     "rules/sing-box/manual/test.json": "cf400a99e9dd8e5e1d2e32e20cf6fa617b868f972159cb32e3a057493d2563c1",
     "rules/sing-box/manual/test.srs": "d86d08614589c62288483baec99a67aad31843009a331388a6252de98c58f6c7",
     "rules/sing-box/rule-set/apple_cdn.json": "8ea243e5fbee9f50351fd76852154ef880241a9d11f3082ffde36307b6444b31",
@@ -6466,12 +6466,12 @@
     "rules/sing-box/sukka/domainset/game-download.srs": "4e65022fc6ea32625ad69d21423feeab24419863109ecdd52d720b6773d97bec",
     "rules/sing-box/sukka/domainset/icloud_private_relay.json": "ec98b1b8191da32216610cc450b6eb7fcec8a0586383e006543bb201ba17e8dc",
     "rules/sing-box/sukka/domainset/icloud_private_relay.srs": "1639a146401c27dad0e1014c9d53e8eb1280f04fbb08c479edd0d7e2fe86026b",
-    "rules/sing-box/sukka/domainset/reject.json": "3e1f39b1dc2266537a257d827ac82463dce73b083de8e64378e89282cb42a12b",
-    "rules/sing-box/sukka/domainset/reject.srs": "7966879dbc8c281e90c72105df40f6200dddc21d63e700878c14e073a4a804ab",
-    "rules/sing-box/sukka/domainset/reject_extra.json": "a9380b9bde00fb1be575d8e3afd45f96691a2b2c47bcf140c6e545398fa5d498",
-    "rules/sing-box/sukka/domainset/reject_extra.srs": "628facf487b6cab9ac28dacb385315246e79415c1dc3e6a99e374ab8dc37eb1e",
-    "rules/sing-box/sukka/domainset/reject_phishing.json": "b1a6c933779092ee91013a932e6327db623cb41d17b11ce891a0a3d6f53b2f45",
-    "rules/sing-box/sukka/domainset/reject_phishing.srs": "240dff5c604f93566eef9b315dee93e2874c109fe620692818bd8efa184599bc",
+    "rules/sing-box/sukka/domainset/reject.json": "84b49b7d2a04fa58f2549c9ce375ae8a797d4a65c3cb8b52c25fcfd093c8f0f0",
+    "rules/sing-box/sukka/domainset/reject.srs": "217e406c0811d0d51e589e2e0354922f1461f71ddc25d7914d9cbcf409ef4ddd",
+    "rules/sing-box/sukka/domainset/reject_extra.json": "7c02058afb0728b89733812a06ed87b33e0799badba74868a32cb4190ab87c16",
+    "rules/sing-box/sukka/domainset/reject_extra.srs": "e207cac5be896996877180627f008dfbd9b9d7e9a1bea2d9c1291043329b4a85",
+    "rules/sing-box/sukka/domainset/reject_phishing.json": "c3548c8b02cc5619d936e9577223c24bd7d9528d1f9608e88042dd1f3bbc435d",
+    "rules/sing-box/sukka/domainset/reject_phishing.srs": "3e1ed11af07e34e9461f5c4e51f958f7c577d2ecb5dd783e06a89078a2b0c861",
     "rules/sing-box/sukka/domainset/speedtest.json": "c19082cf19bf19f88acf031c7606078fe726b8b9cce13572d95da7b5dd09146d",
     "rules/sing-box/sukka/domainset/speedtest.srs": "889f3a540954eb48cec94b71749a1f92b3825918e7f526fddad3c0687de0b082",
     "rules/sing-box/sukka/ip/ai.json": "b617510748a645e5a54da29e7923b1947a9d5b097a9b06c1331b895017651501",
@@ -6603,7 +6603,7 @@
     "rules/surge/original/Google.list": "4b08fd3ef47e2668d2a4bb79777773e2408394fdda60ac36014e1a4d3456ba6f",
     "rules/surge/original/YouTube.list": "42274e143447066e26e1ebbf21ae03ce6efb40827f41e2775a84fb16d390713d"
   },
-  "elapsed_seconds": 25.638,
+  "elapsed_seconds": 20.102,
   "publication": {
     "retained_date_only": {
       "rules/mihomo/sukka/ip/china_ip.txt": {

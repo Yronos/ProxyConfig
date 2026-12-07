@@ -1,6 +1,6 @@
 # mihomo Routing Rule Sets
 
-共 111 个规则集，749,911 条规则，主动剔除 ≥ 222,475 条，转换跳过 2 条。
+共 111 个规则集，749,699 条规则，主动剔除 ≥ 222,601 条，转换跳过 2 条。
 
 统计仅包含本轮构建产物；不同规则集之间未全局去重。
 
@@ -26,7 +26,7 @@ RULES 按完整 YAML 的 payload 条目计数；YAML/MRS 以及 domain/ipcidr �
 | [ProxyJP](ProxyJP.yaml) | 任务 proxyjp；domain | 17 | 0 | 0 | [YAML domain](ProxyJP.yaml) / [MRS domain](ProxyJP.mrs) |
 | [ProxyMusic](ProxyMusic.yaml) | 任务 proxymusic；domain | 42 | 0 | 0 | [YAML domain](ProxyMusic.yaml) / [MRS domain](ProxyMusic.mrs) |
 | [ProxyUS](ProxyUS.yaml) | 任务 proxyus；domain | 69 | 0 | 0 | [YAML domain](ProxyUS.yaml) / [MRS domain](ProxyUS.mrs) |
-| [RejectDesktop](RejectDesktop.yaml) | 任务 reject-desktop；domain | 1,977 | 147,521 | 0 | [YAML domain](RejectDesktop.yaml) / [MRS domain](RejectDesktop.mrs) |
+| [RejectDesktop](RejectDesktop.yaml) | 任务 reject-desktop；domain | 1,977 | 147,600 | 0 | [YAML domain](RejectDesktop.yaml) / [MRS domain](RejectDesktop.mrs) |
 | [RejectIP/sukka_reject_ip_contain_china](RejectIP/sukka_reject_ip_contain_china.yaml) | 任务 rejectip；ipcidr | 147 | — | 0 | [YAML ipcidr](RejectIP/sukka_reject_ip_contain_china.yaml) / [MRS ipcidr](RejectIP/sukka_reject_ip_contain_china.mrs) |
 | [RejectSupplements](RejectSupplements.yaml) | 任务 adavenue；classical；含子集，规则数按完整 YAML | 762 | 235 | 0 | [YAML classical 完整](RejectSupplements.yaml) / [YAML domain 子集 745](RejectSupplements.domain.yaml) / [MRS domain 子集 745](RejectSupplements.domain.mrs) / [YAML ipcidr 子集 13](RejectSupplements.ipcidr.yaml) / [MRS ipcidr 子集 13](RejectSupplements.ipcidr.mrs) |
 | [cf_preferred](cf_preferred.yaml) | 任务 cf-preferred；domain | 9 | 0 | 0 | [YAML domain](cf_preferred.yaml) / [MRS domain](cf_preferred.mrs) |
@@ -48,7 +48,7 @@ RULES 按完整 YAML 的 payload 条目计数；YAML/MRS 以及 domain/ipcidr �
 | [lite/Twitter](lite/Twitter.yaml) | 任务 twitter；domain | 24 | 9 | 0 | [YAML domain](lite/Twitter.yaml) / [MRS domain](lite/Twitter.mrs) |
 | [lite/YouTube](lite/YouTube.yaml) | 任务 youtube；domain | 15 | 29 | 0 | [YAML domain](lite/YouTube.yaml) / [MRS domain](lite/YouTube.mrs) |
 | [lite/connectivity_check](lite/connectivity_check.yaml) | 任务 connectivity-check；domain | 20 | 8 | 0 | [YAML domain](lite/connectivity_check.yaml) / [MRS domain](lite/connectivity_check.mrs) |
-| [lite/reject](lite/reject.yaml) | 任务 reject-white；domain | 80,229 | 69,269 | 0 | [YAML domain](lite/reject.yaml) / [MRS domain](lite/reject.mrs) |
+| [lite/reject](lite/reject.yaml) | 任务 reject-white；domain | 80,261 | 69,316 | 0 | [YAML domain](lite/reject.yaml) / [MRS domain](lite/reject.mrs) |
 | [rule-set/apple_cdn](rule-set/apple_cdn.yaml) | 任务 domainset-apple_cdn；domain | 159 | 1 | 0 | [YAML domain](rule-set/apple_cdn.yaml) / [MRS domain](rule-set/apple_cdn.mrs) |
 | [rule-set/cdn](rule-set/cdn.yaml) | 任务 domainset-cdn；domain | 4,703 | 1 | 0 | [YAML domain](rule-set/cdn.yaml) / [MRS domain](rule-set/cdn.mrs) |
 | [rule-set/download](rule-set/download.yaml) | 任务 domainset-download；domain | 1,970 | 1 | 0 | [YAML domain](rule-set/download.yaml) / [MRS domain](rule-set/download.mrs) |
@@ -58,9 +58,9 @@ RULES 按完整 YAML 的 payload 条目计数；YAML/MRS 以及 domain/ipcidr �
 | [sukka/domainset/download](sukka/domainset/download.yaml) | Sukka 上游转换；domain | 1,970 | 1 | 0 | [YAML domain](sukka/domainset/download.yaml) / [MRS domain](sukka/domainset/download.mrs) / [原始 TXT](sukka/domainset/download.txt) |
 | [sukka/domainset/game-download](sukka/domainset/game-download.yaml) | Sukka 上游转换；domain | 52 | 1 | 0 | [YAML domain](sukka/domainset/game-download.yaml) / [MRS domain](sukka/domainset/game-download.mrs) / [原始 TXT](sukka/domainset/game-download.txt) |
 | [sukka/domainset/icloud_private_relay](sukka/domainset/icloud_private_relay.yaml) | Sukka 上游转换；domain | 6 | 1 | 0 | [YAML domain](sukka/domainset/icloud_private_relay.yaml) / [MRS domain](sukka/domainset/icloud_private_relay.mrs) / [原始 TXT](sukka/domainset/icloud_private_relay.txt) |
-| [sukka/domainset/reject](sukka/domainset/reject.yaml) | Sukka 上游转换；domain | 149,497 | 1 | 0 | [YAML domain](sukka/domainset/reject.yaml) / [MRS domain](sukka/domainset/reject.mrs) / [原始 TXT](sukka/domainset/reject.txt) |
-| [sukka/domainset/reject_extra](sukka/domainset/reject_extra.yaml) | Sukka 上游转换；domain | 359,240 | 1 | 0 | [YAML domain](sukka/domainset/reject_extra.yaml) / [MRS domain](sukka/domainset/reject_extra.mrs) / [原始 TXT](sukka/domainset/reject_extra.txt) |
-| [sukka/domainset/reject_phishing](sukka/domainset/reject_phishing.yaml) | Sukka 上游转换；domain | 125,938 | 1 | 0 | [YAML domain](sukka/domainset/reject_phishing.yaml) / [MRS domain](sukka/domainset/reject_phishing.mrs) / [原始 TXT](sukka/domainset/reject_phishing.txt) |
+| [sukka/domainset/reject](sukka/domainset/reject.yaml) | Sukka 上游转换；domain | 149,576 | 1 | 0 | [YAML domain](sukka/domainset/reject.yaml) / [MRS domain](sukka/domainset/reject.mrs) / [原始 TXT](sukka/domainset/reject.txt) |
+| [sukka/domainset/reject_extra](sukka/domainset/reject_extra.yaml) | Sukka 上游转换；domain | 359,143 | 1 | 0 | [YAML domain](sukka/domainset/reject_extra.yaml) / [MRS domain](sukka/domainset/reject_extra.mrs) / [原始 TXT](sukka/domainset/reject_extra.txt) |
+| [sukka/domainset/reject_phishing](sukka/domainset/reject_phishing.yaml) | Sukka 上游转换；domain | 125,712 | 1 | 0 | [YAML domain](sukka/domainset/reject_phishing.yaml) / [MRS domain](sukka/domainset/reject_phishing.mrs) / [原始 TXT](sukka/domainset/reject_phishing.txt) |
 | [sukka/domainset/reject_sukka](sukka/domainset/reject_sukka.yaml) | Sukka 上游转换；classical | 0 | 0 | 0 | [YAML classical](sukka/domainset/reject_sukka.yaml) / [原始 TXT](sukka/domainset/reject_sukka.txt) |
 | [sukka/domainset/speedtest](sukka/domainset/speedtest.yaml) | Sukka 上游转换；domain | 3,525 | 6 | 0 | [YAML domain](sukka/domainset/speedtest.yaml) / [MRS domain](sukka/domainset/speedtest.mrs) / [原始 TXT](sukka/domainset/speedtest.txt) |
 | [sukka/ip/ai](sukka/ip/ai.full.yaml) | Sukka 上游转换；classical；含子集，规则数按完整 YAML | 599 | 1 | 0 | [YAML classical 完整](sukka/ip/ai.full.yaml) / [YAML ipcidr 子集 598](sukka/ip/ai.yaml) / [MRS ipcidr 子集 598](sukka/ip/ai.mrs) / [原始 TXT](sukka/ip/ai.txt) |
