@@ -1,14 +1,14 @@
 {
   "generated_for": "Anywhere Routing Rule Set",
-  "total_rule_sets": 24,
-  "total_rules": 8585,
+  "total_rule_sets": 26,
+  "total_rules": 8704,
   "total_skipped": 15,
   "total_removed": 8,
   "removed_unknown": 0,
   "rule_sets": [
     {
       "name": "AI",
-      "description": "常见 AI 服务",
+      "description": "Common International AI Domain Names",
       "rules": 59,
       "skipped": 1,
       "removed": 1,
@@ -88,7 +88,7 @@
     },
     {
       "name": "Global",
-      "description": "常见国际服务",
+      "description": "Common International Domain Names",
       "rules": 1277,
       "skipped": 1,
       "removed": 1,
@@ -109,7 +109,7 @@
     },
     {
       "name": "ForceDirect",
-      "description": "ForceDirect rules",
+      "description": "ForceDirect Rules",
       "rules": 18,
       "skipped": 0,
       "removed": 0,
@@ -128,7 +128,7 @@
     },
     {
       "name": "DirectSupplements",
-      "description": "DirectSupplements rules",
+      "description": "DirectSupplements Rules",
       "rules": 57,
       "skipped": 0,
       "removed": 0,
@@ -147,7 +147,7 @@
     },
     {
       "name": "ProxyForum",
-      "description": "ProxyForum rules",
+      "description": "ProxyForum Rules",
       "rules": 16,
       "skipped": 0,
       "removed": 0,
@@ -166,7 +166,7 @@
     },
     {
       "name": "ProxyHK",
-      "description": "ProxyHK rules",
+      "description": "ProxyHK Rules",
       "rules": 31,
       "skipped": 0,
       "removed": 0,
@@ -185,7 +185,7 @@
     },
     {
       "name": "ProxyJP",
-      "description": "ProxyJP rules",
+      "description": "ProxyJP Rules",
       "rules": 9,
       "skipped": 0,
       "removed": 0,
@@ -204,7 +204,7 @@
     },
     {
       "name": "ProxyUS",
-      "description": "ProxyUS rules",
+      "description": "ProxyUS Rules",
       "rules": 32,
       "skipped": 0,
       "removed": 0,
@@ -223,7 +223,7 @@
     },
     {
       "name": "Bilibili_lite",
-      "description": "lite Bilibili rules",
+      "description": "Lite Bilibili Rules",
       "rules": 6,
       "skipped": 0,
       "removed": 0,
@@ -242,7 +242,7 @@
     },
     {
       "name": "CDN_lite",
-      "description": "lite CDN rules",
+      "description": "Lite CDN Rules",
       "rules": 358,
       "skipped": 0,
       "removed": 0,
@@ -261,7 +261,7 @@
     },
     {
       "name": "GitHub",
-      "description": "lite GitHub rules",
+      "description": "Lite GitHub Rules",
       "rules": 25,
       "skipped": 0,
       "removed": 0,
@@ -279,8 +279,27 @@
       ]
     },
     {
+      "name": "Microsoft",
+      "description": "Lite Microsoft Rules",
+      "rules": 87,
+      "skipped": 0,
+      "removed": 0,
+      "filter": {
+        "markers_removed": 0,
+        "duplicates": 0,
+        "excluded_values_removed": 0
+      },
+      "files": [
+        "Microsoft.arrs"
+      ],
+      "unsupported_types": {},
+      "sources": [
+        "lite/Microsoft.list"
+      ]
+    },
+    {
       "name": "Bahamut",
-      "description": "Bahamut rules",
+      "description": "Bahamut Rules",
       "rules": 5,
       "skipped": 0,
       "removed": 0,
@@ -299,7 +318,7 @@
     },
     {
       "name": "Discord",
-      "description": "lite Discord rules",
+      "description": "Lite Discord Rules",
       "rules": 25,
       "skipped": 0,
       "removed": 0,
@@ -318,7 +337,7 @@
     },
     {
       "name": "Meta",
-      "description": "lite Meta rules",
+      "description": "Lite Meta Rules",
       "rules": 43,
       "skipped": 0,
       "removed": 0,
@@ -337,7 +356,7 @@
     },
     {
       "name": "Cloudflare",
-      "description": "lite Cloudflare rules",
+      "description": "Lite Cloudflare Rules",
       "rules": 39,
       "skipped": 0,
       "removed": 0,
@@ -356,7 +375,7 @@
     },
     {
       "name": "Amazon",
-      "description": "lite Amazon rules",
+      "description": "Lite Amazon Rules",
       "rules": 118,
       "skipped": 1,
       "removed": 0,
@@ -377,7 +396,7 @@
     },
     {
       "name": "Reddit",
-      "description": "lite Reddit rules",
+      "description": "Lite Reddit Rules",
       "rules": 5,
       "skipped": 0,
       "removed": 0,
@@ -396,7 +415,7 @@
     },
     {
       "name": "Streaming",
-      "description": "lite Streaming rules",
+      "description": "Lite Streaming Rules",
       "rules": 227,
       "skipped": 0,
       "removed": 0,
@@ -415,7 +434,7 @@
     },
     {
       "name": "WeChat",
-      "description": "lite WeChat rules",
+      "description": "Lite WeChat Rules",
       "rules": 9,
       "skipped": 0,
       "removed": 0,
@@ -433,8 +452,28 @@
       ]
     },
     {
+      "name": "Game",
+      "description": "Steam And Epic Games Domain Names",
+      "rules": 32,
+      "skipped": 0,
+      "removed": 0,
+      "filter": {
+        "markers_removed": 0,
+        "duplicates": 0,
+        "excluded_values_removed": 0
+      },
+      "files": [
+        "Game.arrs"
+      ],
+      "unsupported_types": {},
+      "sources": [
+        "https://raw.githubusercontent.com/Centralmatrix3/Matrix-io/refs/heads/master/Ruleset/Surge/Steam.list",
+        "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/refs/heads/main/Rules/Surge/Epic/Epic.list"
+      ]
+    },
+    {
       "name": "Domestic",
-      "description": "中国大陆常见域名",
+      "description": "Common Domestic Domain Names",
       "rules": 874,
       "skipped": 4,
       "removed": 1,
@@ -456,7 +495,7 @@
     },
     {
       "name": "IP_Domestic",
-      "description": "中国大陆 IPv4 / IPv6 地址",
+      "description": "Common Domestic IPv4 / IPv6 Address",
       "rules": 5167,
       "skipped": 0,
       "removed": 2,
