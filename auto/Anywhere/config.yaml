@@ -67,6 +67,46 @@ rulesets:
       - type: remote
         url: https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/refs/heads/master/List/non_ip/global.conf
 
+  - name: PCDN_REJECT_NO_DROP
+    description: This file This file contains rules for domain should be used with REJECT-NO-DROP policy.
+    icons:
+      light: icons/function/Advertising.png
+      dark:
+    routing: 2
+    sources:
+      - type: remote
+        url: https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/refs/heads/master/List/non_ip/reject-no-drop.conf
+
+  - name: HTTPDNS_REJECT
+    description: The ruleset supports AD blocking, tracking protection, privacy protection, anti-phishing, anti-mining. The file contains wildcard domains from data source mentioned in /domainset/reject file.
+    icons:
+      light: icons/function/AdBlack.png
+      dark:
+    routing: 2
+    sources:
+      - type: remote
+        url: https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/refs/heads/master/List/non_ip/reject.conf
+
+  - name: REJECT-DROP
+    description: This file This file contains rules for domain should be used with REJECT-DROP policy.
+    icons:
+      light: icons/function/AdBlack.png
+      dark:
+    routing: 2
+    sources:
+      - type: remote
+        url: https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/refs/heads/master/List/non_ip/reject-drop.conf
+
+  - name: Reject
+    description: Lite Reject Rules
+    icons:
+      light: icons/function/AdBlack.png
+      dark:
+    routing: 2
+    sources:
+      - type: local
+        path: lite/reject.list
+
   - name: ForceDirect
     description: ForceDirect Rules
     icons:
@@ -238,7 +278,6 @@ rulesets:
     icons:
       light: icons/apps/Steam.png
       dark:
-    routing: 1
     sources:
       - type: remote
         url: https://raw.githubusercontent.com/Centralmatrix3/Matrix-io/refs/heads/master/Ruleset/Surge/Steam.list
