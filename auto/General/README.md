@@ -11,6 +11,7 @@
 | 查看输入、配置与精确预期输出 | [可运行示例](examples/README.md) |
 | 理解目录职责、完整执行顺序、缓存及无变化发布 | [目录与流程](docs/ARCHITECTURE.md) |
 | 查看规则数量、主动剔除、转换跳过与下载目录 | [统计目录](docs/CATALOGS.md) |
+| 配置 Anywhere 规则来源、本地图标并构建 ARRS | [Anywhere 使用说明](../Anywhere/README.md) |
 | 在 Python 中调用公共方法 | [API](docs/API.md) |
 | GitHub 发布、订阅兼容、main/rm 维护、仓库清理和历史恢复 | [运行维护](docs/OPERATIONS.md) |
 

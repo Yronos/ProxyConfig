@@ -10,17 +10,30 @@
 # routing: 2 Reject
 # routing: default Proxy
 # No source copy is required under auto/Anywhere/ or rules/Anywhere/.
+#
+# 图标可选，只输出一个字段：light 有值时使用 light，否则使用 dark。
+# 路径从仓库根目录开始，必须位于 icons/ 内；文件名大小写须完全一致。
+# 构建时自动读取图片原始字节并编码为 Base64，不要填写图片网址或 data: URI。
+# 两者都有值时只读取 light，忽略 dark；下面默认填写 light，dark 留空。
+# icons 省略、留空、{}、[] 或 light/dark 均留空：不写图标字段，旧图标也会移除。
+# 完全以本次配置为准，不需要额外开关。完整说明见同目录 README.md。
 
 rulesets:
 
   - name: AI
-    description: 常见 AI 服务
+    description: Common International AI Domain Names
+    icons:
+      light: icons/apps/ChatGPT_1.png
+      dark:
     sources:
       - type: remote
         url: https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/refs/heads/master/List/non_ip/ai.conf
 
   - name: Apple_CDN
     description: This file contains Apple's domains using their China mainland CDN servers.
+    icons:
+      light: icons/apps/Apple_1.png
+      dark:
     routing: 1
     sources:
       - type: remote
@@ -28,6 +41,9 @@ rulesets:
 
   - name: Apple_CN
     description: This file contains domains of Apple, Inc that have host service specific for the Mainland China.
+    icons:
+      light: icons/apps/Apple_2.png
+      dark:
     routing: 1
     sources:
       - type: remote
@@ -35,131 +51,215 @@ rulesets:
 
   - name: Apple_Services
     description: This file contains domains of Apple, Inc.
+    icons:
+      light: icons/apps/Apple.png
+      dark:
     sources:
       - type: remote
         url: https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/refs/heads/master/List/non_ip/apple_services.conf
 
   - name: Global
-    description: 常见国际服务
+    description: Common International Domain Names
+    icons:
+      light: icons/function/Global.png
+      dark:
     sources:
       - type: remote
         url: https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/refs/heads/master/List/non_ip/global.conf
 
   - name: ForceDirect
-    description: ForceDirect rules
+    description: ForceDirect Rules
+    icons:
+      light: icons/function/Direct.png
+      dark:
     routing: 1
     sources:
       - type: local
         path: mobile/ForceDirect.list
 
   - name: DirectSupplements
-    description: DirectSupplements rules
+    description: DirectSupplements Rules
+    icons:
+      light: icons/function/Direct.png
+      dark:
     routing: 1
     sources:
       - type: local
         path: mobile/DirectSupplements.list
 
   - name: ProxyForum
-    description: ProxyForum rules
+    description: ProxyForum Rules
+    icons:
+      light: icons/function/Proxy.png
+      dark:
     sources:
       - type: local
         path: mobile/ProxyForum.list
 
   - name: ProxyHK
-    description: ProxyHK rules
+    description: ProxyHK Rules
+    icons:
+      light: icons/countries/rounded/Hong_Kong.png
+      dark:
     sources:
       - type: local
         path: mobile/ProxyHK.list
 
   - name: ProxyJP
-    description: ProxyJP rules
+    description: ProxyJP Rules
+    icons:
+      light: icons/countries/rounded/Japan.png
+      dark:
     sources:
       - type: local
         path: mobile/ProxyJP.list
 
   - name: ProxyUS
-    description: ProxyUS rules
+    description: ProxyUS Rules
+    icons:
+      light: icons/countries/rounded/United_States.png
+      dark:
     sources:
       - type: local
         path: mobile/ProxyUS.list
 
   - name: Bilibili_lite
-    description: lite Bilibili rules
+    description: Lite Bilibili Rules
+    icons:
+      light: icons/apps/bilibili.png
+      dark:
     routing: 1
     sources:
       - type: local
         path: lite/Bilibili.list
 
   - name: CDN_lite
-    description: lite CDN rules
+    description: Lite CDN Rules
+    icons:
+      light: icons/function/Download.png
+      dark:
     sources:
       - type: local
         path: lite/CDN.list
 
   - name: GitHub
-    description: lite GitHub rules
+    description: Lite GitHub Rules
+    icons:
+      light: icons/apps/GitHub.png
+      dark:
     sources:
       - type: local
         path: lite/GitHub.list
 
+  - name: Microsoft
+    description: Lite Microsoft Rules
+    icons:
+      light: icons/apps/Microsoft.png
+      dark:
+    sources:
+      - type: local
+        path: lite/Microsoft.list
+
   - name: Bahamut
-    description: Bahamut rules
+    description: Bahamut Rules
+    icons:
+      light: icons/apps/Bahamut.png
+      dark:
     sources:
       - type: local
         path: Bahamut.list
 
   - name: Discord
-    description: lite Discord rules
+    description: Lite Discord Rules
+    icons:
+      light: icons/apps/Discord.png
+      dark:
     sources:
       - type: local
         path: lite/Discord.list
 
   - name: Meta
-    description: lite Meta rules
+    description: Lite Meta Rules
+    icons:
+      light: icons/apps/Meta.png
+      dark:
     sources:
       - type: local
         path: lite/Meta.list
 
   - name: Cloudflare
-    description: lite Cloudflare rules
+    description: Lite Cloudflare Rules
+    icons:
+      light: icons/apps/Cloudflare.png
+      dark:
     sources:
       - type: local
         path: lite/Cloudflare.list
 
   - name: Amazon
-    description: lite Amazon rules
+    description: Lite Amazon Rules
+    icons:
+      light: icons/apps/Amazon.png
+      dark:
     sources:
       - type: local
         path: lite/Amazon.list
 
   - name: Reddit
-    description: lite Reddit rules
+    description: Lite Reddit Rules
+    icons:
+      light: icons/apps/Reddit_1.png
+      dark:
     sources:
       - type: local
         path: lite/Reddit.list
 
   - name: Streaming
-    description: lite Streaming rules
+    description: Lite Streaming Rules
+    icons:
+      light: icons/function/Streaming.png
+      dark:
     sources:
       - type: local
         path: lite/Streaming.list
 
   - name: WeChat
-    description: lite WeChat rules
+    description: Lite WeChat Rules
+    icons:
+      light: icons/apps/WeChat.png
+      dark:
     routing: 1
     sources:
       - type: local
         path: lite/WeChat.list
 
+  - name: Game
+    description: Steam And Epic Games Domain Names
+    icons:
+      light: icons/apps/Steam.png
+      dark:
+    routing: 1
+    sources:
+      - type: remote
+        url: https://raw.githubusercontent.com/Centralmatrix3/Matrix-io/refs/heads/master/Ruleset/Surge/Steam.list
+      - type: remote
+        url: https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/refs/heads/main/Rules/Surge/Epic/Epic.list
+
   - name: Domestic
-    description: 中国大陆常见域名
+    description: Common Domestic Domain Names
+    icons:
+      light: icons/countries/rounded/China.png
+      dark:
     routing: 1
     sources:
       - type: remote
         url: https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/refs/heads/master/List/non_ip/domestic.conf
 
   - name: IP_Domestic
-    description: 中国大陆 IPv4 / IPv6 地址
+    description: Common Domestic IPv4 / IPv6 Address
+    icons:
+      light: icons/countries/rounded/China.png
+      dark:
     routing: 1
     sources:
       - type: remote

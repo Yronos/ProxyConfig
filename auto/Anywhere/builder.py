@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import argparse
+import base64
+import binascii
 import json
 import re
 import socket
@@ -77,27 +79,65 @@ def load_yaml(path: Path) -> dict[str, Any]:
     return data
 
 
+def encode_icon(value: Any, field: str) -> str:
+    """Encode a repository icon, or validate legacy inline Base64."""
+    if not isinstance(value, str):
+        raise ValueError(f"{field}: expected an icons/ path or Base64 string")
+
+    value = value.strip()
+    relative = value.replace("\\", "/")
+    if relative.startswith("icons/"):
+        path = (REPOSITORY_ROOT / relative).resolve()
+        try:
+            path.relative_to((REPOSITORY_ROOT / "icons").resolve())
+        except ValueError as exc:
+            raise ValueError(f"{field}: path must stay inside icons/") from exc
+        if not path.is_file():
+            raise ValueError(f"{field}: icon file not found: {relative}")
+        payload = path.read_bytes()
+        if not payload:
+            raise ValueError(f"{field}: icon file is empty: {relative}")
+        return base64.b64encode(payload).decode("ascii")
+
+    try:
+        payload = base64.b64decode(value, validate=True)
+    except (binascii.Error, ValueError) as exc:
+        raise ValueError(
+            f"{field}: expected a path beginning with icons/ or valid Base64; "
+            "URLs and data: prefixes are not supported"
+        ) from exc
+    if not payload:
+        raise ValueError(f"{field}: Base64 image bytes must not be empty")
+    return value
+
+
 def parse_icons(value: Any) -> tuple[str, ...]:
-    """Return valid icon-light/icon-dark header lines from config."""
-    if value is None:
+    """Select one current icon: light first, then dark, otherwise no header."""
+    if value is None or (isinstance(value, str) and not value.strip()):
         return ()
 
-    if isinstance(value, dict):
-        result = []
-        for theme in ("light", "dark"):
-            icon = value.get(theme)
-            if icon:
-                result.append(f"icon-{theme}={str(icon).strip()}")
-        return tuple(result)
-
     if isinstance(value, list):
-        result = []
+        themes = {}
         for item in value:
-            line = str(item).strip()
-            if ICON_HEADER_RE.fullmatch(line):
-                result.append(line)
-        return tuple(result)
+            if not isinstance(item, str) or not ICON_HEADER_RE.fullmatch(item.strip()):
+                raise ValueError("icons: expected icon-light=<Base64> or icon-dark=<Base64>")
+            key, icon = (part.strip() for part in item.split("=", 1))
+            theme = key.removeprefix("icon-")
+            if theme in themes:
+                raise ValueError(f"icons: duplicate {key} header")
+            themes[theme] = icon
+        value = themes
 
+    if not isinstance(value, dict):
+        raise ValueError("icons: expected a light/dark mapping, header list or null")
+    unknown = set(value) - {"light", "dark"}
+    if unknown:
+        raise ValueError("icons: unknown theme(s): " + ", ".join(sorted(map(str, unknown))))
+    for theme in ("light", "dark"):
+        icon = value.get(theme)
+        if icon is None or (isinstance(icon, str) and not icon.strip()):
+            continue
+        return (f"icon-{theme}={encode_icon(icon, f'icons.{theme}')}",)
     return ()
 
 
@@ -171,6 +211,11 @@ def load_config(path: Path) -> dict[str, RuleSetConfig]:
         if not isinstance(excluded, list):
             raise ValueError(f"{name}: excluded_values must be a list")
 
+        try:
+            icons = parse_icons(raw.get("icons"))
+        except (OSError, ValueError) as exc:
+            raise ValueError(f"{name}: {exc}") from exc
+
         configs[name] = RuleSetConfig(
             name=name,
             description=description,
@@ -179,7 +224,7 @@ def load_config(path: Path) -> dict[str, RuleSetConfig]:
             excluded_values=frozenset(
                 str(value).strip().lower() for value in excluded if str(value).strip()
             ),
-            icons=parse_icons(raw.get("icons")),
+            icons=icons,
         )
 
     return configs
@@ -270,30 +315,6 @@ def managed_output_paths(name: str) -> list[Path]:
     return sorted(result)
 
 
-def read_icon_headers(path: Path) -> list[str]:
-    """Read legacy icon metadata from an existing .arrs output."""
-    if not path.is_file():
-        return []
-
-    result = []
-    for line in path.read_text(
-        encoding="utf-8", errors="replace"
-    ).splitlines():
-        line = line.strip()
-        if ICON_HEADER_RE.fullmatch(line):
-            result.append(line)
-
-    return result
-
-
-def preserved_icons_for(name: str) -> dict[str, list[str]]:
-    """Preserve icons on existing physical outputs for compatibility."""
-    return {
-        path.name: read_icon_headers(path)
-        for path in managed_output_paths(name)
-    }
-
-
 def remove_managed_outputs(name: str) -> None:
     for path in managed_output_paths(name):
         path.unlink()
@@ -343,7 +364,6 @@ def write_rule_set_file(
     skipped_count: int,
     unsupported: dict[str, int],
     sources: list[str],
-    icons: list[str],
     *,
     split: bool,
     part_index: int,
@@ -363,10 +383,7 @@ def write_rule_set_file(
 
     lines.append(f"name = {config.name}")
 
-    # Explicit config icons take precedence. If no config icons exist,
-    # preserve the icon metadata from the previous physical output.
-    if icons:
-        lines.extend(icons)
+    lines.extend(config.icons)
 
     if config.routing is not None:
         lines.append(f"routing = {config.routing}")
@@ -405,7 +422,6 @@ def build_rule_set(config: RuleSetConfig) -> BuiltRuleSet:
         raise ValueError(f"{config.name}: no valid Anywhere rules were produced")
 
     skipped_count = sum(unsupported.values())
-    legacy_icons = preserved_icons_for(config.name)
 
     remove_managed_outputs(config.name)
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
@@ -425,11 +441,6 @@ def build_rule_set(config: RuleSetConfig) -> BuiltRuleSet:
             else OUTPUT_DIR / f"{config.name}.arrs"
         )
 
-        if config.icons:
-            icons = list(config.icons)
-        else:
-            icons = legacy_icons.get(path.name, [])
-
         write_rule_set_file(
             path,
             config,
@@ -437,7 +448,6 @@ def build_rule_set(config: RuleSetConfig) -> BuiltRuleSet:
             skipped_count,
             unsupported if index == 1 else {},
             source_labels,
-            icons,
             split=split,
             part_index=index,
             part_total=len(chunks),
