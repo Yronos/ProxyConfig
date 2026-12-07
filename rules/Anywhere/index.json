@@ -1,9 +1,9 @@
 {
   "generated_for": "Anywhere Routing Rule Set",
-  "total_rule_sets": 26,
-  "total_rules": 8704,
-  "total_skipped": 15,
-  "total_removed": 8,
+  "total_rule_sets": 30,
+  "total_rules": 89388,
+  "total_skipped": 42,
+  "total_removed": 12,
   "removed_unknown": 0,
   "rule_sets": [
     {
@@ -105,6 +105,90 @@
       },
       "sources": [
         "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/refs/heads/master/List/non_ip/global.conf"
+      ]
+    },
+    {
+      "name": "PCDN_REJECT_NO_DROP",
+      "description": "This file This file contains rules for domain should be used with REJECT-NO-DROP policy.",
+      "rules": 43,
+      "skipped": 8,
+      "removed": 1,
+      "filter": {
+        "markers_removed": 1,
+        "duplicates": 0,
+        "excluded_values_removed": 0
+      },
+      "files": [
+        "PCDN_REJECT_NO_DROP.arrs"
+      ],
+      "unsupported_types": {
+        "DOMAIN-WILDCARD": 7,
+        "AND": 1
+      },
+      "sources": [
+        "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/refs/heads/master/List/non_ip/reject-no-drop.conf"
+      ]
+    },
+    {
+      "name": "HTTPDNS_REJECT",
+      "description": "The ruleset supports AD blocking, tracking protection, privacy protection, anti-phishing, anti-mining. The file contains wildcard domains from data source mentioned in /domainset/reject file.",
+      "rules": 351,
+      "skipped": 18,
+      "removed": 2,
+      "filter": {
+        "markers_removed": 2,
+        "duplicates": 0,
+        "excluded_values_removed": 0
+      },
+      "files": [
+        "HTTPDNS_REJECT.arrs"
+      ],
+      "unsupported_types": {
+        "DOMAIN-WILDCARD": 15,
+        "URL-REGEX": 3
+      },
+      "sources": [
+        "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/refs/heads/master/List/non_ip/reject.conf"
+      ]
+    },
+    {
+      "name": "REJECT-DROP",
+      "description": "This file This file contains rules for domain should be used with REJECT-DROP policy.",
+      "rules": 29,
+      "skipped": 1,
+      "removed": 1,
+      "filter": {
+        "markers_removed": 1,
+        "duplicates": 0,
+        "excluded_values_removed": 0
+      },
+      "files": [
+        "REJECT-DROP.arrs"
+      ],
+      "unsupported_types": {
+        "DOMAIN-WILDCARD": 1
+      },
+      "sources": [
+        "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/refs/heads/master/List/non_ip/reject-drop.conf"
+      ]
+    },
+    {
+      "name": "Reject",
+      "description": "Lite Reject Rules",
+      "rules": 80261,
+      "skipped": 0,
+      "removed": 0,
+      "filter": {
+        "markers_removed": 0,
+        "duplicates": 0,
+        "excluded_values_removed": 0
+      },
+      "files": [
+        "Reject.arrs"
+      ],
+      "unsupported_types": {},
+      "sources": [
+        "lite/reject.list"
       ]
     },
     {

@@ -1,6 +1,6 @@
 # Anywhere Routing Rule Sets
 
-共 26 个规则集，8,704 条规则，主动剔除 8 条，转换跳过 15 条。
+共 30 个规则集，89,388 条规则，主动剔除 12 条，转换跳过 42 条。
 
 统计仅包含本轮构建产物；不同规则集之间未全局去重。
 
@@ -26,13 +26,17 @@ RULES 按最终 ARRS 条目计数；分片合计一次，FILES 列出全部分�
 | [Game](Game.arrs) | Steam And Epic Games Domain Names | 32 | 0 | 0 | [ARRS](Game.arrs) |
 | [GitHub](GitHub.arrs) | Lite GitHub Rules | 25 | 0 | 0 | [ARRS](GitHub.arrs) |
 | [Global](Global.arrs) | Common International Domain Names | 1,277 | 1 | 1 | [ARRS](Global.arrs) |
+| [HTTPDNS_REJECT](HTTPDNS_REJECT.arrs) | The ruleset supports AD blocking, tracking protection, privacy protection, anti-phishing, anti-mining. The file contains wildcard domains from data source mentioned in /domainset/reject file. | 351 | 2 | 18 | [ARRS](HTTPDNS_REJECT.arrs) |
 | [IP_Domestic](IP_Domestic.arrs) | Common Domestic IPv4 / IPv6 Address | 5,167 | 2 | 0 | [ARRS](IP_Domestic.arrs) |
 | [Meta](Meta.arrs) | Lite Meta Rules | 43 | 0 | 0 | [ARRS](Meta.arrs) |
 | [Microsoft](Microsoft.arrs) | Lite Microsoft Rules | 87 | 0 | 0 | [ARRS](Microsoft.arrs) |
+| [PCDN_REJECT_NO_DROP](PCDN_REJECT_NO_DROP.arrs) | This file This file contains rules for domain should be used with REJECT-NO-DROP policy. | 43 | 1 | 8 | [ARRS](PCDN_REJECT_NO_DROP.arrs) |
 | [ProxyForum](ProxyForum.arrs) | ProxyForum Rules | 16 | 0 | 0 | [ARRS](ProxyForum.arrs) |
 | [ProxyHK](ProxyHK.arrs) | ProxyHK Rules | 31 | 0 | 0 | [ARRS](ProxyHK.arrs) |
 | [ProxyJP](ProxyJP.arrs) | ProxyJP Rules | 9 | 0 | 0 | [ARRS](ProxyJP.arrs) |
 | [ProxyUS](ProxyUS.arrs) | ProxyUS Rules | 32 | 0 | 0 | [ARRS](ProxyUS.arrs) |
+| [REJECT-DROP](REJECT-DROP.arrs) | This file This file contains rules for domain should be used with REJECT-DROP policy. | 29 | 1 | 1 | [ARRS](REJECT-DROP.arrs) |
 | [Reddit](Reddit.arrs) | Lite Reddit Rules | 5 | 0 | 0 | [ARRS](Reddit.arrs) |
+| [Reject](Reject.arrs) | Lite Reject Rules | 80,261 | 0 | 0 | [ARRS](Reject.arrs) |
 | [Streaming](Streaming.arrs) | Lite Streaming Rules | 227 | 0 | 0 | [ARRS](Streaming.arrs) |
 | [WeChat](WeChat.arrs) | Lite WeChat Rules | 9 | 0 | 0 | [ARRS](WeChat.arrs) |
