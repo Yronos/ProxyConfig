@@ -1,7 +1,7 @@
 # NAME: HTTPDNS_REJECT
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: The ruleset supports AD blocking, tracking protection, privacy protection, anti-phishing, anti-mining. The file contains wildcard domains from data source mentioned in /domainset/reject file.
-# RULES: 351
+# RULES: 358
 # SKIPPED: 18
 # SKIPPED-TYPES: DOMAIN-WILDCARD=15, URL-REGEX=3
 # SOURCES:
@@ -280,6 +280,13 @@ routing = 2
 3,-mktg.vodafone.com
 3,-business.vodafone.com
 3,-ss.checkoutera.com
+3,thegreatesthits.
+3,load.gtm.
+3,load.sgtm.
+3,load.ss.
+3,load.sst.
+3,load.ssgtm.
+3,load.stape.
 3,wxsnsdy
 3,-fin.meituan.com
 3,adwords
