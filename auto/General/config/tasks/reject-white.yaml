@@ -13,7 +13,7 @@ enabled: true
 sources:
   - # 一个输入源：path / url / job 只填写其中一个。
     # HTTP(S) 输入 URL；与 path、job 互斥。 默认：三选一。
-    url: https://ruleset.skk.moe/List/domainset/reject.conf
+    url: https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/refs/heads/master/List/domainset/reject.conf
     # 仓库内路径；full 中若有任务生成该路径，自动引用本轮结果。 默认：三选一。
     path:
     # 引用任务 ID，自动先执行依赖；不能构成环。 默认：三选一。
