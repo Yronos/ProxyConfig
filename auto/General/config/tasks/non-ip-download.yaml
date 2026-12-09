@@ -4,7 +4,7 @@
 
 
 # 唯一任务名；sources.job 和 --jobs 引用此值。 默认：必填。
-id: non-ip-cdn
+id: non-ip-download
 
 # false 不参与默认构建；显式选择或被依赖时仍执行。 默认：true。
 enabled:
