@@ -319,28 +319,28 @@
       }
     },
     "apple-cn": {
-      "input": 10,
-      "duplicates": 0,
-      "removed": 1,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 10,
       "merged": 0,
       "output": 9,
+      "removed": 1,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 3,
         "DOMAIN-SUFFIX": 6
       }
     },
     "apple-services": {
-      "input": 26,
-      "duplicates": 0,
-      "removed": 1,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 26,
       "merged": 0,
       "output": 25,
+      "removed": 1,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN-SUFFIX": 16,
         "IP-CIDR": 1,
@@ -390,14 +390,14 @@
       }
     },
     "cdn": {
-      "input": 4704,
-      "duplicates": 0,
-      "removed": 4346,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 4704,
       "merged": 0,
       "output": 358,
+      "removed": 4346,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 247,
         "DOMAIN-SUFFIX": 111
@@ -447,19 +447,19 @@
       }
     },
     "cloudip-aliyun": {
-      "input": 225,
-      "output": 151,
-      "operation": "difference",
       "ignored_non_ip": [],
+      "input": 225,
+      "operation": "difference",
+      "output": 151,
       "post_filter": {
-        "input": 151,
-        "duplicates": 0,
-        "removed": 0,
+        "add_type_removed": {},
         "added": 0,
+        "duplicates": 0,
+        "input": 151,
         "merged": 0,
         "output": 151,
+        "removed": 0,
         "type_removed": {},
-        "add_type_removed": {},
         "types": {
           "IP-CIDR": 151
         }
@@ -469,19 +469,19 @@
       }
     },
     "cloudip-bytedance": {
-      "input": 125,
-      "output": 88,
-      "operation": "difference",
       "ignored_non_ip": [],
+      "input": 125,
+      "operation": "difference",
+      "output": 88,
       "post_filter": {
-        "input": 88,
-        "duplicates": 0,
-        "removed": 0,
+        "add_type_removed": {},
         "added": 0,
+        "duplicates": 0,
+        "input": 88,
         "merged": 0,
         "output": 88,
+        "removed": 0,
         "type_removed": {},
-        "add_type_removed": {},
         "types": {
           "IP-CIDR": 88
         }
@@ -491,19 +491,19 @@
       }
     },
     "cloudip-huawei": {
-      "input": 101,
-      "output": 48,
-      "operation": "difference",
       "ignored_non_ip": [],
+      "input": 101,
+      "operation": "difference",
+      "output": 48,
       "post_filter": {
-        "input": 48,
-        "duplicates": 0,
-        "removed": 0,
+        "add_type_removed": {},
         "added": 0,
+        "duplicates": 0,
+        "input": 48,
         "merged": 0,
         "output": 48,
+        "removed": 0,
         "type_removed": {},
-        "add_type_removed": {},
         "types": {
           "IP-CIDR": 48
         }
@@ -513,19 +513,19 @@
       }
     },
     "cloudip-tencent": {
-      "input": 379,
-      "output": 305,
-      "operation": "difference",
       "ignored_non_ip": [],
+      "input": 379,
+      "operation": "difference",
+      "output": 305,
       "post_filter": {
-        "input": 305,
-        "duplicates": 0,
-        "removed": 0,
+        "add_type_removed": {},
         "added": 0,
+        "duplicates": 0,
+        "input": 305,
         "merged": 0,
         "output": 305,
+        "removed": 0,
         "type_removed": {},
-        "add_type_removed": {},
         "types": {
           "IP-CIDR": 305
         }
@@ -589,28 +589,28 @@
       }
     },
     "domainset-cdn": {
-      "input": 4704,
-      "duplicates": 0,
-      "removed": 1,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 4704,
       "merged": 0,
       "output": 4703,
+      "removed": 1,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 3469,
         "DOMAIN-SUFFIX": 1234
       }
     },
     "domainset-download": {
-      "input": 1972,
-      "duplicates": 0,
-      "removed": 1,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 1972,
       "merged": 0,
       "output": 1971,
+      "removed": 1,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 1435,
         "DOMAIN-SUFFIX": 536
@@ -761,14 +761,14 @@
       }
     },
     "microsoft-cdn": {
-      "input": 53,
-      "duplicates": 0,
-      "removed": 1,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 53,
       "merged": 0,
       "output": 52,
+      "removed": 1,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 5,
         "DOMAIN-SUFFIX": 45,
@@ -789,14 +789,14 @@
       }
     },
     "non-ip-cdn": {
-      "input": 86,
-      "duplicates": 0,
-      "removed": 1,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 86,
       "merged": 0,
       "output": 85,
+      "removed": 1,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 4,
         "DOMAIN-KEYWORD": 20,
@@ -804,14 +804,14 @@
       }
     },
     "non-ip-download": {
-      "input": 11,
-      "duplicates": 0,
-      "removed": 1,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 11,
       "merged": 0,
       "output": 10,
+      "removed": 1,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN-WILDCARD": 9,
         "URL-REGEX": 1
@@ -853,14 +853,14 @@
       }
     },
     "pcdn-reject-no-drop": {
-      "input": 52,
-      "duplicates": 0,
-      "removed": 1,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 52,
       "merged": 0,
       "output": 51,
+      "removed": 1,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "AND": 1,
         "DOMAIN": 6,
@@ -966,37 +966,34 @@
       }
     },
     "reject-desktop": {
-      "input": 148117,
-      "duplicates": 0,
-      "removed": 146139,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 148117,
       "merged": 0,
       "output": 1978,
+      "removed": 146139,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 754,
         "DOMAIN-SUFFIX": 1224
       }
     },
     "reject-white": {
-      "input": 148117,
-      "duplicates": 0,
-      "removed": 68330,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 148117,
       "merged": 0,
       "output": 79787,
+      "removed": 68330,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 1056,
         "DOMAIN-SUFFIX": 78731
       }
     },
     "rejectip": {
-      "input": 782,
-      "output": 147,
-      "operation": "intersection",
       "ignored_non_ip": [
         "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
         "IP-ASN,1012",
@@ -1015,15 +1012,18 @@
         "IP-ASN,60539",
         "IP-ASN,60842"
       ],
+      "input": 782,
+      "operation": "intersection",
+      "output": 147,
       "post_filter": {
-        "input": 147,
-        "duplicates": 0,
-        "removed": 0,
+        "add_type_removed": {},
         "added": 0,
+        "duplicates": 0,
+        "input": 147,
         "merged": 0,
         "output": 147,
+        "removed": 0,
         "type_removed": {},
-        "add_type_removed": {},
         "types": {
           "IP-CIDR": 147
         }
@@ -1051,28 +1051,28 @@
       }
     },
     "telegram-ip": {
-      "input": 15,
-      "duplicates": 0,
-      "removed": 1,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 15,
       "merged": 0,
       "output": 14,
+      "removed": 1,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "IP-CIDR": 9,
         "IP-CIDR6": 5
       }
     },
     "telegram-non-ip": {
-      "input": 15,
-      "duplicates": 0,
-      "removed": 1,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 15,
       "merged": 0,
       "output": 14,
+      "removed": 1,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN-SUFFIX": 14
       }
@@ -1362,8 +1362,8 @@
     },
     {
       "behavior": "ipcidr",
-      "subset": false,
       "rule_count": 88,
+      "subset": false,
       "path": "rules/mihomo/CloudIP/bytedance_non_china.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/CloudIP/bytedance_non_china",
@@ -1372,8 +1372,8 @@
       "binary": "rules/mihomo/CloudIP/bytedance_non_china.mrs"
     },
     {
-      "subset": false,
       "rule_count": 88,
+      "subset": false,
       "path": "rules/sing-box/CloudIP/bytedance_non_china.json",
       "app": "sing-box",
       "base": "rules/sing-box/CloudIP/bytedance_non_china",
@@ -1851,8 +1851,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 1978,
+      "subset": false,
       "path": "rules/mihomo/RejectDesktop.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/RejectDesktop",
@@ -1861,8 +1861,8 @@
       "binary": "rules/mihomo/RejectDesktop.mrs"
     },
     {
-      "subset": false,
       "rule_count": 1978,
+      "subset": false,
       "path": "rules/sing-box/RejectDesktop.json",
       "app": "sing-box",
       "base": "rules/sing-box/RejectDesktop",
@@ -1872,8 +1872,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 79787,
+      "subset": false,
       "path": "rules/mihomo/lite/reject.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/lite/reject",
@@ -1882,8 +1882,8 @@
       "binary": "rules/mihomo/lite/reject.mrs"
     },
     {
-      "subset": false,
       "rule_count": 79787,
+      "subset": false,
       "path": "rules/sing-box/lite/reject.json",
       "app": "sing-box",
       "base": "rules/sing-box/lite/reject",
@@ -2010,8 +2010,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 4703,
+      "subset": false,
       "path": "rules/mihomo/sukka/domainset/cdn.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/domainset/cdn",
@@ -2032,8 +2032,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 1971,
+      "subset": false,
       "path": "rules/mihomo/sukka/domainset/download.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/domainset/download",
@@ -2065,8 +2065,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 148116,
+      "subset": false,
       "path": "rules/mihomo/sukka/domainset/reject.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/domainset/reject",
@@ -2076,8 +2076,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 362375,
+      "subset": false,
       "path": "rules/mihomo/sukka/domainset/reject_extra.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/domainset/reject_extra",
@@ -2087,8 +2087,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 127859,
+      "subset": false,
       "path": "rules/mihomo/sukka/domainset/reject_phishing.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/domainset/reject_phishing",
@@ -2108,8 +2108,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 3546,
+      "subset": false,
       "path": "rules/mihomo/sukka/domainset/speedtest.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/domainset/speedtest",
@@ -2119,8 +2119,8 @@
     },
     {
       "behavior": "classical",
-      "subset": false,
       "rule_count": 844,
+      "subset": false,
       "path": "rules/mihomo/sukka/ip/ai.full.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/ip/ai",
@@ -2129,8 +2129,8 @@
     },
     {
       "behavior": "ipcidr",
-      "subset": true,
       "rule_count": 843,
+      "subset": true,
       "previous_behavior": "domain",
       "compatibility": true,
       "path": "rules/mihomo/sukka/ip/ai.yaml",
@@ -2179,8 +2179,8 @@
     },
     {
       "behavior": "ipcidr",
-      "subset": false,
       "rule_count": 3875,
+      "subset": false,
       "path": "rules/mihomo/sukka/ip/china_ip.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/ip/china_ip",
@@ -2190,8 +2190,8 @@
     },
     {
       "behavior": "ipcidr",
-      "subset": false,
       "rule_count": 1287,
+      "subset": false,
       "path": "rules/mihomo/sukka/ip/china_ip_ipv6.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/ip/china_ip_ipv6",
@@ -2285,8 +2285,8 @@
     },
     {
       "behavior": "classical",
-      "subset": false,
       "rule_count": 781,
+      "subset": false,
       "path": "rules/mihomo/sukka/ip/reject.full.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/ip/reject",
@@ -2295,8 +2295,8 @@
     },
     {
       "behavior": "ipcidr",
-      "subset": true,
       "rule_count": 766,
+      "subset": true,
       "previous_behavior": "domain",
       "compatibility": true,
       "path": "rules/mihomo/sukka/ip/reject.yaml",
@@ -2624,8 +2624,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 46,
+      "subset": false,
       "path": "rules/mihomo/sukka/non_ip/domestic_cdn.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/non_ip/domestic_cdn",
@@ -2892,8 +2892,8 @@
     },
     {
       "behavior": "classical",
-      "subset": false,
       "rule_count": 373,
+      "subset": false,
       "path": "rules/mihomo/sukka/non_ip/reject.full.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/non_ip/reject",
@@ -2902,8 +2902,8 @@
     },
     {
       "behavior": "domain",
-      "subset": true,
       "rule_count": 172,
+      "subset": true,
       "compatibility": true,
       "path": "rules/mihomo/sukka/non_ip/reject.yaml",
       "app": "mihomo",
@@ -2915,8 +2915,8 @@
     },
     {
       "behavior": "ipcidr",
-      "subset": true,
       "rule_count": 51,
+      "subset": true,
       "path": "rules/mihomo/sukka/non_ip/reject.ipcidr.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/non_ip/reject",
@@ -4028,7 +4028,7 @@
     "sing-box": "sing-box version 1.14.8\n\nEnvironment: go1.26.11 linux/amd64\nTags: with_gvisor,with_quic,with_dhcp,with_wireguard,with_utls,with_acme,with_clash_api,with_tailscale,with_ccm,with_ocm,with_cloudflared,with_naive_outbound,with_usbip,with_openvpn,with_openconnect,badlinkname,tfogo_checklinkname0,with_purego\nRevision: b5576563db0e9cd475f2140d40c269e99dab0085\nCGO: disabled",
     "mihomo": "Mihomo Meta v1.19.34 linux amd64 with go1.26.11 Wed Nov 11 06:48:49 UTC 2026\nUse tags: with_gvisor"
   },
-  "config_sha256": "06a3ffc9026f35c30a3247d37b9add2a04a87c101af565ece80662af0447868c",
+  "config_sha256": "5fc25a91fcf9835425da37d8d7ee1fcce7480aa8cde118005b0a111cf7df68b2",
   "compile_requested": true,
   "allowed_unsupported": {
     "rules/mihomo/lite/AI": {
@@ -5919,22 +5919,22 @@
   ],
   "incremental": {
     "filter": {
-      "built": 18,
-      "reused": 50
+      "built": 0,
+      "reused": 68
     },
     "convert": {
-      "built": 18,
-      "reused": 129
+      "built": 0,
+      "reused": 147
     },
     "compile": {
-      "built": 122,
-      "reused": 84
+      "built": 0,
+      "reused": 206
     }
   },
   "provenance": {
-    "source_commit": "ffcd036a916197d1f30dcd37946c7c07b77d1806",
+    "source_commit": "7f52130969677cdf0c41a15687b0e5cacb17b482",
     "upstream_commit": "46e76dcff9d694b183f717d6f169a2315b8aa3e6",
-    "github_run_id": "48302930099",
+    "github_run_id": "48303724959",
     "github_run_attempt": "1"
   },
   "complete": true,
@@ -6049,10 +6049,10 @@
     "rules/RejectIP/sukka_reject_ip_contain_china.txt": "40fecbbafbb6ad297dc487f3f61fb4964a968b3ee77976662c91d7049e4e9c06",
     "rules/RejectIP/sukka_reject_ip_contain_china_ipv6.txt": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
     "rules/RejectSupplements.list": "b83e04d43fc5db628b0693d7e4ae4119006b301352b17c7eb9839e118a7ecfe8",
-    "rules/catalog.md": "54a96cf3cc7ac6d821b03c726ef507f8acd1258296f1a68a14c8201109773521",
+    "rules/catalog.md": "38eda85bb00434f06571c0b1ebcaf84318fa27c7737a1a12cbd03b0e9b6b8df0",
     "rules/domainset/Apple_CDN.list": "4d9c105b8b65b6aef8d7e7dd61ab5b1e4bc4320fd6d6b539767ae6369e6b694d",
     "rules/domainset/CDN.list": "2bc6fd0a348c78b1d435c13c99f7c0d74234e99c5f37af02d19f34f6ef592b5b",
-    "rules/domainset/download.conf": "dcf59e8a428a210e7551e0f7e60a6cfd1cdecdf542a36b080880db32fde470ee",
+    "rules/domainset/Download.list": "dcf59e8a428a210e7551e0f7e60a6cfd1cdecdf542a36b080880db32fde470ee",
     "rules/ip/Telegram_IP.list": "922c2495517cfd47d174f60ce5ca54559f0fe32d49aa623ab91114f35751fb73",
     "rules/lite/AI.list": "5a058ba63e623aa5241fd35d3c5930c213900157a614cb3d3b3e2f86cbed95da",
     "rules/lite/Amazon.list": "3ef2a9d8cbf76111bd2ebe57fdccecab1b37e5e8bb17880990c124aa0e8ecbe5",
@@ -6646,5 +6646,5 @@
     "rules/surge/original/Google.list": "4b08fd3ef47e2668d2a4bb79777773e2408394fdda60ac36014e1a4d3456ba6f",
     "rules/surge/original/YouTube.list": "42274e143447066e26e1ebbf21ae03ce6efb40827f41e2775a84fb16d390713d"
   },
-  "elapsed_seconds": 26.994
+  "elapsed_seconds": 13.893
 }

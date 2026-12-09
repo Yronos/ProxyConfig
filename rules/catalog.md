@@ -33,7 +33,7 @@ CIDR 集合运算无法按网段条数计算剔除数量，REMOVED 显示 —；
 | [RejectSupplements.list](RejectSupplements.list) | 任务 adavenue | 762 | 235 | — | [LIST](RejectSupplements.list) |
 | [domainset/Apple_CDN.list](domainset/Apple_CDN.list) | 任务 domainset-apple-cdn | 159 | 1 | — | [LIST](domainset/Apple_CDN.list) |
 | [domainset/CDN.list](domainset/CDN.list) | 任务 domainset-cdn | 4,703 | 1 | — | [LIST](domainset/CDN.list) |
-| [domainset/download.conf](domainset/download.conf) | 任务 domainset-download | 1,971 | 1 | — | [CONF](domainset/download.conf) |
+| [domainset/Download.list](domainset/Download.list) | 任务 domainset-download | 1,971 | 1 | — | [LIST](domainset/Download.list) |
 | [ip/Telegram_IP.list](ip/Telegram_IP.list) | 任务 telegram-ip | 14 | 1 | — | [LIST](ip/Telegram_IP.list) |
 | [lite/AI.list](lite/AI.list) | 任务 ai | 59 | 3 | — | [LIST](lite/AI.list) |
 | [lite/Amazon.list](lite/Amazon.list) | 任务 amazon | 119 | 35 | — | [LIST](lite/Amazon.list) |
