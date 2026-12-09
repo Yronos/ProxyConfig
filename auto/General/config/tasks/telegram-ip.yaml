@@ -83,7 +83,7 @@ convert:
     mihomo:
     sing-box:
   # 是否参与 --profile local；有 output 时读取仓库已存在的 output 快照，不重新筛选。无 output 时直接处理自身输入。完整处理请用 full。 默认：false。
-  local: true
+  local:
   # 可选的转换阶段二次过滤，使用 filter 表的 API 字段；通常留空，日常增删统一写任务顶层 filter/remove/add。 默认：{}。
   filter:
 
