@@ -1,6 +1,6 @@
 # mihomo Routing Rule Sets
 
-共 111 个规则集，753,420 条规则，主动剔除 ≥ 220,154 条，转换跳过 2 条。
+共 108 个规则集，746,587 条规则，主动剔除 ≥ 220,151 条，转换跳过 2 条。
 
 统计仅包含本轮构建产物；不同规则集之间未全局去重。
 
@@ -49,9 +49,6 @@ RULES 按完整 YAML 的 payload 条目计数；YAML/MRS 以及 domain/ipcidr �
 | [lite/YouTube](lite/YouTube.yaml) | 任务 youtube；domain | 15 | 29 | 0 | [YAML domain](lite/YouTube.yaml) / [MRS domain](lite/YouTube.mrs) |
 | [lite/connectivity_check](lite/connectivity_check.yaml) | 任务 connectivity-check；domain | 20 | 8 | 0 | [YAML domain](lite/connectivity_check.yaml) / [MRS domain](lite/connectivity_check.mrs) |
 | [lite/reject](lite/reject.yaml) | 任务 reject-white；domain | 79,787 | 68,330 | 0 | [YAML domain](lite/reject.yaml) / [MRS domain](lite/reject.mrs) |
-| [rule-set/apple_cdn](rule-set/apple_cdn.yaml) | 任务 domainset-apple_cdn；domain | 159 | 1 | 0 | [YAML domain](rule-set/apple_cdn.yaml) / [MRS domain](rule-set/apple_cdn.mrs) |
-| [rule-set/cdn](rule-set/cdn.yaml) | 任务 domainset-cdn；domain | 4,703 | 1 | 0 | [YAML domain](rule-set/cdn.yaml) / [MRS domain](rule-set/cdn.mrs) |
-| [rule-set/download](rule-set/download.yaml) | 任务 domainset-download；domain | 1,971 | 1 | 0 | [YAML domain](rule-set/download.yaml) / [MRS domain](rule-set/download.mrs) |
 | [sukka/domainset/apple_cdn](sukka/domainset/apple_cdn.yaml) | Sukka 上游转换；domain | 159 | 1 | 0 | [YAML domain](sukka/domainset/apple_cdn.yaml) / [MRS domain](sukka/domainset/apple_cdn.mrs) / [原始 TXT](sukka/domainset/apple_cdn.txt) |
 | [sukka/domainset/cdn](sukka/domainset/cdn.yaml) | Sukka 上游转换；domain | 4,703 | 1 | 0 | [YAML domain](sukka/domainset/cdn.yaml) / [MRS domain](sukka/domainset/cdn.mrs) / [原始 TXT](sukka/domainset/cdn.txt) |
 | [sukka/domainset/clash_fake_ip_filter](sukka/domainset/clash_fake_ip_filter.yaml) | Sukka 上游转换；domain | 26 | 1 | 0 | [YAML domain](sukka/domainset/clash_fake_ip_filter.yaml) / [MRS domain](sukka/domainset/clash_fake_ip_filter.mrs) / [原始 TXT](sukka/domainset/clash_fake_ip_filter.txt) |

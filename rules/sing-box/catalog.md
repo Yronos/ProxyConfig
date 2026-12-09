@@ -1,6 +1,6 @@
 # sing-box Routing Rule Sets
 
-共 111 个规则集，754,482 条匹配值，主动剔除 ≥ 220,624 条，转换跳过 2 条。
+共 108 个规则集，747,649 条匹配值，主动剔除 ≥ 220,621 条，转换跳过 2 条。
 
 统计仅包含本轮构建产物；不同规则集之间未全局去重。
 
@@ -52,9 +52,6 @@ RULES 按 JSON 中各匹配字段的值计数，递归统计逻辑子规则；�
 | [lite/connectivity_check](lite/connectivity_check.json) | 任务 connectivity-check | 20 | 8 | 0 | [JSON](lite/connectivity_check.json) / [SRS](lite/connectivity_check.srs) |
 | [lite/reject](lite/reject.json) | 任务 reject-white | 79,787 | 68,330 | 0 | [JSON](lite/reject.json) / [SRS](lite/reject.srs) |
 | [manual/test](manual/test.json) | 手写原生规则 | 2 | 0 | 0 | [JSON](manual/test.json) / [SRS](manual/test.srs) |
-| [rule-set/apple_cdn](rule-set/apple_cdn.json) | 任务 domainset-apple_cdn | 159 | 1 | 0 | [JSON](rule-set/apple_cdn.json) / [SRS](rule-set/apple_cdn.srs) |
-| [rule-set/cdn](rule-set/cdn.json) | 任务 domainset-cdn | 4,703 | 1 | 0 | [JSON](rule-set/cdn.json) / [SRS](rule-set/cdn.srs) |
-| [rule-set/download](rule-set/download.json) | 任务 domainset-download | 1,971 | 1 | 0 | [JSON](rule-set/download.json) / [SRS](rule-set/download.srs) |
 | [sukka/domainset/apple_cdn](sukka/domainset/apple_cdn.json) | Sukka 原生导入 | 159 | 2 | 0 | [JSON](sukka/domainset/apple_cdn.json) / [SRS](sukka/domainset/apple_cdn.srs) |
 | [sukka/domainset/cdn](sukka/domainset/cdn.json) | Sukka 原生导入 | 4,703 | 2 | 0 | [JSON](sukka/domainset/cdn.json) / [SRS](sukka/domainset/cdn.srs) |
 | [sukka/domainset/download](sukka/domainset/download.json) | Sukka 原生导入 | 1,971 | 2 | 0 | [JSON](sukka/domainset/download.json) / [SRS](sukka/domainset/download.srs) |

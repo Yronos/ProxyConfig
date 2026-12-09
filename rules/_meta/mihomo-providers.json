@@ -103,21 +103,6 @@
     "mrs_subset": false,
     "binary": "rules/mihomo/lite/Discord.mrs"
   },
-  "rules/mihomo/rule-set/apple_cdn.yaml": {
-    "behavior": "domain",
-    "mrs_subset": false,
-    "binary": "rules/mihomo/rule-set/apple_cdn.mrs"
-  },
-  "rules/mihomo/rule-set/cdn.yaml": {
-    "behavior": "domain",
-    "mrs_subset": false,
-    "binary": "rules/mihomo/rule-set/cdn.mrs"
-  },
-  "rules/mihomo/rule-set/download.yaml": {
-    "behavior": "domain",
-    "mrs_subset": false,
-    "binary": "rules/mihomo/rule-set/download.mrs"
-  },
   "rules/mihomo/lite/Domestic.yaml": {
     "behavior": "domain",
     "mrs_subset": false,

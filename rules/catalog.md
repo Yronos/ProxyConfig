@@ -6,12 +6,12 @@
 
 | NAME | DESCRIPTION | RULES | REMOVED | SKIPPED |
 | --- | --- | ---: | ---: | ---: |
-| [mihomo](mihomo/catalog.md) | 111 个规则集，按规则计数 | 753,420 | ≥ 220,154 | 2 |
-| [sing-box](sing-box/catalog.md) | 111 个规则集，按匹配值计数 | 754,482 | ≥ 220,624 | 2 |
+| [mihomo](mihomo/catalog.md) | 108 个规则集，按规则计数 | 746,587 | ≥ 220,151 | 2 |
+| [sing-box](sing-box/catalog.md) | 108 个规则集，按匹配值计数 | 747,649 | ≥ 220,621 | 2 |
 
 ## 文本规则
 
-共 53 个文本规则文件，98,562 条规则，主动剔除 ≥ 221,495 条。
+共 61 个文本规则文件，98,822 条规则，主动剔除 ≥ 221,503 条。
 
 同一内容的不同客户端版本、依赖中间文件会分别列出，数量不代表全局去重后的规则数。原始上游快照不计入此表；REMOVED 仅统计当前任务的主动筛选，不含去重、覆盖合并及依赖任务筛选，文本 SKIPPED 为 —。
 
@@ -31,6 +31,10 @@ CIDR 集合运算无法按网段条数计算剔除数量，REMOVED 显示 —；
 | [RejectIP/sukka_reject_ip_contain_china.txt](RejectIP/sukka_reject_ip_contain_china.txt) | 任务 rejectip | 147 | — | — | [TXT](RejectIP/sukka_reject_ip_contain_china.txt) |
 | [RejectIP/sukka_reject_ip_contain_china_ipv6.txt](RejectIP/sukka_reject_ip_contain_china_ipv6.txt) | 任务 rejectip | 0 | — | — | [TXT](RejectIP/sukka_reject_ip_contain_china_ipv6.txt) |
 | [RejectSupplements.list](RejectSupplements.list) | 任务 adavenue | 762 | 235 | — | [LIST](RejectSupplements.list) |
+| [domainset/Apple_CDN.list](domainset/Apple_CDN.list) | 任务 domainset-apple-cdn | 159 | 1 | — | [LIST](domainset/Apple_CDN.list) |
+| [domainset/CDN.list](domainset/CDN.list) | 任务 domainset-cdn | 4,703 | 1 | — | [LIST](domainset/CDN.list) |
+| [domainset/download.conf](domainset/download.conf) | 任务 domainset-download | 1,971 | 1 | — | [CONF](domainset/download.conf) |
+| [ip/Telegram_IP.list](ip/Telegram_IP.list) | 任务 telegram-ip | 14 | 1 | — | [LIST](ip/Telegram_IP.list) |
 | [lite/AI.list](lite/AI.list) | 任务 ai | 59 | 3 | — | [LIST](lite/AI.list) |
 | [lite/Amazon.list](lite/Amazon.list) | 任务 amazon | 119 | 35 | — | [LIST](lite/Amazon.list) |
 | [lite/CDN.list](lite/CDN.list) | 任务 cdn | 358 | 4,346 | — | [LIST](lite/CDN.list) |
@@ -60,13 +64,17 @@ CIDR 集合运算无法按网段条数计算剔除数量，REMOVED 显示 —；
 | [mihomo/Google.list](mihomo/Google.list) | 任务 regional-mihomo-google | 444 | 257 | — | [LIST](mihomo/Google.list) |
 | [mihomo/YouTube.list](mihomo/YouTube.list) | 任务 regional-mihomo-youtube | 37 | 146 | — | [LIST](mihomo/YouTube.list) |
 | [non_ip/Amazon.list](non_ip/Amazon.list) | 任务 non-ip-amazon | 153 | 15 | — | [LIST](non_ip/Amazon.list) |
+| [non_ip/Apple_CN.list](non_ip/Apple_CN.list) | 任务 apple-cn | 9 | 1 | — | [LIST](non_ip/Apple_CN.list) |
+| [non_ip/Apple_Services.list](non_ip/Apple_Services.list) | 任务 apple-services | 25 | 1 | — | [LIST](non_ip/Apple_Services.list) |
+| [non_ip/CDN.list](non_ip/CDN.list) | 任务 non-ip-cdn | 85 | 1 | — | [LIST](non_ip/CDN.list) |
 | [non_ip/Cloudflare.list](non_ip/Cloudflare.list) | 任务 non-ip-cloudflare | 43 | 22 | — | [LIST](non_ip/Cloudflare.list) |
+| [non_ip/Download.list](non_ip/Download.list) | 任务 non-ip-download | 10 | 1 | — | [LIST](non_ip/Download.list) |
 | [non_ip/Facebook.list](non_ip/Facebook.list) | 任务 non-ip-facebook | 539 | 24 | — | [LIST](non_ip/Facebook.list) |
 | [non_ip/Google.list](non_ip/Google.list) | 任务 non-ip-google | 441 | 5 | — | [LIST](non_ip/Google.list) |
+| [non_ip/Microsoft_CDN.list](non_ip/Microsoft_CDN.list) | 任务 microsoft-cdn | 52 | 1 | — | [LIST](non_ip/Microsoft_CDN.list) |
+| [non_ip/PCDN_reject_no_drop.list](non_ip/PCDN_reject_no_drop.list) | 任务 pcdn-reject-no-drop | 51 | 1 | — | [LIST](non_ip/PCDN_reject_no_drop.list) |
+| [non_ip/Telegram_Non_IP.list](non_ip/Telegram_Non_IP.list) | 任务 telegram-non-ip | 14 | 1 | — | [LIST](non_ip/Telegram_Non_IP.list) |
 | [non_ip/YouTube.list](non_ip/YouTube.list) | 任务 non-ip-youtube | 41 | 3 | — | [LIST](non_ip/YouTube.list) |
-| [rule-set/apple_cdn.conf](rule-set/apple_cdn.conf) | 任务 domainset-apple_cdn | 159 | 1 | — | [CONF](rule-set/apple_cdn.conf) |
-| [rule-set/cdn.conf](rule-set/cdn.conf) | 任务 domainset-cdn | 4,703 | 1 | — | [CONF](rule-set/cdn.conf) |
-| [rule-set/download.conf](rule-set/download.conf) | 任务 domainset-download | 1,971 | 1 | — | [CONF](rule-set/download.conf) |
 | [surge/Amazon.list](surge/Amazon.list) | 任务 regional-surge-amazon | 168 | 38 | — | [LIST](surge/Amazon.list) |
 | [surge/Cloudflare.list](surge/Cloudflare.list) | 任务 regional-surge-cloudflare | 65 | 0 | — | [LIST](surge/Cloudflare.list) |
 | [surge/Facebook.list](surge/Facebook.list) | 任务 regional-surge-facebook | 563 | 7 | — | [LIST](surge/Facebook.list) |
