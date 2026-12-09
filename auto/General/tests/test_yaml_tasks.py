@@ -160,7 +160,7 @@ class YamlTaskTest(unittest.TestCase):
             value = read_config(path)
             self.assertEqual(set(FIELDS['task']) - set(value), set(), path)
         config = load(GENERAL / 'config/pipeline.yaml')
-        self.assertEqual(len(config['jobs']), 61)
+        self.assertEqual(len(config['jobs']), 69)
         self.assertIn('proxyus', plan(config, ['proxyus']))
 
 
