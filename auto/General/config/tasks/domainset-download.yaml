@@ -27,7 +27,7 @@ sources:
 references:
 
 # 可留空；填写则保存处理后的规则文本，含扩展名，相对隔离输出根。纯转换无需中间文件。 默认：不写 LIST/TXT。
-output: rules/domainset/download.conf
+output: rules/domainset/Download.list
 
 # 筛选、去重和改写选项；见 task_filter。留空仍执行精确去重。 默认：{}。
 filter:
