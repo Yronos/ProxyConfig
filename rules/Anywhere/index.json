@@ -1,7 +1,7 @@
 {
   "generated_for": "Anywhere Routing Rule Set",
   "total_rule_sets": 30,
-  "total_rules": 88916,
+  "total_rules": 89032,
   "total_skipped": 42,
   "total_removed": 12,
   "removed_unknown": 0,
@@ -175,7 +175,7 @@
     {
       "name": "Reject",
       "description": "Lite Reject Rules",
-      "rules": 79787,
+      "rules": 79913,
       "skipped": 0,
       "removed": 0,
       "filter": {
@@ -251,7 +251,7 @@
     {
       "name": "ProxyHK",
       "description": "ProxyHK Rules",
-      "rules": 31,
+      "rules": 32,
       "skipped": 0,
       "removed": 0,
       "filter": {
@@ -580,7 +580,7 @@
     {
       "name": "IP_Domestic",
       "description": "Common Domestic IPv4 / IPv6 Address",
-      "rules": 5162,
+      "rules": 5151,
       "skipped": 0,
       "removed": 2,
       "filter": {
