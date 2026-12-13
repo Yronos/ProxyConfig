@@ -5,10 +5,10 @@
   "compilers": {
     "mihomo": {
       "repository": "MetaCubeX/mihomo",
-      "version": "v1.19.34",
-      "asset": "mihomo-linux-amd64-v1.19.34.gz",
-      "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-amd64-v1.19.34.gz",
-      "digest": "sha256:223fab877e5795ce780ba39902e5f0b1113c1256ae244a7160f1165e017e9ccc"
+      "version": "v1.19.35",
+      "asset": "mihomo-linux-amd64-v1.19.35.gz",
+      "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.35/mihomo-linux-amd64-v1.19.35.gz",
+      "digest": "sha256:1230ba33f77f9da3a79583a4ebaacf12c4fb61884a4e9f178e96ced3f685f72a"
     },
     "sing-box": {
       "repository": "SagerNet/sing-box",
@@ -18,6 +18,6 @@
       "digest": "sha256:24cadd90f6907ea0c5786a7dd61a3bfc1aa6b6fd0c4455fcf8737b57f6018f33"
     }
   },
-  "cache_key": "3d409b0c4fa4356b1f61716ef4019deb9476a2605996230c6cf0d5baf6b22693",
-  "resolved_at": "2026-12-12T09:27:42.495218+00:00"
+  "cache_key": "eec34a858d4f610fdd75181ce1ff838f1dd67e90d609f65d7f72c929d3f49053",
+  "resolved_at": "2026-12-13T07:32:12.181951+00:00"
 }
