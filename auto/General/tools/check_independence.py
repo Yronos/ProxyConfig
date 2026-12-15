@@ -9,7 +9,33 @@ import tempfile
 GENERAL = Path(__file__).resolve().parents[1]
 ROOT = GENERAL.parents[1]
 sys.path.insert(0, str(GENERAL))
-from rulekit.config import load
+from rulekit.config import load, producer
+
+
+def local_input_paths(config):
+    """按 local 构建的读取方式准备输入，job 引用只需要已有的输出快照。"""
+    paths = set()
+    for conversion in config['conversions']:
+        if not conversion.get('local', True):
+            continue
+        source = conversion['source']
+        ident = producer(source, config)
+        job = config['jobs'].get(ident)
+        if job and not job.get('enabled', True):
+            continue
+        if job and not job.get('output') and not conversion.get('local_source'):
+            inputs = job['sources'] + job.get('references', [])
+        else:
+            inputs = [conversion.get('local_source', source)]
+        for item in inputs:
+            if 'path' in item:
+                paths.add(item['path'])
+            elif 'job' in item:
+                snapshot = config['jobs'].get(item['job'], {}).get('output')
+                if not snapshot:
+                    raise ValueError(f"local 需要依赖任务 {item['job']} 的已有 output；请改用 full")
+                paths.add(snapshot)
+    return paths
 
 
 def main():
@@ -20,16 +46,7 @@ def main():
         for relative in ('auto/General/rulekit', 'auto/General/config', 'auto/mihomo', 'auto/sing-box'):
             shutil.copytree(ROOT / relative, isolated / relative, ignore=shutil.ignore_patterns('__pycache__', 'node_modules'))
         shutil.copy2(ROOT / 'auto/build.py', isolated / 'auto/build.py')
-        paths = {item['source']['path'] for item in config['conversions']
-                 if item.get('local', True) and 'path' in item['source']}
-        for conversion in config['conversions']:
-            if not conversion.get('local', True):
-                continue
-            if conversion.get('local_source', {}).get('path'):
-                paths.add(conversion['local_source']['path'])
-            elif conversion['source'].get('job'):
-                job = config['jobs'][conversion['source']['job']]
-                paths.update(source['path'] for source in job['sources'] + job.get('references', []) if 'path' in source)
+        paths = local_input_paths(config)
         for item in config.get('manual', []):
             paths.update(path.relative_to(ROOT).as_posix() for path in ROOT.glob(item['glob']))
         for relative in paths:

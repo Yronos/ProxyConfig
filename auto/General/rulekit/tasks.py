@@ -8,7 +8,7 @@ REMOVE_FIELDS = {'rules': 'remove', 'types': 'drop_types', 'contains': 'remove_c
 
 def section(value, kind, label):
     if value is None or value == '':
-        return {}
+        value = {}
     if not isinstance(value, dict):
         raise ValueError(f'{label}: 必须是对象或留空')
     unknown = set(value) - set(FIELDS[kind]) - {'description'}

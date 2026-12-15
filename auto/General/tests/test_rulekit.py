@@ -10,7 +10,7 @@ from unittest.mock import patch
 
 GENERAL = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(GENERAL))
-from rulekit.config import load, plan
+from rulekit.config import load, plan, producer
 from rulekit.convert import load_adapter
 from rulekit.filter import apply, Coverage, SuffixIndex, regional
 from rulekit.model import parse
@@ -164,12 +164,21 @@ class PipelineTest(unittest.TestCase):
         with self.assertRaisesRegex(RuntimeError, '编译失败'):
             Builder.compile_one(([sys.executable, '-c', 'raise SystemExit(7)'], self.root/'bad.srs', {'path':'bad.json'}))
 
-    def test_repository_configuration(self):
+    def test_repository_plan_includes_enabled_jobs_and_their_dependencies_once(self):
         config = load(GENERAL / 'config/pipeline.yaml')
-        order = plan(config)
-        self.assertLess(order.index('google'), order.index('global'))
-        self.assertLess(order.index('regional-surge-amazon'), order.index('amazon'))
-        self.assertNotIn('reject-black', order)
+        jobs = config['jobs']
+        required = {name for name, job in jobs.items() if job.get('enabled', True)}
+        seen = set()
+        for name in plan(config):
+            self.assertNotIn(name, seen)
+            job = jobs[name]
+            for source in job['sources'] + job.get('references', []):
+                dependency = producer(source, config)
+                if dependency:
+                    self.assertIn(dependency, seen, f'{name} 必须在 {dependency} 之后执行')
+                    required.add(dependency)
+            seen.add(name)
+        self.assertEqual(seen, required)
 
 
 if __name__ == '__main__':

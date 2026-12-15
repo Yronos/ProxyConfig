@@ -15,6 +15,7 @@ from rulekit.config import load, plan
 from rulekit.config_io import read_config
 from rulekit.pipeline import Builder, output_transaction
 from rulekit.schema import FIELDS
+from tools.check_independence import local_input_paths
 
 
 class YamlTaskTest(unittest.TestCase):
@@ -110,6 +111,18 @@ class YamlTaskTest(unittest.TestCase):
         self.assertEqual(output['rules'], [{'domain': ['snapshot.test']}])
         self.assertNotIn('rules/example.list', self.build('local')['files'])
 
+    def test_independent_local_inputs_skip_disabled_jobs_and_use_dependency_snapshots(self):
+        self.write('tasks/base.yaml', {'id': 'base', 'enabled': False,
+                                      'sources': [{'path': 'full-only.list'}], 'output': 'base.list'})
+        self.write('tasks/off.yaml', {'id': 'off', 'enabled': False, 'sources': [{'path': 'missing.list'}],
+                                     'convert': {'local': True, 'outputs': {'sing-box': 'rules/sing-box/off'}}})
+        self.task.update(sources=[{'job': 'base'}], references=[{'path': 'input.list'}])
+        self.assertEqual(local_input_paths(self.config()), {'base.list', 'input.list'})
+        self.task['output'] = 'snapshot.list'
+        self.assertEqual(local_input_paths(self.config()), {'snapshot.list'})
+        self.task['enabled'] = False
+        self.assertEqual(local_input_paths(self.config()), set())
+
     def test_comments_and_blank_fields_do_not_invalidate_computation(self):
         first = self.build()
         self.task['description'] = '只改说明'
@@ -130,6 +143,12 @@ class YamlTaskTest(unittest.TestCase):
             self.task = {**original, **extra}
             with self.subTest(extra=extra), self.assertRaises(ValueError):
                 self.config()
+
+    def test_empty_task_reports_file_and_missing_field(self):
+        path = self.root / 'tasks/empty.yml'
+        path.write_text('# no task yet\n', encoding='utf-8')
+        with self.assertRaisesRegex(ValueError, r'empty\.yml\.id: 必填'):
+            self.config()
 
     def test_duplicate_ids_output_collision_and_cycle_are_rejected(self):
         self.write('tasks/other.yml', self.task)
@@ -155,13 +174,46 @@ class YamlTaskTest(unittest.TestCase):
         self.assertIs(value['flag'], False)
         self.assertEqual(value['regex'], r'^a\.test#frag$')
 
-    def test_all_repository_tasks_share_the_same_visible_sections(self):
-        for path in list((GENERAL / 'config/tasks').glob('*.yaml')) + list((GENERAL / 'config/regional').glob('*.yaml')):
-            value = read_config(path)
-            self.assertEqual(set(FIELDS['task']) - set(value), set(), path)
-        config = load(GENERAL / 'config/pipeline.yaml')
-        self.assertEqual(len(config['jobs']), 69)
-        self.assertIn('proxyus', plan(config, ['proxyus']))
+    def test_template_shows_all_task_sections(self):
+        template = read_config(GENERAL / 'examples/task-template.yaml')
+        self.assertEqual(set(FIELDS['task']) - set(template), set())
+
+    def assert_task_inventory(self, pipeline):
+        config = load(pipeline)
+        raw = read_config(pipeline)
+        # 独立枚举配置源，避免和加载器一起漏掉子目录、扩展名或内联任务。
+        files = {path for directory in raw.get('task_dirs', [])
+                 for path in (pipeline.parent / directory).resolve().rglob('*')
+                 if path.is_file() and path.suffix in {'.yaml', '.yml'}}
+        expected = [read_config(path)['id'] for path in sorted(files)]
+        expected.extend(task['id'] for task in raw.get('tasks', []))
+        self.assertTrue(expected, f'{pipeline} 未发现任何任务')
+        self.assertCountEqual(config['jobs'], expected)
+        return config
+
+    def test_repository_loads_every_declared_task_once(self):
+        self.assert_task_inventory(GENERAL / 'config/pipeline.yaml')
+
+    def test_inventory_tracks_nested_files_inline_tasks_and_changes(self):
+        base = {'id': 'base', 'enabled': False, 'sources': [{'path': 'input.list'}]}
+        pipeline = self.write('pipeline.yaml', {
+            **self.pipeline, 'task_dirs': ['tasks', 'tasks/sub', 'extra'],
+            'tasks': [{'id': 'inline', 'sources': [{'job': 'base'}]}],
+        })
+        self.write('tasks/sub/nested.yml', base)
+        self.write('extra/other.yaml', {**base, 'id': 'off'})
+        self.write('tasks/ignore.json', base)
+        config = self.assert_task_inventory(pipeline)
+        self.assertEqual(set(config['jobs']), {'base', 'inline', 'off'})
+        self.assertEqual(plan(config), ['base', 'inline'])
+        self.assertEqual(plan(config, ['off']), ['off'])
+
+        added = self.write('tasks/new.yaml', {'id': 'new', 'sources': [{'path': 'input.list'}]})
+        self.assertIn('new', self.assert_task_inventory(pipeline)['jobs'])
+        self.write('tasks/new.yaml', {**base, 'id': 'renamed'})
+        self.assertEqual(set(self.assert_task_inventory(pipeline)['jobs']), {'base', 'inline', 'off', 'renamed'})
+        added.unlink()
+        self.assertNotIn('renamed', self.assert_task_inventory(pipeline)['jobs'])
 
 
 if __name__ == '__main__':
