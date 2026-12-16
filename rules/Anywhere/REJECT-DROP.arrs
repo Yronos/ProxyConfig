@@ -1,7 +1,7 @@
 # NAME: REJECT-DROP
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: This file This file contains rules for domain should be used with REJECT-DROP policy.
-# RULES: 29
+# RULES: 30
 # SKIPPED: 1
 # SKIPPED-TYPES: DOMAIN-WILDCARD=1
 # SOURCES:
@@ -22,6 +22,7 @@ routing = 2
 2,beacon.qq.com
 2,api.segment.io
 2,geo2.adobe.com
+2,aepxlg.adobe.com
 2,data.bilibili.com
 2,easytomessage.com
 2,femetrics.qagr.io

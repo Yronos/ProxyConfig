@@ -1,7 +1,7 @@
 {
   "generated_for": "Anywhere Routing Rule Set",
   "total_rule_sets": 30,
-  "total_rules": 90599,
+  "total_rules": 90344,
   "total_skipped": 42,
   "total_removed": 12,
   "removed_unknown": 0,
@@ -154,7 +154,7 @@
     {
       "name": "REJECT-DROP",
       "description": "This file This file contains rules for domain should be used with REJECT-DROP policy.",
-      "rules": 29,
+      "rules": 30,
       "skipped": 1,
       "removed": 1,
       "filter": {
@@ -175,7 +175,7 @@
     {
       "name": "Reject",
       "description": "Lite Reject Rules",
-      "rules": 81182,
+      "rules": 81217,
       "skipped": 0,
       "removed": 0,
       "filter": {
@@ -580,7 +580,7 @@
     {
       "name": "IP_Domestic",
       "description": "Common Domestic IPv4 / IPv6 Address",
-      "rules": 5446,
+      "rules": 5155,
       "skipped": 0,
       "removed": 2,
       "filter": {
