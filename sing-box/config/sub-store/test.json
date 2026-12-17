@@ -130,7 +130,31 @@
       "detour": "CDN"
     }
   ],
-  "endpoints": [],
+  "endpoints": [
+    //{
+    //  "type": "tailscale",
+    //  "tag": "ts-sb-win",
+    //  "state_directory": "tailscale",
+    //  "control_url": "https://controlplane.tailscale.com",
+    //  "ephemeral": false,
+    //  "hostname": "sb-win",
+    //  "accept_routes": false,
+    //  //"exit_node": "",
+    //  //"exit_node_allow_lan_access": false,
+    //  //"advertise_routes": [],
+    //  //"advertise_exit_node": false,
+    //  //"advertise_tags": [],
+    //  //"listen_port": 0,
+    //  //"relay_server_port": 0,
+    //  //"relay_server_static_endpoints": [],
+    //  "system_interface": true,
+    //  "system_interface_name": "tailscale",
+    //  "udp_timeout": "5m",
+    //  //"ssh_server": false,
+    //  "taildrop_directory": "taildrop"
+    //  //"on_demand": false
+    //}
+  ],
   "inbounds": [
     {
       "type": "tun",
