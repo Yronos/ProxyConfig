@@ -166,21 +166,13 @@
       "type": "selector",
       "tag": "CDN",
       "interrupt_exist_connections": true,
-      "outbounds": [
-        "🇭🇰HK",
-        "🇹🇼TW",
-        "🇯🇵JP",
-        "🇸🇬SG",
-        "BGP",
-        "🇯🇵JP-M",
-        "🇸🇬SG-M"
-      ]
+      "outbounds": ["🇭🇰HK", "🇹🇼TW", "🇯🇵JP", "🇸🇬SG", "BGP", "🇯🇵JP-M", "🇸🇬SG-M"]
     },
     {
       "type": "selector",
       "tag": "Download",
       "interrupt_exist_connections": true,
-      "outbounds": ["🇨🇳CN","BGP", "🇭🇰HK", "🇹🇼TW", "🇯🇵JP"]
+      "outbounds": ["🇨🇳CN", "BGP", "🇭🇰HK", "🇹🇼TW", "🇯🇵JP"]
     },
     {
       "type": "selector",
@@ -362,7 +354,7 @@
       "type": "selector",
       "tag": "Music",
       "interrupt_exist_connections": true,
-      "outbounds": ["Selector", "🇭🇰HK", "🇹🇼TW", "🇯🇵JP", "🇸🇬SG", "🇺🇸US"]
+      "outbounds": ["Selector", "🇭🇰HK", "🇹🇼TW", "🇯🇵JP", "🇸🇬SG", "🇺🇸US", "🇨🇳CN"]
     },
     {
       "type": "selector",
