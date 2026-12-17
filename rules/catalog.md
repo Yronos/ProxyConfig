@@ -6,8 +6,8 @@
 
 | NAME | DESCRIPTION | RULES | REMOVED | SKIPPED |
 | --- | --- | ---: | ---: | ---: |
-| [mihomo](mihomo/catalog.md) | 108 个规则集，按规则计数 | 754,391 | ≥ 225,573 | 2 |
-| [sing-box](sing-box/catalog.md) | 108 个规则集，按匹配值计数 | 755,453 | ≥ 226,043 | 2 |
+| [mihomo](mihomo/catalog.md) | 108 个规则集，按规则计数 | 754,392 | ≥ 225,573 | 2 |
+| [sing-box](sing-box/catalog.md) | 108 个规则集，按匹配值计数 | 755,454 | ≥ 226,043 | 2 |
 
 ## 文本规则
 

@@ -1,6 +1,6 @@
 # sing-box Routing Rule Sets
 
-共 108 个规则集，755,453 条匹配值，主动剔除 ≥ 226,043 条，转换跳过 2 条。
+共 108 个规则集，755,454 条匹配值，主动剔除 ≥ 226,043 条，转换跳过 2 条。
 
 统计仅包含本轮构建产物；不同规则集之间未全局去重。
 
@@ -26,7 +26,7 @@ RULES 按 JSON 中各匹配字段的值计数，递归统计逻辑子规则；�
 | [ProxyHK](ProxyHK.json) | 任务 proxyhk | 54 | 0 | 0 | [JSON](ProxyHK.json) / [SRS](ProxyHK.srs) |
 | [ProxyJP](ProxyJP.json) | 任务 proxyjp | 17 | 0 | 0 | [JSON](ProxyJP.json) / [SRS](ProxyJP.srs) |
 | [ProxyMusic](ProxyMusic.json) | 任务 proxymusic | 42 | 0 | 0 | [JSON](ProxyMusic.json) / [SRS](ProxyMusic.srs) |
-| [ProxyUS](ProxyUS.json) | 任务 proxyus | 69 | 0 | 0 | [JSON](ProxyUS.json) / [SRS](ProxyUS.srs) |
+| [ProxyUS](ProxyUS.json) | 任务 proxyus | 70 | 0 | 0 | [JSON](ProxyUS.json) / [SRS](ProxyUS.srs) |
 | [RejectDesktop](RejectDesktop.json) | 任务 reject-desktop | 1,980 | 149,592 | 0 | [JSON](RejectDesktop.json) / [SRS](RejectDesktop.srs) |
 | [RejectIP/sukka_reject_ip_contain_china](RejectIP/sukka_reject_ip_contain_china.json) | 任务 rejectip | 147 | — | 0 | [JSON](RejectIP/sukka_reject_ip_contain_china.json) / [SRS](RejectIP/sukka_reject_ip_contain_china.srs) |
 | [RejectSupplements](RejectSupplements.json) | 任务 adavenue | 762 | 235 | 0 | [JSON](RejectSupplements.json) / [SRS](RejectSupplements.srs) |

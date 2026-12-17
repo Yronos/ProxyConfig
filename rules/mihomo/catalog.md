@@ -1,6 +1,6 @@
 # mihomo Routing Rule Sets
 
-共 108 个规则集，754,391 条规则，主动剔除 ≥ 225,573 条，转换跳过 2 条。
+共 108 个规则集，754,392 条规则，主动剔除 ≥ 225,573 条，转换跳过 2 条。
 
 统计仅包含本轮构建产物；不同规则集之间未全局去重。
 
@@ -25,7 +25,7 @@ RULES 按完整 YAML 的 payload 条目计数；YAML/MRS 以及 domain/ipcidr �
 | [ProxyHK](ProxyHK.full.yaml) | 任务 proxyhk；classical；含子集，规则数按完整 YAML | 54 | 0 | 0 | [YAML classical 完整](ProxyHK.full.yaml) / [YAML domain 子集 53](ProxyHK.yaml) / [MRS domain 子集 53](ProxyHK.mrs) |
 | [ProxyJP](ProxyJP.yaml) | 任务 proxyjp；domain | 17 | 0 | 0 | [YAML domain](ProxyJP.yaml) / [MRS domain](ProxyJP.mrs) |
 | [ProxyMusic](ProxyMusic.yaml) | 任务 proxymusic；domain | 42 | 0 | 0 | [YAML domain](ProxyMusic.yaml) / [MRS domain](ProxyMusic.mrs) |
-| [ProxyUS](ProxyUS.yaml) | 任务 proxyus；domain | 69 | 0 | 0 | [YAML domain](ProxyUS.yaml) / [MRS domain](ProxyUS.mrs) |
+| [ProxyUS](ProxyUS.yaml) | 任务 proxyus；domain | 70 | 0 | 0 | [YAML domain](ProxyUS.yaml) / [MRS domain](ProxyUS.mrs) |
 | [RejectDesktop](RejectDesktop.yaml) | 任务 reject-desktop；domain | 1,980 | 149,592 | 0 | [YAML domain](RejectDesktop.yaml) / [MRS domain](RejectDesktop.mrs) |
 | [RejectIP/sukka_reject_ip_contain_china](RejectIP/sukka_reject_ip_contain_china.yaml) | 任务 rejectip；ipcidr | 147 | — | 0 | [YAML ipcidr](RejectIP/sukka_reject_ip_contain_china.yaml) / [MRS ipcidr](RejectIP/sukka_reject_ip_contain_china.mrs) |
 | [RejectSupplements](RejectSupplements.yaml) | 任务 adavenue；classical；含子集，规则数按完整 YAML | 762 | 235 | 0 | [YAML classical 完整](RejectSupplements.yaml) / [YAML domain 子集 745](RejectSupplements.domain.yaml) / [MRS domain 子集 745](RejectSupplements.domain.mrs) / [YAML ipcidr 子集 13](RejectSupplements.ipcidr.yaml) / [MRS ipcidr 子集 13](RejectSupplements.ipcidr.mrs) |
