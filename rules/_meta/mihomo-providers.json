@@ -246,11 +246,6 @@
     "mrs_subset": false,
     "binary": "rules/mihomo/sukka/domainset/cdn.mrs"
   },
-  "rules/mihomo/sukka/domainset/clash_fake_ip_filter.yaml": {
-    "behavior": "domain",
-    "mrs_subset": false,
-    "binary": "rules/mihomo/sukka/domainset/clash_fake_ip_filter.mrs"
-  },
   "rules/mihomo/sukka/domainset/download.yaml": {
     "behavior": "domain",
     "mrs_subset": false,

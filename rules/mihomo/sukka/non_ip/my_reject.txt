@@ -1,14 +1,13 @@
 #########################################
 # Sukka's Ruleset - Reject (REJECT-DROP)
-# Last Updated: 2026-11-30T09:44:05.919Z
-# Size: 55
+# Last Updated: 2026-12-17T15:29:00.434Z
+# Size: 54
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
 #
-# $content-hash-v1$:fP7Jj9fM96fN0jAy5ggF9xohmMILM3HpkO-5zuTiVfo$
+# $content-hash-v1$:fF2dZGs9k4OG3nem77RSm3KIBu5DaSjcwwSAPHcG-ko$
 #########################################
-DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,pipi.cn
 DOMAIN-SUFFIX,ule.com
 DOMAIN-SUFFIX,adobe.io
@@ -53,14 +52,14 @@ DOMAIN,locationhistory-pa.googleapis.com
 DOMAIN-SUFFIX,video-zb.cloudvideocdn.taobao.com
 DOMAIN,locationhistoryaggregates-pa.googleapis.com
 DOMAIN,locationhistoryplacedetails-pa.googleapis.com
-DOMAIN-KEYWORD,bahoom
+DOMAIN-KEYWORD,-fin.meituan.com
 DOMAIN-KEYWORD,-flv.meituan.net
 DOMAIN-KEYWORD,-live.meituan.net
-DOMAIN-KEYWORD,-fin.meituan.com
-PROCESS-NAME,Tencent Lemon
-PROCESS-NAME,LemonMonitor
-PROCESS-NAME,LemonDaemon
+DOMAIN-KEYWORD,bahoom
 PROCESS-NAME,LemonAgent
+PROCESS-NAME,LemonDaemon
+PROCESS-NAME,LemonMonitor
 PROCESS-NAME,LemonService
+PROCESS-NAME,Tencent Lemon
 DST-PORT,7680
 ################## EOF ##################
