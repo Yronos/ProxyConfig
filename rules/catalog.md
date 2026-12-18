@@ -6,12 +6,12 @@
 
 | NAME | DESCRIPTION | RULES | REMOVED | SKIPPED |
 | --- | --- | ---: | ---: | ---: |
-| [mihomo](mihomo/catalog.md) | 107 个规则集，按规则计数 | 755,868 | ≥ 225,855 | 2 |
-| [sing-box](sing-box/catalog.md) | 108 个规则集，按匹配值计数 | 756,482 | ≥ 226,259 | 2 |
+| [mihomo](mihomo/catalog.md) | 107 个规则集，按规则计数 | 755,547 | ≥ 226,114 | 2 |
+| [sing-box](sing-box/catalog.md) | 108 个规则集，按匹配值计数 | 756,161 | ≥ 226,518 | 2 |
 
 ## 文本规则
 
-共 61 个文本规则文件，100,322 条规则，主动剔除 ≥ 227,258 条。
+共 61 个文本规则文件，100,355 条规则，主动剔除 ≥ 227,517 条。
 
 同一内容的不同客户端版本、依赖中间文件会分别列出，数量不代表全局去重后的规则数。原始上游快照不计入此表；REMOVED 仅统计当前任务的主动筛选，不含去重、覆盖合并及依赖任务筛选，文本 SKIPPED 为 —。
 
@@ -27,7 +27,7 @@ CIDR 集合运算无法按网段条数计算剔除数量，REMOVED 显示 —；
 | [CloudIP/huawei_non_china_ipv6.txt](CloudIP/huawei_non_china_ipv6.txt) | 任务 cloudip-huawei | 0 | — | — | [TXT](CloudIP/huawei_non_china_ipv6.txt) |
 | [CloudIP/tencent_non_china.txt](CloudIP/tencent_non_china.txt) | 任务 cloudip-tencent | 305 | — | — | [TXT](CloudIP/tencent_non_china.txt) |
 | [CloudIP/tencent_non_china_ipv6.txt](CloudIP/tencent_non_china_ipv6.txt) | 任务 cloudip-tencent | 0 | — | — | [TXT](CloudIP/tencent_non_china_ipv6.txt) |
-| [RejectDesktop.list](RejectDesktop.list) | 任务 reject-desktop | 1,981 | 149,773 | — | [LIST](RejectDesktop.list) |
+| [RejectDesktop.list](RejectDesktop.list) | 任务 reject-desktop | 1,981 | 149,919 | — | [LIST](RejectDesktop.list) |
 | [RejectIP/sukka_reject_ip_contain_china.txt](RejectIP/sukka_reject_ip_contain_china.txt) | 任务 rejectip | 147 | — | — | [TXT](RejectIP/sukka_reject_ip_contain_china.txt) |
 | [RejectIP/sukka_reject_ip_contain_china_ipv6.txt](RejectIP/sukka_reject_ip_contain_china_ipv6.txt) | 任务 rejectip | 0 | — | — | [TXT](RejectIP/sukka_reject_ip_contain_china_ipv6.txt) |
 | [RejectSupplements.list](RejectSupplements.list) | 任务 adavenue | 762 | 235 | — | [LIST](RejectSupplements.list) |
@@ -52,7 +52,7 @@ CIDR 集合运算无法按网段条数计算剔除数量，REMOVED 显示 —；
 | [lite/Twitter.list](lite/Twitter.list) | 任务 twitter | 24 | 9 | — | [LIST](lite/Twitter.list) |
 | [lite/YouTube.list](lite/YouTube.list) | 任务 youtube | 15 | 29 | — | [LIST](lite/YouTube.list) |
 | [lite/connectivity_check.list](lite/connectivity_check.list) | 任务 connectivity-check | 20 | 8 | — | [LIST](lite/connectivity_check.list) |
-| [lite/reject.list](lite/reject.list) | 任务 reject-white | 81,285 | 70,469 | — | [LIST](lite/reject.list) |
+| [lite/reject.list](lite/reject.list) | 任务 reject-white | 81,318 | 70,582 | — | [LIST](lite/reject.list) |
 | [loon/Amazon.list](loon/Amazon.list) | 任务 regional-loon-amazon | 167 | 38 | — | [LIST](loon/Amazon.list) |
 | [loon/Cloudflare.list](loon/Cloudflare.list) | 任务 regional-loon-cloudflare | 65 | 0 | — | [LIST](loon/Cloudflare.list) |
 | [loon/Facebook.list](loon/Facebook.list) | 任务 regional-loon-facebook | 563 | 7 | — | [LIST](loon/Facebook.list) |
