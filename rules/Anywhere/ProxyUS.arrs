@@ -1,7 +1,7 @@
 # NAME: ProxyUS
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: ProxyUS Rules
-# RULES: 32
+# RULES: 33
 # SKIPPED: 0
 # SOURCES:
 # - mobile/ProxyUS.list
@@ -33,6 +33,7 @@ icon-light=iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAABGdBTUEAALGPC/xhBQAAC
 2,standardnotes.com
 2,ente.io
 2,ente.com
+2,tailscale.com
 2,branch.io
 2,awswaf.com
 2,hcaptcha.com

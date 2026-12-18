@@ -1,9 +1,9 @@
 {
   "generated_for": "Anywhere Routing Rule Set",
   "total_rule_sets": 30,
-  "total_rules": 90393,
+  "total_rules": 90422,
   "total_skipped": 42,
-  "total_removed": 12,
+  "total_removed": 1,
   "removed_unknown": 0,
   "rule_sets": [
     {
@@ -11,9 +11,9 @@
       "description": "Common International AI Domain Names",
       "rules": 59,
       "skipped": 1,
-      "removed": 1,
+      "removed": 0,
       "filter": {
-        "markers_removed": 1,
+        "markers_removed": 0,
         "duplicates": 0,
         "excluded_values_removed": 0
       },
@@ -32,9 +32,9 @@
       "description": "This file contains Apple's domains using their China mainland CDN servers.",
       "rules": 159,
       "skipped": 0,
-      "removed": 1,
+      "removed": 0,
       "filter": {
-        "markers_removed": 1,
+        "markers_removed": 0,
         "duplicates": 0,
         "excluded_values_removed": 0
       },
@@ -51,9 +51,9 @@
       "description": "This file contains domains of Apple, Inc that have host service specific for the Mainland China.",
       "rules": 9,
       "skipped": 0,
-      "removed": 1,
+      "removed": 0,
       "filter": {
-        "markers_removed": 1,
+        "markers_removed": 0,
         "duplicates": 0,
         "excluded_values_removed": 0
       },
@@ -70,9 +70,9 @@
       "description": "This file contains domains of Apple, Inc.",
       "rules": 17,
       "skipped": 8,
-      "removed": 1,
+      "removed": 0,
       "filter": {
-        "markers_removed": 1,
+        "markers_removed": 0,
         "duplicates": 0,
         "excluded_values_removed": 0
       },
@@ -91,9 +91,9 @@
       "description": "Common International Domain Names",
       "rules": 1277,
       "skipped": 1,
-      "removed": 1,
+      "removed": 0,
       "filter": {
-        "markers_removed": 1,
+        "markers_removed": 0,
         "duplicates": 0,
         "excluded_values_removed": 0
       },
@@ -112,9 +112,9 @@
       "description": "This file This file contains rules for domain should be used with REJECT-NO-DROP policy.",
       "rules": 43,
       "skipped": 8,
-      "removed": 1,
+      "removed": 0,
       "filter": {
-        "markers_removed": 1,
+        "markers_removed": 0,
         "duplicates": 0,
         "excluded_values_removed": 0
       },
@@ -134,9 +134,9 @@
       "description": "The ruleset supports AD blocking, tracking protection, privacy protection, anti-phishing, anti-mining. The file contains wildcard domains from data source mentioned in /domainset/reject file.",
       "rules": 358,
       "skipped": 18,
-      "removed": 2,
+      "removed": 1,
       "filter": {
-        "markers_removed": 2,
+        "markers_removed": 1,
         "duplicates": 0,
         "excluded_values_removed": 0
       },
@@ -156,9 +156,9 @@
       "description": "This file This file contains rules for domain should be used with REJECT-DROP policy.",
       "rules": 30,
       "skipped": 1,
-      "removed": 1,
+      "removed": 0,
       "filter": {
-        "markers_removed": 1,
+        "markers_removed": 0,
         "duplicates": 0,
         "excluded_values_removed": 0
       },
@@ -175,7 +175,7 @@
     {
       "name": "Reject",
       "description": "Lite Reject Rules",
-      "rules": 81273,
+      "rules": 81302,
       "skipped": 0,
       "removed": 0,
       "filter": {
@@ -289,7 +289,7 @@
     {
       "name": "ProxyUS",
       "description": "ProxyUS Rules",
-      "rules": 32,
+      "rules": 33,
       "skipped": 0,
       "removed": 0,
       "filter": {
@@ -560,9 +560,9 @@
       "description": "Common Domestic Domain Names",
       "rules": 874,
       "skipped": 4,
-      "removed": 1,
+      "removed": 0,
       "filter": {
-        "markers_removed": 1,
+        "markers_removed": 0,
         "duplicates": 0,
         "excluded_values_removed": 0
       },
@@ -580,11 +580,11 @@
     {
       "name": "IP_Domestic",
       "description": "Common Domestic IPv4 / IPv6 Address",
-      "rules": 5148,
+      "rules": 5147,
       "skipped": 0,
-      "removed": 2,
+      "removed": 0,
       "filter": {
-        "markers_removed": 2,
+        "markers_removed": 0,
         "duplicates": 0,
         "excluded_values_removed": 0
       },
