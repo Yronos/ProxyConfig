@@ -1,6 +1,6 @@
 # mihomo Routing Rule Sets
 
-共 107 个规则集，755,547 条规则，主动剔除 ≥ 226,114 条，转换跳过 2 条。
+共 107 个规则集，755,549 条规则，主动剔除 ≥ 226,114 条，转换跳过 2 条。
 
 统计仅包含本轮构建产物；不同规则集之间未全局去重。
 
@@ -22,7 +22,7 @@ RULES 按完整 YAML 的 payload 条目计数；YAML/MRS 以及 domain/ipcidr �
 | [ForceDirect](ForceDirect.yaml) | 任务 forcedirect；domain | 22 | 0 | 0 | [YAML domain](ForceDirect.yaml) / [MRS domain](ForceDirect.mrs) |
 | [ProxyDownload](ProxyDownload.yaml) | 任务 proxydownload；domain | 27 | 0 | 0 | [YAML domain](ProxyDownload.yaml) / [MRS domain](ProxyDownload.mrs) |
 | [ProxyForum](ProxyForum.yaml) | 任务 proxyforum；domain | 28 | 0 | 0 | [YAML domain](ProxyForum.yaml) / [MRS domain](ProxyForum.mrs) |
-| [ProxyHK](ProxyHK.full.yaml) | 任务 proxyhk；classical；含子集，规则数按完整 YAML | 54 | 0 | 0 | [YAML classical 完整](ProxyHK.full.yaml) / [YAML domain 子集 53](ProxyHK.yaml) / [MRS domain 子集 53](ProxyHK.mrs) |
+| [ProxyHK](ProxyHK.full.yaml) | 任务 proxyhk；classical；含子集，规则数按完整 YAML | 56 | 0 | 0 | [YAML classical 完整](ProxyHK.full.yaml) / [YAML domain 子集 55](ProxyHK.yaml) / [MRS domain 子集 55](ProxyHK.mrs) |
 | [ProxyJP](ProxyJP.yaml) | 任务 proxyjp；domain | 17 | 0 | 0 | [YAML domain](ProxyJP.yaml) / [MRS domain](ProxyJP.mrs) |
 | [ProxyMusic](ProxyMusic.yaml) | 任务 proxymusic；domain | 41 | 0 | 0 | [YAML domain](ProxyMusic.yaml) / [MRS domain](ProxyMusic.mrs) |
 | [ProxyUS](ProxyUS.yaml) | 任务 proxyus；domain | 70 | 0 | 0 | [YAML domain](ProxyUS.yaml) / [MRS domain](ProxyUS.mrs) |

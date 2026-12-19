@@ -898,18 +898,18 @@
       }
     },
     "proxyhk": {
-      "add_type_removed": {},
-      "added": 0,
+      "input": 56,
       "duplicates": 0,
-      "input": 54,
-      "merged": 0,
-      "output": 54,
       "removed": 0,
+      "added": 0,
+      "merged": 0,
+      "output": 56,
       "type_removed": {},
+      "add_type_removed": {},
       "types": {
         "DOMAIN": 1,
         "DOMAIN-KEYWORD": 1,
-        "DOMAIN-SUFFIX": 52
+        "DOMAIN-SUFFIX": 54
       }
     },
     "proxyjp": {
@@ -926,14 +926,14 @@
       }
     },
     "proxymusic": {
-      "input": 41,
-      "duplicates": 0,
-      "removed": 0,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 41,
       "merged": 0,
       "output": 41,
+      "removed": 0,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 26,
         "DOMAIN-SUFFIX": 15
@@ -1733,8 +1733,8 @@
     },
     {
       "behavior": "classical",
-      "rule_count": 54,
       "subset": false,
+      "rule_count": 56,
       "path": "rules/mihomo/ProxyHK.full.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/ProxyHK",
@@ -1743,8 +1743,8 @@
     },
     {
       "behavior": "domain",
-      "rule_count": 53,
       "subset": true,
+      "rule_count": 55,
       "compatibility": true,
       "path": "rules/mihomo/ProxyHK.yaml",
       "app": "mihomo",
@@ -1755,8 +1755,8 @@
       "binary": "rules/mihomo/ProxyHK.mrs"
     },
     {
-      "rule_count": 54,
       "subset": false,
+      "rule_count": 56,
       "path": "rules/sing-box/ProxyHK.json",
       "app": "sing-box",
       "base": "rules/sing-box/ProxyHK",
@@ -1787,8 +1787,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 41,
+      "subset": false,
       "path": "rules/mihomo/ProxyMusic.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/ProxyMusic",
@@ -1797,8 +1797,8 @@
       "binary": "rules/mihomo/ProxyMusic.mrs"
     },
     {
-      "subset": false,
       "rule_count": 41,
+      "subset": false,
       "path": "rules/sing-box/ProxyMusic.json",
       "app": "sing-box",
       "base": "rules/sing-box/ProxyMusic",
@@ -2178,8 +2178,8 @@
     },
     {
       "behavior": "ipcidr",
-      "subset": false,
       "rule_count": 1346,
+      "subset": false,
       "path": "rules/mihomo/sukka/ip/china_ip_ipv6.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/sukka/ip/china_ip_ipv6",
@@ -3861,7 +3861,7 @@
     "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/refs/heads/master/List/non_ip/download.conf": "0dfb995b8f74970e405cf470035cf794f4c9d8bfd540a2652698a1b6aa8bf8d3",
     "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/refs/heads/master/List/non_ip/reject-no-drop.conf": "50011577451a8ea2418dec9a83a43f6d3447e2fbc9960c3d2c20c3ae5e407725",
     "rules/ProxyDownload.list": "fe5b3a4a1cdb651dc57a6278990df464a1158420627006e14c8e2d0103cf4f4c",
-    "rules/ProxyHK.list": "096ad6aefdb683e4b379c1b48d5bf7054960f9c1cb08d1950fae37bcb78411ca",
+    "rules/ProxyHK.list": "0c6f0368a3ab17f701527d33c7dace13a4e2abba967b02c5cb67fe79c33f6295",
     "rules/ProxyJP.list": "ae724500c3f26e33fea48f8f42f102568d675d386a15a70956fdc2b597c44a29",
     "rules/ProxyMusic.list": "4c4bb9a3d4fffa2f1792ddead2b3b8c737fd1ca4ec3ff53bbf2c65da20b8d7da",
     "rules/ProxyUS.list": "14f4265968f3a19be33c4b4bcecd0f4014b7e154bdb0ccb773a6f444c678efc6",
@@ -5892,18 +5892,18 @@
       "reused": 60
     },
     "convert": {
-      "built": 10,
-      "reused": 136
+      "built": 9,
+      "reused": 137
     },
     "compile": {
-      "built": 116,
-      "reused": 89
+      "built": 14,
+      "reused": 191
     }
   },
   "provenance": {
-    "source_commit": "ad6565f6e568d5fe552626235d497caf65565956",
+    "source_commit": "f9ad44c18d5a6049cf7f22c668e26d6b575a4416",
     "upstream_commit": "b16fd971dbec77d9c6787f93536b30f1e129e343",
-    "github_run_id": "50396252963",
+    "github_run_id": "50455502523",
     "github_run_attempt": "1"
   },
   "complete": true,
@@ -5985,14 +5985,14 @@
   "catalogs": {
     "rules/mihomo/catalog.md": {
       "rule_sets": 107,
-      "rules": 755547,
+      "rules": 755549,
       "skipped": 2,
       "removed": 226114,
       "removed_unknown": 5
     },
     "rules/sing-box/catalog.md": {
       "rule_sets": 108,
-      "rules": 756161,
+      "rules": 756163,
       "skipped": 2,
       "removed": 226518,
       "removed_unknown": 5
@@ -6018,7 +6018,7 @@
     "rules/RejectIP/sukka_reject_ip_contain_china.txt": "40fecbbafbb6ad297dc487f3f61fb4964a968b3ee77976662c91d7049e4e9c06",
     "rules/RejectIP/sukka_reject_ip_contain_china_ipv6.txt": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
     "rules/RejectSupplements.list": "b83e04d43fc5db628b0693d7e4ae4119006b301352b17c7eb9839e118a7ecfe8",
-    "rules/catalog.md": "36c337ef79fa263315b674f2280a5cc5f0499510bfb919241c778c94fb30d575",
+    "rules/catalog.md": "7b1ff691e8b91199fc6fe1f572930c5f05f879aed47ce8f033773bfc28f24de4",
     "rules/domainset/Apple_CDN.list": "4d9c105b8b65b6aef8d7e7dd61ab5b1e4bc4320fd6d6b539767ae6369e6b694d",
     "rules/domainset/CDN.list": "2bc6fd0a348c78b1d435c13c99f7c0d74234e99c5f37af02d19f34f6ef592b5b",
     "rules/domainset/Download.list": "dcf59e8a428a210e7551e0f7e60a6cfd1cdecdf542a36b080880db32fde470ee",
@@ -6076,9 +6076,9 @@
     "rules/mihomo/ProxyDownload.yaml": "303260cca66b3d5214c7df14eb74903705c8b3067000e33acba4813b9a7a9bfe",
     "rules/mihomo/ProxyForum.mrs": "33550d04663273267d33edd58fa7f6e111fe592bd2269cdf66c1cba4f94c500c",
     "rules/mihomo/ProxyForum.yaml": "afe1b168a09f2fe4123354bc328a38e60c80772e69782c387a439931d3b3dd4c",
-    "rules/mihomo/ProxyHK.full.yaml": "1c15e1489b66b44947c40cdab9aad366d83762bc067c2fc65a1a79c140c7e4f8",
-    "rules/mihomo/ProxyHK.mrs": "9137cd33a343c30f4a7e2d7c1d2b541b797415d35985b546628310591d9a720d",
-    "rules/mihomo/ProxyHK.yaml": "46eb4ee68eceeb847db0829f3a3f9620d3461e6dfb491d979ca07a0f988a2a90",
+    "rules/mihomo/ProxyHK.full.yaml": "c6f3735fb6f390d0eb060d0eee7437e28ee291fe3ad150cc7076085ca561b36b",
+    "rules/mihomo/ProxyHK.mrs": "f364534af630944fa12136f4ac2a3ff0b22cf3391ddc260c40b6201009812b83",
+    "rules/mihomo/ProxyHK.yaml": "57dc25c7a78cd24393a7626d95725456778dcd1b1e7452bafeebd2849d9208a3",
     "rules/mihomo/ProxyJP.mrs": "6e127c1a78deed50df42e66d11e6e56c0ed05a74070cfc83100e0c55638642e8",
     "rules/mihomo/ProxyJP.yaml": "a44e6b7e1af3e7acbaf8a09ae0d775907a0634d40f55ea6203756206997a4937",
     "rules/mihomo/ProxyMusic.mrs": "e328d9cb6bce35c8ffc7f8760922bdfb6b7f8f435b52e4cb8f671cdfde1c05b1",
@@ -6095,7 +6095,7 @@
     "rules/mihomo/RejectSupplements.ipcidr.yaml": "3eaacae86cb69343bfc908ae18cecee301db67927883bad65d2c3ebb3780d131",
     "rules/mihomo/RejectSupplements.yaml": "89ca615293ca6b3cf65250dc7c6a5be3c92c28dcaab9675c4b4a4bd2d1976fd5",
     "rules/mihomo/YouTube.list": "5168cec08d2f3817f317103b1faf2108218466d315fad2ea7416ba9469f101ed",
-    "rules/mihomo/catalog.md": "6eaa5b2e1a9dd9b09202510f46a0ee497c278de869e7d9e2fe75273a8554d1e1",
+    "rules/mihomo/catalog.md": "ce76f3e43b1c96fc7f4daac02582363270a495951cd32cbd22bbdf2d52d03a82",
     "rules/mihomo/cf_preferred.mrs": "d31c72bfd93da913ffb43755d27d8ac6066b07f3d9402cdcea7192c115acb213",
     "rules/mihomo/cf_preferred.yaml": "350df7d7e383b2038790820bb594780f006bd1db7c85c1db273b2f6f11cad260",
     "rules/mihomo/lite/AI.mrs": "acddbd3768127a67c1e021709e5bdcf93908f24ad11bc1e814c0e925bcca0bcc",
@@ -6406,8 +6406,8 @@
     "rules/sing-box/ProxyDownload.srs": "ab85e34d1dbd3d742177bf4987f2e072f0f42c4517f1fc536f65525ffe86a571",
     "rules/sing-box/ProxyForum.json": "fc406720b9fe59ede77f61fee0871f858e9d535d5a13293ad1b915f091ab35c4",
     "rules/sing-box/ProxyForum.srs": "c7fbd8d20b7715d83a15d2bcc94ac25080119447b3b5831de6da30e9f5d7dd18",
-    "rules/sing-box/ProxyHK.json": "47586cfd94eb87e60ca3697d04b7cf37aa7c24a10712dffca5d7071d2757dc36",
-    "rules/sing-box/ProxyHK.srs": "f7a8dcf611e95fabef207b18057d62dd8196171a52d0553ba7d312b6ffed29f9",
+    "rules/sing-box/ProxyHK.json": "ffba50a320a09058c65e5305df0770b13fc480ae3288e2c75eb5f1ab384d0fc7",
+    "rules/sing-box/ProxyHK.srs": "5abc240d6bd4f7adc4279ae0e077dfb31405598398a609ee0d4f427c9d362d0b",
     "rules/sing-box/ProxyJP.json": "43d0e38fc45e35f444c1bbf86d8a7ffbc96b79cc1d0f30dee733d40bcb218988",
     "rules/sing-box/ProxyJP.srs": "8d420cc9ef16c32d21ca423e9d42020b45ab73954251c236af87d7668bf56dad",
     "rules/sing-box/ProxyMusic.json": "035afa53fd92259dc2957543dbf12f9030cfc7db657cb4d0e8daec559b9c27e8",
@@ -6422,7 +6422,7 @@
     "rules/sing-box/RejectSupplements.srs": "19b18980ffc708d72eda7822f746bef59b353244fd369da9ed0857f16c67c07f",
     "rules/sing-box/YouTube.json": "5feff25b2d478e4a98bc3892c7ef7dd8ef0363d876a157b1a7fabb4a1da84f4c",
     "rules/sing-box/YouTube.srs": "615718914b4cce051498e039bc3045ed4f225c328673aed51d40c95eaec6b87f",
-    "rules/sing-box/catalog.md": "c93172928f8f611d67947f9c69b33f85e2fff7469e5f02c08a56deb7464c45c4",
+    "rules/sing-box/catalog.md": "fa6913bad25fad4f59943245f415e13433930d7ca3856937fb965a1eb452daa4",
     "rules/sing-box/cf_preferred.json": "b7c17840091c07e36f02231e029643d4c0dd25f9014d2e2ed01a1ceb5e48a60c",
     "rules/sing-box/cf_preferred.srs": "970d1eea764b400ebdc713b7314ec1cdb116b03de22d7016e97669cb6f8fb6a2",
     "rules/sing-box/lite/AI.json": "8847ed98b622c8d2fa1104d297f2451f9887685653e1a4a855cee19105e1c4b0",
@@ -6612,5 +6612,5 @@
     "rules/surge/original/Google.list": "4b08fd3ef47e2668d2a4bb79777773e2408394fdda60ac36014e1a4d3456ba6f",
     "rules/surge/original/YouTube.list": "42274e143447066e26e1ebbf21ae03ce6efb40827f41e2775a84fb16d390713d"
   },
-  "elapsed_seconds": 31.53
+  "elapsed_seconds": 20.765
 }
