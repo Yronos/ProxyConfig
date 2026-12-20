@@ -1,7 +1,7 @@
 {
   "generated_for": "Anywhere Routing Rule Set",
   "total_rule_sets": 30,
-  "total_rules": 90495,
+  "total_rules": 90515,
   "total_skipped": 42,
   "total_removed": 1,
   "removed_unknown": 0,
@@ -175,7 +175,7 @@
     {
       "name": "Reject",
       "description": "Lite Reject Rules",
-      "rules": 81318,
+      "rules": 81356,
       "skipped": 0,
       "removed": 0,
       "filter": {
@@ -194,7 +194,7 @@
     {
       "name": "ForceDirect",
       "description": "ForceDirect Rules",
-      "rules": 18,
+      "rules": 17,
       "skipped": 0,
       "removed": 0,
       "filter": {
@@ -580,7 +580,7 @@
     {
       "name": "IP_Domestic",
       "description": "Common Domestic IPv4 / IPv6 Address",
-      "rules": 5202,
+      "rules": 5185,
       "skipped": 0,
       "removed": 0,
       "filter": {
