@@ -786,7 +786,8 @@
         "outbound": "🇨🇳CN"
       },
       {
-        "action": "resolve"
+        "action": "resolve",
+        "route_only": true
         //"client_subnet": "1.1.1.1/32"
       },
       //{
