@@ -617,16 +617,16 @@
       }
     },
     "domestic": {
-      "add_type_removed": {},
-      "added": 0,
-      "duplicates": 0,
       "input": 878,
+      "duplicates": 0,
+      "removed": 10,
+      "added": 0,
       "merged": 0,
       "output": 868,
-      "removed": 10,
       "type_removed": {
         "USER-AGENT": 3
       },
+      "add_type_removed": {},
       "types": {
         "DOMAIN": 28,
         "DOMAIN-SUFFIX": 839,
@@ -650,14 +650,14 @@
       }
     },
     "forcedirect": {
-      "add_type_removed": {},
-      "added": 0,
-      "duplicates": 0,
       "input": 22,
+      "duplicates": 0,
+      "removed": 0,
+      "added": 0,
       "merged": 0,
       "output": 22,
-      "removed": 0,
       "type_removed": {},
+      "add_type_removed": {},
       "types": {
         "DOMAIN": 1,
         "DOMAIN-SUFFIX": 21
@@ -898,14 +898,14 @@
       }
     },
     "proxyhk": {
-      "input": 56,
-      "duplicates": 0,
-      "removed": 0,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 56,
       "merged": 0,
       "output": 56,
+      "removed": 0,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 1,
         "DOMAIN-KEYWORD": 1,
@@ -1541,8 +1541,8 @@
     },
     {
       "behavior": "domain",
-      "rule_count": 22,
       "subset": false,
+      "rule_count": 22,
       "path": "rules/mihomo/ForceDirect.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/ForceDirect",
@@ -1551,8 +1551,8 @@
       "binary": "rules/mihomo/ForceDirect.mrs"
     },
     {
-      "rule_count": 22,
       "subset": false,
+      "rule_count": 22,
       "path": "rules/sing-box/ForceDirect.json",
       "app": "sing-box",
       "base": "rules/sing-box/ForceDirect",
@@ -1733,8 +1733,8 @@
     },
     {
       "behavior": "classical",
-      "subset": false,
       "rule_count": 56,
+      "subset": false,
       "path": "rules/mihomo/ProxyHK.full.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/ProxyHK",
@@ -1743,8 +1743,8 @@
     },
     {
       "behavior": "domain",
-      "subset": true,
       "rule_count": 55,
+      "subset": true,
       "compatibility": true,
       "path": "rules/mihomo/ProxyHK.yaml",
       "app": "mihomo",
@@ -1755,8 +1755,8 @@
       "binary": "rules/mihomo/ProxyHK.mrs"
     },
     {
-      "subset": false,
       "rule_count": 56,
+      "subset": false,
       "path": "rules/sing-box/ProxyHK.json",
       "app": "sing-box",
       "base": "rules/sing-box/ProxyHK",
@@ -3851,7 +3851,7 @@
     "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/refs/heads/master/List/domainset/cdn.conf": "3eecf3e62a29461a9e764c14a99f116515b8c31680f417a96a4db91273b98350",
     "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/refs/heads/master/List/domainset/download.conf": "227a08c667cec2ec1d7d8254bda53ad9bfc47432103d2bb198b04446f3f8dabc",
     "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/refs/heads/master/List/non_ip/domestic.conf": "4dbdd0c96a5469bc8edb84f9b8adce7429d0d35ef14654b736c3e2c5e744676e",
-    "rules/ForceDirect.list": "016367b98dc4444ba5a0cea170b665489da9d32faaae73ff2c36447c6b3b3c26",
+    "rules/ForceDirect.list": "9c0c7f6ca7fc71414287ef141ee22a9cd88dd1e23c551f63ae4125b4c9e610bc",
     "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/refs/heads/master/List/non_ip/global.conf": "8dc7d11d7ef2bc1e600001be99aa15bf95bf4752362a9ffcfd7c32a7df13626c",
     "rules/ProxyForum.list": "2d9529ccd1df075c6218510eb9519c6c2ba2e211c0ed5f3591073dcdb12753b9",
     "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/refs/heads/master/List/non_ip/lan.conf": "4180d9c0df2436828a6e0b550e3a0e57b4cd3e2de79cfc56f70271998dcec5ee",
@@ -5888,8 +5888,8 @@
   ],
   "incremental": {
     "filter": {
-      "built": 8,
-      "reused": 60
+      "built": 9,
+      "reused": 59
     },
     "convert": {
       "built": 9,
@@ -5901,9 +5901,9 @@
     }
   },
   "provenance": {
-    "source_commit": "5a68e71e7207fba4f1056b4c9d47065ca4c5b804",
+    "source_commit": "8ee7b6ceb0fb895439ee4f2fb141e0a671cbb849",
     "upstream_commit": "277412ba4899223775b3294db921a1bbf1e20270",
-    "github_run_id": "50540339831",
+    "github_run_id": "50593925156",
     "github_run_attempt": "1"
   },
   "complete": true,
@@ -6069,8 +6069,8 @@
     "rules/mihomo/DirectSupplements.mrs": "98e8f6677c4c031f04fda8309e1e0b7c2a7ba6f514e59a48d39e867af984d835",
     "rules/mihomo/DirectSupplements.yaml": "31ea3a3dd3f0a9f17fc10d4408674cafc8847bf61150a82d2502351f82a55951",
     "rules/mihomo/Facebook.list": "dea8ce52a1006329d2b7ba16a675939c641b6057c605f59ca760f79bbb68acc4",
-    "rules/mihomo/ForceDirect.mrs": "a3cf3eddea38c7c568b8d60df55d5ea7a21a9b4bb05242b9d600201544475026",
-    "rules/mihomo/ForceDirect.yaml": "069f392ab9c34e6aded0ffce0a63c8aa9a4497fabad9f3f7ebc8ab58fb809736",
+    "rules/mihomo/ForceDirect.mrs": "b0f1ba992793ead0a410518f9e6baf1f60b12d58c264a47b97d7cacb6149042d",
+    "rules/mihomo/ForceDirect.yaml": "c8d4049fe483c82f8113e3a44d943c554523e80fdd1c1a2f24ee28ac046e8d4a",
     "rules/mihomo/Google.list": "8e8c7e06088fafd3e96fd1e2fda1f09a7fd886b700fd8d8f748416cc23250516",
     "rules/mihomo/ProxyDownload.mrs": "560b70d496d968931e559ee6a10d68976f1b33263fbf082a71aa422fec31fbc7",
     "rules/mihomo/ProxyDownload.yaml": "303260cca66b3d5214c7df14eb74903705c8b3067000e33acba4813b9a7a9bfe",
@@ -6398,8 +6398,8 @@
     "rules/sing-box/CloudIP/tencent_non_china.srs": "0f6aea0ad9f7efcabb0fa9bcd27862306e26d49d9e0ab62756df3e2c343078de",
     "rules/sing-box/DirectSupplements.json": "cb850891311464f9b7cf4f135ce1d991e24e6c421933c33b50517e2e5c12c136",
     "rules/sing-box/DirectSupplements.srs": "cb43b1c402be3bf8d646275c00623dd9c59be05fe4adf65e9c1332ae140acd58",
-    "rules/sing-box/ForceDirect.json": "bf254ae502c2fdf9041fa469c928dd6542fb378a10208d2ab33988c72d5e3869",
-    "rules/sing-box/ForceDirect.srs": "940f384330c02995b757ef365dd2be4c688e24884686369062f9602d48c815fe",
+    "rules/sing-box/ForceDirect.json": "a9ec395673e8e86e1516e98a912852637638234ecae780fb65079f6127bf42c7",
+    "rules/sing-box/ForceDirect.srs": "bde7257c1c6297b66bb08e113b2ac3764374960d91a2cc1a33700631a58722f2",
     "rules/sing-box/Google.json": "cb00d3e65f6f0eada8c28bf90467663ebc218643b50a5ba808271c5456ff770a",
     "rules/sing-box/Google.srs": "b93ce3441aebdf89aaa9a57750255d4a3bc8ef72fd88c212e3dbee4a0a2cef69",
     "rules/sing-box/ProxyDownload.json": "fe57bf45a62679d5eb6192083497efd3cf8511ec0f582367107898652d5737f3",
@@ -6612,5 +6612,5 @@
     "rules/surge/original/Google.list": "4b08fd3ef47e2668d2a4bb79777773e2408394fdda60ac36014e1a4d3456ba6f",
     "rules/surge/original/YouTube.list": "42274e143447066e26e1ebbf21ae03ce6efb40827f41e2775a84fb16d390713d"
   },
-  "elapsed_seconds": 21.466
+  "elapsed_seconds": 24.885
 }
