@@ -13,9 +13,9 @@ enabled:
 sources:
   - # 一个输入源：path / url / job 只填写其中一个。
     # HTTP(S) 输入 URL；与 path、job 互斥。 默认：三选一。
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/GitHub/GitHub.list
+    url:
     # 仓库内路径；full 中若有任务生成该路径，自动引用本轮结果。 默认：三选一。
-    path:
+    path: rules/manual/GitHub.list
     # 引用任务 ID，自动先执行依赖；不能构成环。 默认：三选一。
     job:
     # rules / domainset / cidr / auto；job 结果已解析，不再次解析。 默认：rules。
@@ -60,12 +60,6 @@ remove:
   types:
   # 精确删除的规则字符串；默认按类型和值，filter.exact_match=line 则区分全部字段与大小写。 默认：[]。
   rules:
-  - DOMAIN-SUFFIX,atom.io
-  - DOMAIN-SUFFIX,github-atom-io-herokuapp-com.freetls.fastly.net
-  - DOMAIN-SUFFIX,github-avatars.oss-cn-hongkong.aliyuncs.com
-  - DOMAIN-SUFFIX,github-cloud.s3.amazonaws.com
-  - DOMAIN-SUFFIX,rawgit.com
-  - DOMAIN-KEYWORD,github
   # 渲染后的规则文本包含任意项则删除，不区分大小写；空白项忽略。 默认：[]。
   contains: []
   # 规则值的标记删除，匹配前小写并去 -_.；空白项忽略。 默认：[]。
@@ -82,8 +76,8 @@ add:
 convert:
   # mihomo/sing-box 到输出基础路径的映射，不带扩展名；某客户端留空则不生成该客户端。 默认：{}。
   outputs:
-    mihomo: rules/mihomo/lite/GitHub
-    sing-box: rules/sing-box/lite/GitHub
+    mihomo: rules/mihomo/manual/GitHub
+    sing-box: rules/sing-box/manual/GitHub
   # 是否参与 --profile local；有 output 时读取仓库已存在的 output 快照，不重新筛选。无 output 时直接处理自身输入。完整处理请用 full。 默认：false。
   local: true
   # 可选的转换阶段二次过滤，使用 filter 表的 API 字段；通常留空，日常增删统一写任务顶层 filter/remove/add。 默认：{}。

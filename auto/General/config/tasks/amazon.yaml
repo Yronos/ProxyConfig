@@ -15,7 +15,7 @@ sources:
     # HTTP(S) 输入 URL；与 path、job 互斥。 默认：三选一。
     url:
     # 仓库内路径；full 中若有任务生成该路径，自动引用本轮结果。 默认：三选一。
-    path: rules/non_ip/Amazon.list
+    path: rules/manual/Amazon.list
     # 引用任务 ID，自动先执行依赖；不能构成环。 默认：三选一。
     job:
     # rules / domainset / cidr / auto；job 结果已解析，不再次解析。 默认：rules。
@@ -27,14 +27,14 @@ sources:
 references: []
 
 # 可留空；填写则保存处理后的规则文本，含扩展名，相对隔离输出根。纯转换无需中间文件。 默认：不写 LIST/TXT。
-output: rules/lite/Amazon.list
+output:
 
 # 筛选、去重和改写选项；见 task_filter。留空仍执行精确去重。 默认：{}。
 filter:
   # 配置加载时引用 policies.yaml 策略，同名字段覆盖预设；预设不得递归引用。直接 Python API 须传展开后的策略。 默认：无。
   preset:
   # exact 精确剔除参照；covered 只留覆盖项；uncovered 剔除覆盖项；suffix_allow/suffix_deny 按后缀；regional 区域策略。 默认：exact。
-  mode: exact
+  mode:
   # value 按规范化后的类型和值；line 按完整有效源行匹配，保留大小写、逗号空格、全部选项/策略字段差异。忽略首尾空白和注释。用于 references 的 exact 及 remove.rules。 默认：value。
   exact_match:
   # 任务 LIST 输出保留选中源行文本；不复制参照行。通常与 exact_match=line 同用。客户端转换仍用规范化规则；手动改写项使用新规则文本。 默认：false。
@@ -48,7 +48,7 @@ filter:
   # 将列表中值完全相等的 DOMAIN-SUFFIX 改为 DOMAIN。 默认：[]。
   suffix_to_domain:
   # 最终按 render 文本排序；否则保留先出现的顺序。 默认：false。
-  sort: false
+  sort:
   # 可选覆盖合并：在最终去重后删除被现有 DOMAIN-SUFFIX 或更大 CIDR 完整覆盖的项。默认不合并；不创建更宽后缀、不合并关键词/正则、不跨选项或策略尾字段合并。 默认：false。
   merge_covered:
 
@@ -56,18 +56,10 @@ filter:
 remove:
   # 删除被这些完整规则覆盖的源项。可与 rules/types 并用，不改变 references 的 mode。覆盖类型范围由 filter.coverage_scope 控制。 默认：[]。
   coverage:
-  - DOMAIN-SUFFIX,cn
   # 本任务整类删除，类型不区分大小写并识别别名；* 删除所有类型。 默认：[]。
   types:
-  - USER-AGENT
-  - PROCESS-NAME
   # 精确删除的规则字符串；默认按类型和值，filter.exact_match=line 则区分全部字段与大小写。 默认：[]。
   rules:
-  - DOMAIN-SUFFIX,aboutamazon.eu
-  - DOMAIN-SUFFIX,amazon.red
-  - DOMAIN-SUFFIX,amazonpay.in
-  - DOMAIN-SUFFIX,yamaxun
-  - DOMAIN-SUFFIX,yamaxun.com
   # 渲染后的规则文本包含任意项则删除，不区分大小写；空白项忽略。 默认：[]。
   contains:
   # 规则值的标记删除，匹配前小写并去 -_.；空白项忽略。 默认：[]。
@@ -77,16 +69,15 @@ remove:
 add:
   # 过滤和改写后追加，最终去重；类型删除对追加同样生效。 默认：[]。
   rules:
-  - DOMAIN-SUFFIX,amazon.dev
   # false 使追加项接受普通排除判断；regional 和 suffix_to_domain 不对追加重新运行。 默认：true。
-  overrides_exclude: true
+  overrides_exclude:
 
 # 同一处理结果的客户端输出；留空不转换，见 task_convert。 默认：{}。
 convert:
   # mihomo/sing-box 到输出基础路径的映射，不带扩展名；某客户端留空则不生成该客户端。 默认：{}。
   outputs:
-    mihomo: rules/mihomo/lite/Amazon
-    sing-box: rules/sing-box/lite/Amazon
+    mihomo: rules/mihomo/manual/Amazon
+    sing-box: rules/sing-box/manual/Amazon
   # 是否参与 --profile local；有 output 时读取仓库已存在的 output 快照，不重新筛选。无 output 时直接处理自身输入。完整处理请用 full。 默认：false。
   local: true
   # 可选的转换阶段二次过滤，使用 filter 表的 API 字段；通常留空，日常增删统一写任务顶层 filter/remove/add。 默认：{}。
