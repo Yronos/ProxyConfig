@@ -692,17 +692,17 @@
       },
       {
         "action": "route",
-        "rule_set": ["twitter_non_ip"],
+        "rule_set": ["Twitter"],
         "outbound": "Twitter"
       },
       {
         "action": "route",
-        "rule_set": ["steam-geosite"],
+        "rule_set": ["Steam"],
         "outbound": "Game"
       },
       {
         "action": "route",
-        "rule_set": ["epicgames-geosite"],
+        "rule_set": ["Epic"],
         "outbound": "Game"
       },
       {
@@ -712,17 +712,12 @@
       },
       {
         "action": "route",
-        "domain_keyword": "emby",
-        "outbound": "Emby"
-      },
-      {
-        "action": "route",
         "rule_set": ["Bahamut"],
         "outbound": "Bahamut"
       },
       {
         "action": "route",
-        "rule_set": ["spotify-geosite"],
+        "rule_set": ["Spotify"],
         "outbound": "Spotify"
       },
       {
@@ -752,12 +747,12 @@
       },
       {
         "action": "route",
-        "rule_set": ["cloudflare_non_ip"],
+        "rule_set": ["Cloudflare"],
         "outbound": "Cloudflare"
       },
       {
         "action": "route",
-        "rule_set": ["amazon_non_ip"],
+        "rule_set": ["Amazon"],
         "outbound": "Amazon"
       },
       {
@@ -980,7 +975,7 @@
       {
         "tag": "GitHub",
         "type": "remote",
-        "url": "https://raw.githubusercontent.com/Yronos/ProxyConfig/refs/heads/main/rules/sing-box/lite/GitHub.srs",
+        "url": "https://raw.githubusercontent.com/Yronos/ProxyConfig/refs/heads/main/rules/sing-box/manual-source/GitHub.srs",
         "format": "binary",
         "http_client": "download-http_clients",
         "update_interval": "1d"
@@ -1004,7 +999,7 @@
       {
         "tag": "YouTube",
         "type": "remote",
-        "url": "https://raw.githubusercontent.com/Yronos/ProxyConfig/refs/heads/main/rules/sing-box/lite/YouTube.srs",
+        "url": "https://raw.githubusercontent.com/Yronos/ProxyConfig/refs/heads/main/rules/sing-box/manual-source/YouTube.srs",
         "format": "binary",
         "http_client": "download-http_clients",
         "update_interval": "1d"
@@ -1012,7 +1007,7 @@
       {
         "tag": "Google",
         "type": "remote",
-        "url": "https://raw.githubusercontent.com/Yronos/ProxyConfig/refs/heads/main/rules/sing-box/lite/Google.srs",
+        "url": "https://raw.githubusercontent.com/Yronos/ProxyConfig/refs/heads/main/rules/sing-box/manual-source/Google.srs",
         "format": "binary",
         "http_client": "download-http_clients",
         "update_interval": "1d"
@@ -1036,15 +1031,15 @@
       {
         "tag": "Discord",
         "type": "remote",
-        "url": "https://raw.githubusercontent.com/Yronos/ProxyConfig/refs/heads/main/rules/sing-box/lite/Discord.srs",
+        "url": "https://raw.githubusercontent.com/Yronos/ProxyConfig/refs/heads/main/rules/sing-box/manual-source/Discord.srs",
         "format": "binary",
         "http_client": "download-http_clients",
         "update_interval": "1d"
       },
       {
-        "tag": "twitter_non_ip",
+        "tag": "Twitter",
         "type": "remote",
-        "url": "https://raw.githubusercontent.com/Yronos/ProxyConfig/refs/heads/main/rules/sing-box/lite/Twitter.srs",
+        "url": "https://raw.githubusercontent.com/Yronos/ProxyConfig/refs/heads/main/rules/sing-box/manual-source/X.srs",
         "format": "binary",
         "http_client": "download-http_clients",
         "update_interval": "1d"
@@ -1068,15 +1063,15 @@
       {
         "tag": "Meta",
         "type": "remote",
-        "url": "https://raw.githubusercontent.com/Yronos/ProxyConfig/refs/heads/main/rules/sing-box/lite/Meta.srs",
+        "url": "https://raw.githubusercontent.com/Yronos/ProxyConfig/refs/heads/main/rules/sing-box/manual-source/Meta.srs",
         "format": "binary",
         "http_client": "download-http_clients",
         "update_interval": "1d"
       },
       {
-        "tag": "spotify-geosite",
+        "tag": "Spotify",
         "type": "remote",
-        "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@sing/geo/geosite/spotify.srs",
+        "url": "https://raw.githubusercontent.com/Yronos/ProxyConfig/refs/heads/main/rules/sing-box/manual-source/Spotify.srs",
         "format": "binary",
         "http_client": "download-http_clients",
         "update_interval": "1d"
@@ -1092,23 +1087,23 @@
       {
         "tag": "Bahamut",
         "type": "remote",
-        "url": "https://raw.githubusercontent.com/Yronos/ProxyConfig/refs/heads/main/rules/sing-box/Bahamut.srs",
+        "url": "https://raw.githubusercontent.com/Yronos/ProxyConfig/refs/heads/main/rules/sing-box/manual-source/Bahamut.srs",
         "format": "binary",
         "http_client": "download-http_clients",
         "update_interval": "1d"
       },
       {
-        "tag": "steam-geosite",
+        "tag": "Steam",
         "type": "remote",
-        "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@sing/geo/geosite/steam.srs",
+        "url": "https://raw.githubusercontent.com/Yronos/ProxyConfig/refs/heads/main/rules/sing-box/manual-source/Steam.srs",
         "format": "binary",
         "http_client": "download-http_clients",
         "update_interval": "1d"
       },
       {
-        "tag": "epicgames-geosite",
+        "tag": "Epic",
         "type": "remote",
-        "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@sing/geo/geosite/epicgames.srs",
+        "url": "https://raw.githubusercontent.com/Yronos/ProxyConfig/refs/heads/main/rules/sing-box/manual-source/Epic.srs",
         "format": "binary",
         "http_client": "download-http_clients",
         "update_interval": "1d"
@@ -1138,17 +1133,17 @@
       //  "update_interval": "1d"
       //},
       {
-        "tag": "cloudflare_non_ip",
+        "tag": "Cloudflare",
         "type": "remote",
-        "url": "https://raw.githubusercontent.com/Yronos/ProxyConfig/refs/heads/main/rules/sing-box/lite/Cloudflare.srs",
+        "url": "https://raw.githubusercontent.com/Yronos/ProxyConfig/refs/heads/main/rules/sing-box/manual-source/Cloudflare.srs",
         "format": "binary",
         "http_client": "download-http_clients",
         "update_interval": "1d"
       },
       {
-        "tag": "amazon_non_ip",
+        "tag": "Amazon",
         "type": "remote",
-        "url": "https://raw.githubusercontent.com/Yronos/ProxyConfig/refs/heads/main/rules/sing-box/lite/Amazon.srs",
+        "url": "https://raw.githubusercontent.com/Yronos/ProxyConfig/refs/heads/main/rules/sing-box/manual-source/Amazon.srs",
         "format": "binary",
         "http_client": "download-http_clients",
         "update_interval": "1d"
