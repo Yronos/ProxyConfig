@@ -335,12 +335,6 @@
     },
     {
       "type": "selector",
-      "tag": "Emby",
-      "interrupt_exist_connections": true,
-      "outbounds": ["Selector", "🇭🇰HK", "🇹🇼TW", "🇯🇵JP", "🇸🇬SG", "🇺🇸US", "🇨🇳CN"]
-    },
-    {
-      "type": "selector",
       "tag": "AI",
       "interrupt_exist_connections": true,
       "outbounds": []
