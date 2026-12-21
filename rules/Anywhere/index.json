@@ -1,7 +1,7 @@
 {
   "generated_for": "Anywhere Routing Rule Set",
   "total_rule_sets": 30,
-  "total_rules": 90515,
+  "total_rules": 90519,
   "total_skipped": 42,
   "total_removed": 1,
   "removed_unknown": 0,
@@ -175,7 +175,7 @@
     {
       "name": "Reject",
       "description": "Lite Reject Rules",
-      "rules": 81356,
+      "rules": 81387,
       "skipped": 0,
       "removed": 0,
       "filter": {
@@ -422,7 +422,7 @@
     {
       "name": "Meta",
       "description": "Lite Meta Rules",
-      "rules": 43,
+      "rules": 44,
       "skipped": 0,
       "removed": 0,
       "filter": {
@@ -580,7 +580,7 @@
     {
       "name": "IP_Domestic",
       "description": "Common Domestic IPv4 / IPv6 Address",
-      "rules": 5185,
+      "rules": 5157,
       "skipped": 0,
       "removed": 0,
       "filter": {
