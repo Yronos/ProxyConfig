@@ -1,6 +1,6 @@
 # mihomo Routing Rule Sets
 
-共 107 个规则集，754,539 条规则，主动剔除 ≥ 225,878 条，转换跳过 1 条。
+共 110 个规则集，754,583 条规则，主动剔除 ≥ 225,878 条，转换跳过 1 条。
 
 统计仅包含本轮构建产物；不同规则集之间未全局去重。
 
@@ -43,11 +43,14 @@ RULES 按完整 YAML 的 payload 条目计数；YAML/MRS 以及 domain/ipcidr �
 | [manual-source/Bahamut](manual-source/Bahamut.yaml) | 任务 bahamut；domain | 5 | 0 | 0 | [YAML domain](manual-source/Bahamut.yaml) / [MRS domain](manual-source/Bahamut.mrs) |
 | [manual-source/Cloudflare](manual-source/Cloudflare.yaml) | 任务 cloudflare；domain | 17 | 0 | 0 | [YAML domain](manual-source/Cloudflare.yaml) / [MRS domain](manual-source/Cloudflare.mrs) |
 | [manual-source/Discord](manual-source/Discord.yaml) | 任务 discord；domain | 14 | 0 | 0 | [YAML domain](manual-source/Discord.yaml) / [MRS domain](manual-source/Discord.mrs) |
+| [manual-source/Epic](manual-source/Epic.yaml) | 任务 epic；domain | 9 | 0 | 0 | [YAML domain](manual-source/Epic.yaml) / [MRS domain](manual-source/Epic.mrs) |
 | [manual-source/GitHub](manual-source/GitHub.yaml) | 任务 github；domain | 17 | 0 | 0 | [YAML domain](manual-source/GitHub.yaml) / [MRS domain](manual-source/GitHub.mrs) |
 | [manual-source/Google](manual-source/Google.yaml) | 任务 google；domain | 30 | 0 | 0 | [YAML domain](manual-source/Google.yaml) / [MRS domain](manual-source/Google.mrs) |
 | [manual-source/Meta](manual-source/Meta.yaml) | 任务 meta；domain | 27 | 0 | 0 | [YAML domain](manual-source/Meta.yaml) / [MRS domain](manual-source/Meta.mrs) |
 | [manual-source/Reddit](manual-source/Reddit.yaml) | 任务 reddit；domain | 8 | 0 | 0 | [YAML domain](manual-source/Reddit.yaml) / [MRS domain](manual-source/Reddit.mrs) |
-| [manual-source/Twitter](manual-source/Twitter.yaml) | 任务 x；domain | 5 | 0 | 0 | [YAML domain](manual-source/Twitter.yaml) / [MRS domain](manual-source/Twitter.mrs) |
+| [manual-source/Spotify](manual-source/Spotify.yaml) | 任务 spotify；domain | 14 | 0 | 0 | [YAML domain](manual-source/Spotify.yaml) / [MRS domain](manual-source/Spotify.mrs) |
+| [manual-source/Steam](manual-source/Steam.yaml) | 任务 steam；domain | 21 | 0 | 0 | [YAML domain](manual-source/Steam.yaml) / [MRS domain](manual-source/Steam.mrs) |
+| [manual-source/X](manual-source/X.yaml) | 任务 x；domain | 5 | 0 | 0 | [YAML domain](manual-source/X.yaml) / [MRS domain](manual-source/X.mrs) |
 | [manual-source/YouTube](manual-source/YouTube.yaml) | 任务 youtube；domain | 13 | 0 | 0 | [YAML domain](manual-source/YouTube.yaml) / [MRS domain](manual-source/YouTube.mrs) |
 | [sukka/domainset/apple_cdn](sukka/domainset/apple_cdn.yaml) | Sukka 上游转换；domain | 159 | 0 | 0 | [YAML domain](sukka/domainset/apple_cdn.yaml) / [MRS domain](sukka/domainset/apple_cdn.mrs) / [原始 TXT](sukka/domainset/apple_cdn.txt) |
 | [sukka/domainset/cdn](sukka/domainset/cdn.yaml) | Sukka 上游转换；domain | 4,703 | 0 | 0 | [YAML domain](sukka/domainset/cdn.yaml) / [MRS domain](sukka/domainset/cdn.mrs) / [原始 TXT](sukka/domainset/cdn.txt) |

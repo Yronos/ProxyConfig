@@ -282,14 +282,14 @@
       }
     },
     "amazon": {
-      "input": 18,
-      "duplicates": 0,
-      "removed": 0,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 18,
       "merged": 0,
       "output": 18,
+      "removed": 0,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 1,
         "DOMAIN-SUFFIX": 17
@@ -325,14 +325,14 @@
       }
     },
     "bahamut": {
-      "input": 5,
-      "duplicates": 0,
-      "removed": 0,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 5,
       "merged": 0,
       "output": 5,
+      "removed": 0,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 3,
         "DOMAIN-SUFFIX": 2
@@ -395,14 +395,14 @@
       }
     },
     "cloudflare": {
-      "input": 17,
-      "duplicates": 0,
-      "removed": 0,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 17,
       "merged": 0,
       "output": 17,
+      "removed": 0,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 4,
         "DOMAIN-SUFFIX": 13
@@ -525,14 +525,14 @@
       }
     },
     "discord": {
-      "input": 14,
-      "duplicates": 0,
-      "removed": 0,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 14,
       "merged": 0,
       "output": 14,
+      "removed": 0,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 1,
         "DOMAIN-SUFFIX": 13
@@ -596,6 +596,20 @@
         "DOMAIN-WILDCARD": 1
       }
     },
+    "epic": {
+      "input": 9,
+      "duplicates": 0,
+      "removed": 0,
+      "added": 0,
+      "merged": 0,
+      "output": 9,
+      "type_removed": {},
+      "add_type_removed": {},
+      "types": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 8
+      }
+    },
     "forcedirect": {
       "add_type_removed": {},
       "added": 0,
@@ -611,30 +625,30 @@
       }
     },
     "github": {
-      "input": 17,
-      "duplicates": 0,
-      "removed": 0,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 17,
       "merged": 0,
       "output": 17,
+      "removed": 0,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 6,
         "DOMAIN-SUFFIX": 11
       }
     },
     "global": {
-      "input": 1278,
-      "duplicates": 0,
-      "removed": 129,
+      "add_type_removed": {},
       "added": 3,
+      "duplicates": 0,
+      "input": 1278,
       "merged": 0,
       "output": 1152,
+      "removed": 129,
       "type_removed": {
         "USER-AGENT": 1
       },
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 7,
         "DOMAIN-KEYWORD": 2,
@@ -642,14 +656,14 @@
       }
     },
     "google": {
-      "input": 30,
-      "duplicates": 0,
-      "removed": 0,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 30,
       "merged": 0,
       "output": 30,
+      "removed": 0,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 10,
         "DOMAIN-SUFFIX": 20
@@ -670,14 +684,14 @@
       }
     },
     "meta": {
-      "input": 27,
-      "duplicates": 0,
-      "removed": 0,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 27,
       "merged": 0,
       "output": 27,
+      "removed": 0,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN-SUFFIX": 27
       }
@@ -930,14 +944,14 @@
       }
     },
     "reddit": {
-      "input": 8,
-      "duplicates": 0,
-      "removed": 0,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 8,
       "merged": 0,
       "output": 8,
+      "removed": 0,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 1,
         "DOMAIN-SUFFIX": 7
@@ -1009,6 +1023,33 @@
         "IP-CIDR": 147
       }
     },
+    "spotify": {
+      "input": 14,
+      "duplicates": 0,
+      "removed": 0,
+      "added": 0,
+      "merged": 0,
+      "output": 14,
+      "type_removed": {},
+      "add_type_removed": {},
+      "types": {
+        "DOMAIN-SUFFIX": 14
+      }
+    },
+    "steam": {
+      "input": 21,
+      "duplicates": 0,
+      "removed": 0,
+      "added": 0,
+      "merged": 0,
+      "output": 21,
+      "type_removed": {},
+      "add_type_removed": {},
+      "types": {
+        "DOMAIN": 9,
+        "DOMAIN-SUFFIX": 12
+      }
+    },
     "streaming": {
       "add_type_removed": {},
       "added": 0,
@@ -1055,27 +1096,27 @@
       }
     },
     "x": {
-      "input": 5,
-      "duplicates": 0,
-      "removed": 0,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 5,
       "merged": 0,
       "output": 5,
+      "removed": 0,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN-SUFFIX": 5
       }
     },
     "youtube": {
-      "input": 13,
-      "duplicates": 0,
-      "removed": 0,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 13,
       "merged": 0,
       "output": 13,
+      "removed": 0,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 6,
         "DOMAIN-SUFFIX": 7
@@ -1168,8 +1209,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 18,
+      "subset": false,
       "path": "rules/mihomo/manual-source/Amazon.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/manual-source/Amazon",
@@ -1178,8 +1219,8 @@
       "binary": "rules/mihomo/manual-source/Amazon.mrs"
     },
     {
-      "subset": false,
       "rule_count": 18,
+      "subset": false,
       "path": "rules/sing-box/manual-source/Amazon.json",
       "app": "sing-box",
       "base": "rules/sing-box/manual-source/Amazon",
@@ -1189,8 +1230,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 5,
+      "subset": false,
       "path": "rules/mihomo/manual-source/Bahamut.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/manual-source/Bahamut",
@@ -1199,8 +1240,8 @@
       "binary": "rules/mihomo/manual-source/Bahamut.mrs"
     },
     {
-      "subset": false,
       "rule_count": 5,
+      "subset": false,
       "path": "rules/sing-box/manual-source/Bahamut.json",
       "app": "sing-box",
       "base": "rules/sing-box/manual-source/Bahamut",
@@ -1294,8 +1335,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 17,
+      "subset": false,
       "path": "rules/mihomo/manual-source/Cloudflare.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/manual-source/Cloudflare",
@@ -1304,8 +1345,8 @@
       "binary": "rules/mihomo/manual-source/Cloudflare.mrs"
     },
     {
-      "subset": false,
       "rule_count": 17,
+      "subset": false,
       "path": "rules/sing-box/manual-source/Cloudflare.json",
       "app": "sing-box",
       "base": "rules/sing-box/manual-source/Cloudflare",
@@ -1453,8 +1494,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 14,
+      "subset": false,
       "path": "rules/mihomo/manual-source/Discord.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/manual-source/Discord",
@@ -1463,8 +1504,8 @@
       "binary": "rules/mihomo/manual-source/Discord.mrs"
     },
     {
-      "subset": false,
       "rule_count": 14,
+      "subset": false,
       "path": "rules/sing-box/manual-source/Discord.json",
       "app": "sing-box",
       "base": "rules/sing-box/manual-source/Discord",
@@ -1495,6 +1536,27 @@
     },
     {
       "behavior": "domain",
+      "subset": false,
+      "rule_count": 9,
+      "path": "rules/mihomo/manual-source/Epic.yaml",
+      "app": "mihomo",
+      "base": "rules/mihomo/manual-source/Epic",
+      "compiled": true,
+      "compile_required": true,
+      "binary": "rules/mihomo/manual-source/Epic.mrs"
+    },
+    {
+      "subset": false,
+      "rule_count": 9,
+      "path": "rules/sing-box/manual-source/Epic.json",
+      "app": "sing-box",
+      "base": "rules/sing-box/manual-source/Epic",
+      "compiled": true,
+      "compile_required": true,
+      "binary": "rules/sing-box/manual-source/Epic.srs"
+    },
+    {
+      "behavior": "domain",
       "rule_count": 22,
       "subset": false,
       "path": "rules/mihomo/ForceDirect.yaml",
@@ -1516,8 +1578,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 17,
+      "subset": false,
       "path": "rules/mihomo/manual-source/GitHub.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/manual-source/GitHub",
@@ -1526,8 +1588,8 @@
       "binary": "rules/mihomo/manual-source/GitHub.mrs"
     },
     {
-      "subset": false,
       "rule_count": 17,
+      "subset": false,
       "path": "rules/sing-box/manual-source/GitHub.json",
       "app": "sing-box",
       "base": "rules/sing-box/manual-source/GitHub",
@@ -1537,8 +1599,8 @@
     },
     {
       "behavior": "classical",
-      "subset": false,
       "rule_count": 1152,
+      "subset": false,
       "path": "rules/mihomo/lite/Global.full.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/lite/Global",
@@ -1547,8 +1609,8 @@
     },
     {
       "behavior": "domain",
-      "subset": true,
       "rule_count": 1150,
+      "subset": true,
       "compatibility": true,
       "path": "rules/mihomo/lite/Global.yaml",
       "app": "mihomo",
@@ -1559,8 +1621,8 @@
       "binary": "rules/mihomo/lite/Global.mrs"
     },
     {
-      "subset": false,
       "rule_count": 1152,
+      "subset": false,
       "path": "rules/sing-box/lite/Global.json",
       "app": "sing-box",
       "base": "rules/sing-box/lite/Global",
@@ -1570,8 +1632,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 30,
+      "subset": false,
       "path": "rules/mihomo/manual-source/Google.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/manual-source/Google",
@@ -1580,8 +1642,8 @@
       "binary": "rules/mihomo/manual-source/Google.mrs"
     },
     {
-      "subset": false,
       "rule_count": 30,
+      "subset": false,
       "path": "rules/sing-box/manual-source/Google.json",
       "app": "sing-box",
       "base": "rules/sing-box/manual-source/Google",
@@ -1612,8 +1674,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 27,
+      "subset": false,
       "path": "rules/mihomo/manual-source/Meta.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/manual-source/Meta",
@@ -1622,8 +1684,8 @@
       "binary": "rules/mihomo/manual-source/Meta.mrs"
     },
     {
-      "subset": false,
       "rule_count": 27,
+      "subset": false,
       "path": "rules/sing-box/manual-source/Meta.json",
       "app": "sing-box",
       "base": "rules/sing-box/manual-source/Meta",
@@ -1792,8 +1854,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 8,
+      "subset": false,
       "path": "rules/mihomo/manual-source/Reddit.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/manual-source/Reddit",
@@ -1802,8 +1864,8 @@
       "binary": "rules/mihomo/manual-source/Reddit.mrs"
     },
     {
-      "subset": false,
       "rule_count": 8,
+      "subset": false,
       "path": "rules/sing-box/manual-source/Reddit.json",
       "app": "sing-box",
       "base": "rules/sing-box/manual-source/Reddit",
@@ -1875,6 +1937,48 @@
       "binary": "rules/sing-box/RejectIP/sukka_reject_ip_contain_china.srs"
     },
     {
+      "behavior": "domain",
+      "subset": false,
+      "rule_count": 14,
+      "path": "rules/mihomo/manual-source/Spotify.yaml",
+      "app": "mihomo",
+      "base": "rules/mihomo/manual-source/Spotify",
+      "compiled": true,
+      "compile_required": true,
+      "binary": "rules/mihomo/manual-source/Spotify.mrs"
+    },
+    {
+      "subset": false,
+      "rule_count": 14,
+      "path": "rules/sing-box/manual-source/Spotify.json",
+      "app": "sing-box",
+      "base": "rules/sing-box/manual-source/Spotify",
+      "compiled": true,
+      "compile_required": true,
+      "binary": "rules/sing-box/manual-source/Spotify.srs"
+    },
+    {
+      "behavior": "domain",
+      "subset": false,
+      "rule_count": 21,
+      "path": "rules/mihomo/manual-source/Steam.yaml",
+      "app": "mihomo",
+      "base": "rules/mihomo/manual-source/Steam",
+      "compiled": true,
+      "compile_required": true,
+      "binary": "rules/mihomo/manual-source/Steam.mrs"
+    },
+    {
+      "subset": false,
+      "rule_count": 21,
+      "path": "rules/sing-box/manual-source/Steam.json",
+      "app": "sing-box",
+      "base": "rules/sing-box/manual-source/Steam",
+      "compiled": true,
+      "compile_required": true,
+      "binary": "rules/sing-box/manual-source/Steam.srs"
+    },
+    {
       "behavior": "classical",
       "rule_count": 230,
       "subset": false,
@@ -1909,29 +2013,29 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 5,
-      "path": "rules/mihomo/manual-source/Twitter.yaml",
+      "subset": false,
+      "path": "rules/mihomo/manual-source/X.yaml",
       "app": "mihomo",
-      "base": "rules/mihomo/manual-source/Twitter",
+      "base": "rules/mihomo/manual-source/X",
       "compiled": true,
       "compile_required": true,
-      "binary": "rules/mihomo/manual-source/Twitter.mrs"
+      "binary": "rules/mihomo/manual-source/X.mrs"
     },
     {
-      "subset": false,
       "rule_count": 5,
-      "path": "rules/sing-box/manual-source/Twitter.json",
+      "subset": false,
+      "path": "rules/sing-box/manual-source/X.json",
       "app": "sing-box",
-      "base": "rules/sing-box/manual-source/Twitter",
+      "base": "rules/sing-box/manual-source/X",
       "compiled": true,
       "compile_required": true,
-      "binary": "rules/sing-box/manual-source/Twitter.srs"
+      "binary": "rules/sing-box/manual-source/X.srs"
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 13,
+      "subset": false,
       "path": "rules/mihomo/manual-source/YouTube.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/manual-source/YouTube",
@@ -1940,8 +2044,8 @@
       "binary": "rules/mihomo/manual-source/YouTube.mrs"
     },
     {
-      "subset": false,
       "rule_count": 13,
+      "subset": false,
       "path": "rules/sing-box/manual-source/YouTube.json",
       "app": "sing-box",
       "base": "rules/sing-box/manual-source/YouTube",
@@ -3812,6 +3916,7 @@
     "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/refs/heads/master/List/domainset/download.conf": "227a08c667cec2ec1d7d8254bda53ad9bfc47432103d2bb198b04446f3f8dabc",
     "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/refs/heads/master/List/non_ip/domestic.conf": "4dbdd0c96a5469bc8edb84f9b8adce7429d0d35ef14654b736c3e2c5e744676e",
     "rules/ForceDirect.list": "9c0c7f6ca7fc71414287ef141ee22a9cd88dd1e23c551f63ae4125b4c9e610bc",
+    "rules/manual/Epic.list": "0ba1ac77edbdeb008f466d3d4b99cd1115de280bba4fca287d31c13658c0652c",
     "rules/manual/GitHub.list": "535e3e4378be1cf9066e18ae3499f9a01c878e7908b1fe286a2d5c9a1233998e",
     "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/refs/heads/master/List/non_ip/global.conf": "8dc7d11d7ef2bc1e600001be99aa15bf95bf4752362a9ffcfd7c32a7df13626c",
     "rules/lite/Google.list": "0cfb0bb30815970e15951a054ec5896626f2d4e7b9a2ec8e537c9c8f1be964d3",
@@ -3836,6 +3941,8 @@
     "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/refs/heads/master/List/domainset/reject.conf": "946a5019acf690487a72561b6bd4b92ad45ff3edd2dcfdb991c65e1378ecf691",
     "https://ruleset.skk.moe/List/non_ip/domestic.conf": "4dbdd0c96a5469bc8edb84f9b8adce7429d0d35ef14654b736c3e2c5e744676e",
     "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/refs/heads/master/List/ip/reject.conf": "313124d1ead6dafadad17238c406416bdd83745518c11d65c73dafd880099a5a",
+    "rules/manual/Spotify.list": "f8476dc640a344fa8da7c8fdae2570ce42bb15ed418f6f65c0182a322b734482",
+    "rules/manual/Steam.list": "900749a315534ece80d4b99b542c3b34d7c8864f1e13a7a8e4fab19ff92747c6",
     "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/refs/heads/master/List/non_ip/stream.conf": "9d5c72f4a2a6530962fe092d5c978c8c0a94c6deef6cc48b922b986fc793e092",
     "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/refs/heads/master/List/ip/telegram.conf": "0490dffd73c34bee99c6dcc5ee23dace25a6ec85a142e5ab9e27644ebcad7986",
     "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/refs/heads/master/List/non_ip/telegram.conf": "eed101296c0c10c7d7644e9cbb9966eccd3559174d736c1cfcb2f8f719eddea7",
@@ -3985,7 +4092,7 @@
     "sing-box": "sing-box version 1.14.10\n\nEnvironment: go1.26.12 linux/amd64\nTags: with_gvisor,with_quic,with_dhcp,with_wireguard,with_utls,with_acme,with_clash_api,with_tailscale,with_cloudflared,with_naive_outbound,with_usbip,with_openvpn,with_openconnect,http2legacy,badlinkname,tfogo_checklinkname0,with_purego\nRevision: b6687472371b340a3eb800beeba34d899c5df659\nCGO: disabled",
     "mihomo": "Mihomo Meta v1.19.35 linux amd64 with go1.26.12 Sat Dec 12 09:31:06 UTC 2026\nUse tags: with_gvisor"
   },
-  "config_sha256": "455f385c9de5c985e90b96666fe0db29df40e15afb76e28e9f7eb9280cb43698",
+  "config_sha256": "5caeec30864c9aceb6ad2c96b2a2c05641ea27a94bc5db0f5a94d36b88654bcd",
   "compile_requested": true,
   "allowed_unsupported": {
     "rules/mihomo/lite/AI": {
@@ -4424,6 +4531,14 @@
       "removed": 10,
       "job": "domestic"
     },
+    "rules/mihomo/manual-source/Epic": {
+      "removed": 0,
+      "job": "epic"
+    },
+    "rules/sing-box/manual-source/Epic": {
+      "removed": 0,
+      "job": "epic"
+    },
     "rules/mihomo/ForceDirect": {
       "removed": 0,
       "job": "forcedirect"
@@ -4560,6 +4675,22 @@
       "removed": null,
       "job": "rejectip"
     },
+    "rules/mihomo/manual-source/Spotify": {
+      "removed": 0,
+      "job": "spotify"
+    },
+    "rules/sing-box/manual-source/Spotify": {
+      "removed": 0,
+      "job": "spotify"
+    },
+    "rules/mihomo/manual-source/Steam": {
+      "removed": 0,
+      "job": "steam"
+    },
+    "rules/sing-box/manual-source/Steam": {
+      "removed": 0,
+      "job": "steam"
+    },
     "rules/mihomo/lite/Streaming": {
       "removed": 108,
       "job": "streaming"
@@ -4568,11 +4699,11 @@
       "removed": 108,
       "job": "streaming"
     },
-    "rules/mihomo/manual-source/Twitter": {
+    "rules/mihomo/manual-source/X": {
       "removed": 0,
       "job": "x"
     },
-    "rules/sing-box/manual-source/Twitter": {
+    "rules/sing-box/manual-source/X": {
       "removed": 0,
       "job": "x"
     },
@@ -5846,22 +5977,22 @@
   ],
   "incremental": {
     "filter": {
-      "built": 11,
-      "reused": 57
+      "built": 3,
+      "reused": 68
     },
     "convert": {
-      "built": 22,
-      "reused": 124
+      "built": 6,
+      "reused": 146
     },
     "compile": {
-      "built": 22,
-      "reused": 183
+      "built": 6,
+      "reused": 205
     }
   },
   "provenance": {
-    "source_commit": "bc30fdcb57da319da27d7b0f8316d3823f366965",
+    "source_commit": "b087be0aa4ed15f1254bb8c1f3d4d7adcc45c27a",
     "upstream_commit": "24e7dcdbb941b09ec8af1282e5d760456b463f6f",
-    "github_run_id": "50795574516",
+    "github_run_id": "50800803335",
     "github_run_attempt": "1"
   },
   "complete": true,
@@ -5904,6 +6035,7 @@
     "domainset-cdn",
     "domainset-download",
     "domestic",
+    "epic",
     "forcedirect",
     "github",
     "global",
@@ -5930,6 +6062,8 @@
     "reject-desktop",
     "reject-white",
     "rejectip",
+    "spotify",
+    "steam",
     "streaming",
     "telegram-ip",
     "telegram-non-ip",
@@ -5942,15 +6076,15 @@
   },
   "catalogs": {
     "rules/mihomo/catalog.md": {
-      "rule_sets": 107,
-      "rules": 754539,
+      "rule_sets": 110,
+      "rules": 754583,
       "skipped": 1,
       "removed": 225878,
       "removed_unknown": 5
     },
     "rules/sing-box/catalog.md": {
-      "rule_sets": 108,
-      "rules": 755153,
+      "rule_sets": 111,
+      "rules": 755197,
       "skipped": 1,
       "removed": 226282,
       "removed_unknown": 5
@@ -5976,7 +6110,7 @@
     "rules/RejectIP/sukka_reject_ip_contain_china.txt": "40fecbbafbb6ad297dc487f3f61fb4964a968b3ee77976662c91d7049e4e9c06",
     "rules/RejectIP/sukka_reject_ip_contain_china_ipv6.txt": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
     "rules/RejectSupplements.list": "b83e04d43fc5db628b0693d7e4ae4119006b301352b17c7eb9839e118a7ecfe8",
-    "rules/catalog.md": "6901e7526e11198da8c4a675758695aa7d1ad92df911e3c4c2c271fdc1b86eda",
+    "rules/catalog.md": "8e85fe537eb9dc242e24a3cea08d8bf2bd15e969997559d43ed74964102940bb",
     "rules/domainset/Apple_CDN.list": "4d9c105b8b65b6aef8d7e7dd61ab5b1e4bc4320fd6d6b539767ae6369e6b694d",
     "rules/domainset/CDN.list": "2bc6fd0a348c78b1d435c13c99f7c0d74234e99c5f37af02d19f34f6ef592b5b",
     "rules/domainset/Download.list": "dcf59e8a428a210e7551e0f7e60a6cfd1cdecdf542a36b080880db32fde470ee",
@@ -6043,7 +6177,7 @@
     "rules/mihomo/RejectSupplements.ipcidr.yaml": "3eaacae86cb69343bfc908ae18cecee301db67927883bad65d2c3ebb3780d131",
     "rules/mihomo/RejectSupplements.yaml": "89ca615293ca6b3cf65250dc7c6a5be3c92c28dcaab9675c4b4a4bd2d1976fd5",
     "rules/mihomo/YouTube.list": "5168cec08d2f3817f317103b1faf2108218466d315fad2ea7416ba9469f101ed",
-    "rules/mihomo/catalog.md": "4abb43881c0bbd6c308c5454d1ff38c30277f8f6f5c2292a6e8a204a7b0e12e2",
+    "rules/mihomo/catalog.md": "0d3704c637fd856c3c07567cea05c5bb9385703bb04603f96a65c63280f90acb",
     "rules/mihomo/cf_preferred.mrs": "d31c72bfd93da913ffb43755d27d8ac6066b07f3d9402cdcea7192c115acb213",
     "rules/mihomo/cf_preferred.yaml": "350df7d7e383b2038790820bb594780f006bd1db7c85c1db273b2f6f11cad260",
     "rules/mihomo/lite/AI.mrs": "acddbd3768127a67c1e021709e5bdcf93908f24ad11bc1e814c0e925bcca0bcc",
@@ -6076,6 +6210,8 @@
     "rules/mihomo/manual-source/Cloudflare.yaml": "38013c8d06b707e5025af1342847d4d837b99951fffdc3d80c5e72f7b8b8e4ce",
     "rules/mihomo/manual-source/Discord.mrs": "3f01d34f5f56dd422e1f6a6283c12025b47f6181639a92bb0f8e39caa3395816",
     "rules/mihomo/manual-source/Discord.yaml": "6f0e1dfc49f186d1bcee5ecbf3c130bb2ae79e614dc96b4ac97abfe99e7f4f01",
+    "rules/mihomo/manual-source/Epic.mrs": "681cdd36d15047685c37e09532e4d8f58803f36a6f29d6c39324082915db28e7",
+    "rules/mihomo/manual-source/Epic.yaml": "c275df8d1267bd3ab0e3a1774632a2737a95eb46b70c945bf672a120fcdb45bb",
     "rules/mihomo/manual-source/GitHub.mrs": "2375b27e1fde463d39e1c24eabf686592a114c7fde586b8fd3fd1b09d87a94f1",
     "rules/mihomo/manual-source/GitHub.yaml": "3d8089428a72a0cc7df15271d0a67b7fdbd8030a74a2ecdaf6e1ef9f760b393d",
     "rules/mihomo/manual-source/Google.mrs": "c0a6874de026b60020b27acfbb848cf971c06bdab470abfa9a957b5ab90bc6a9",
@@ -6084,8 +6220,12 @@
     "rules/mihomo/manual-source/Meta.yaml": "8d45f6c595257200acbe5f920f783e6577ff957ee3cf49e9e4b9b884aeee82d9",
     "rules/mihomo/manual-source/Reddit.mrs": "aefc22a7a7629eba782ea2a787fcb02ff7e71a4bf916c92720bded14e0a59fc4",
     "rules/mihomo/manual-source/Reddit.yaml": "a4ec03d6a6175b0415edc01473466429644ccb8af5a89e7e72b4c7c7081b6249",
-    "rules/mihomo/manual-source/Twitter.mrs": "1ee7c09cc7babd36e665893604c5b1128139d4ed2a4dbb12ad47cc5b2d4e7adb",
-    "rules/mihomo/manual-source/Twitter.yaml": "fe1432d183ae3d30269ceddab35e68403d49223bebe4eaa50b68ca64b3b26d58",
+    "rules/mihomo/manual-source/Spotify.mrs": "3128ea2e42046cc4eb0f0fcb9b6958fdc0235b940cc9d46cb4d1e987a8fec6fe",
+    "rules/mihomo/manual-source/Spotify.yaml": "91c2c1f6cb432cd1599559ec490d568d148ecd61bdc2089d52b1b3ef9cb2b093",
+    "rules/mihomo/manual-source/Steam.mrs": "04099b1028177bc762ee1018155d698419939265034f5c72de1fc6d3c0ff0759",
+    "rules/mihomo/manual-source/Steam.yaml": "81897cd568f3ac890fd0fb385daf81cd9ce7033ffc688f61f29de60fea2346ec",
+    "rules/mihomo/manual-source/X.mrs": "1ee7c09cc7babd36e665893604c5b1128139d4ed2a4dbb12ad47cc5b2d4e7adb",
+    "rules/mihomo/manual-source/X.yaml": "fe1432d183ae3d30269ceddab35e68403d49223bebe4eaa50b68ca64b3b26d58",
     "rules/mihomo/manual-source/YouTube.mrs": "041d25064839eadfbe8e984d99ef820ffbe86398c5e00a340d2bf2f00bf09bcd",
     "rules/mihomo/manual-source/YouTube.yaml": "835c3a7c41d9cd71b1681ac2800e24a095b3515b3083c222a34a13996246a9b5",
     "rules/mihomo/original/Amazon.list": "7a025b3f8a88dfe9fe5157398c637edf2372f24c28d72871845b0651419847ff",
@@ -6368,7 +6508,7 @@
     "rules/sing-box/RejectSupplements.srs": "19b18980ffc708d72eda7822f746bef59b353244fd369da9ed0857f16c67c07f",
     "rules/sing-box/YouTube.json": "5feff25b2d478e4a98bc3892c7ef7dd8ef0363d876a157b1a7fabb4a1da84f4c",
     "rules/sing-box/YouTube.srs": "615718914b4cce051498e039bc3045ed4f225c328673aed51d40c95eaec6b87f",
-    "rules/sing-box/catalog.md": "44d1dbda69c0c806da90da25567bf01bec1e58ec9fdf18d5e0a4cbab964ba898",
+    "rules/sing-box/catalog.md": "1132f86588c68a2af5192babaf4d6ae358b028a2dc9986089bd6df8c58207cbc",
     "rules/sing-box/cf_preferred.json": "b7c17840091c07e36f02231e029643d4c0dd25f9014d2e2ed01a1ceb5e48a60c",
     "rules/sing-box/cf_preferred.srs": "970d1eea764b400ebdc713b7314ec1cdb116b03de22d7016e97669cb6f8fb6a2",
     "rules/sing-box/lite/AI.json": "8847ed98b622c8d2fa1104d297f2451f9887685653e1a4a855cee19105e1c4b0",
@@ -6399,6 +6539,8 @@
     "rules/sing-box/manual-source/Cloudflare.srs": "47d8fcab691d26d241bca597cddcbfea513387025554e085f3bbc8808c5c6bd1",
     "rules/sing-box/manual-source/Discord.json": "c674c62caf2a301f8f553e3fe4c85a0ba94278f3271e30267d0254442444373a",
     "rules/sing-box/manual-source/Discord.srs": "f96287450ff2a9e8bcdb55507776abc416078627633f505164027dc11f0a6fd9",
+    "rules/sing-box/manual-source/Epic.json": "ddfbd3fd488653e289c1e962a97e30c09aa989c0894701359af25959a138f6cc",
+    "rules/sing-box/manual-source/Epic.srs": "9632ebc8c8eda30261d012c33661299461a565e996bc0d695113c3400342b895",
     "rules/sing-box/manual-source/GitHub.json": "3e36a83d17c5624fd19492d125391442d13b42aeac465eb0d5868aa495ac18d7",
     "rules/sing-box/manual-source/GitHub.srs": "5b018db2321a6215c28eb43ad73e9c05eeee11ad86a2579d5bb4066a1eac3c49",
     "rules/sing-box/manual-source/Google.json": "bb4bd499ddc870c13f17b47edd98d6fa6ecc508e8c37b6656662fa7f7a53a40d",
@@ -6407,8 +6549,12 @@
     "rules/sing-box/manual-source/Meta.srs": "259d1ab1c10d29d21a3a2839ee86375f0f11420069ec66cf48fc085d2814ce95",
     "rules/sing-box/manual-source/Reddit.json": "f716ef2ee04eba8a24dcd433c0584df7be841c43cc8bbd3fe477029b064f0931",
     "rules/sing-box/manual-source/Reddit.srs": "940c6890e5a471af456fdad5fd067bf9bbca4cbffa971faec140f736d00b6a99",
-    "rules/sing-box/manual-source/Twitter.json": "5f42ea8c1edb1aacb14e9b50188cc3af9e7dc064c3f29fe33ad0e676115d9bef",
-    "rules/sing-box/manual-source/Twitter.srs": "7102446ed7880166090e82d6603628d9db6b330261ccd36b7be8b1cc2b48ead8",
+    "rules/sing-box/manual-source/Spotify.json": "ad8fb9e44613f0f7c6d393648d15a30b56436aec9021e3d458aad746bf54c228",
+    "rules/sing-box/manual-source/Spotify.srs": "77517f4f0b46856c947ee5770a62a8a9981286dd439b59aea791e6ad4f70fbc5",
+    "rules/sing-box/manual-source/Steam.json": "9a2b6c964c3809ac6e075fd2e60f0e6d33ae25147fca316a096fef7dbcb638ef",
+    "rules/sing-box/manual-source/Steam.srs": "a5a52fb10df6f5cdd5c3c119b59d3a6250e00b8906a2d2cf45dd26582c792151",
+    "rules/sing-box/manual-source/X.json": "5f42ea8c1edb1aacb14e9b50188cc3af9e7dc064c3f29fe33ad0e676115d9bef",
+    "rules/sing-box/manual-source/X.srs": "7102446ed7880166090e82d6603628d9db6b330261ccd36b7be8b1cc2b48ead8",
     "rules/sing-box/manual-source/YouTube.json": "380320453d34ee4afd3c3327fbc3fc8c96f59aa40b75a2654af63acdd35e867b",
     "rules/sing-box/manual-source/YouTube.srs": "ba9b57ca90dc28310a622729bb11d96c8a9f6768f12411e83c40c6cc4b18590b",
     "rules/sing-box/manual/test.json": "cf400a99e9dd8e5e1d2e32e20cf6fa617b868f972159cb32e3a057493d2563c1",
@@ -6560,5 +6706,5 @@
     "rules/surge/original/Google.list": "4b08fd3ef47e2668d2a4bb79777773e2408394fdda60ac36014e1a4d3456ba6f",
     "rules/surge/original/YouTube.list": "42274e143447066e26e1ebbf21ae03ce6efb40827f41e2775a84fb16d390713d"
   },
-  "elapsed_seconds": 10.998
+  "elapsed_seconds": 16.321
 }

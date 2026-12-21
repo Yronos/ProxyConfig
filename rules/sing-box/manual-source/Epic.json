@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "epicgames.com",
+        "epicgames.dev",
+        "fortnite.com",
+        "unrealengine.com",
+        "fab.com",
+        "easyanticheat.net",
+        "eac-cdn.com",
+        "easy.ac"
+      ]
+    },
+    {
+      "domain": [
+        "epicgames-download1.akamaized.net"
+      ]
+    }
+  ]
+}

@@ -101,6 +101,11 @@
     "mrs_subset": false,
     "binary": "rules/mihomo/lite/Domestic.mrs"
   },
+  "rules/mihomo/manual-source/Epic.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/manual-source/Epic.mrs"
+  },
   "rules/mihomo/ForceDirect.yaml": {
     "behavior": "domain",
     "mrs_subset": false,
@@ -200,6 +205,16 @@
     "mrs_subset": false,
     "binary": "rules/mihomo/RejectIP/sukka_reject_ip_contain_china.mrs"
   },
+  "rules/mihomo/manual-source/Spotify.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/manual-source/Spotify.mrs"
+  },
+  "rules/mihomo/manual-source/Steam.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/manual-source/Steam.mrs"
+  },
   "rules/mihomo/lite/Streaming.full.yaml": {
     "behavior": "classical",
     "mrs_subset": false,
@@ -212,10 +227,10 @@
     "complete": "rules/mihomo/lite/Streaming.full.yaml",
     "compatibility": true
   },
-  "rules/mihomo/manual-source/Twitter.yaml": {
+  "rules/mihomo/manual-source/X.yaml": {
     "behavior": "domain",
     "mrs_subset": false,
-    "binary": "rules/mihomo/manual-source/Twitter.mrs"
+    "binary": "rules/mihomo/manual-source/X.mrs"
   },
   "rules/mihomo/manual-source/YouTube.yaml": {
     "behavior": "domain",

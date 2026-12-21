@@ -1,6 +1,6 @@
 # sing-box Routing Rule Sets
 
-共 108 个规则集，755,153 条匹配值，主动剔除 ≥ 226,282 条，转换跳过 1 条。
+共 111 个规则集，755,197 条匹配值，主动剔除 ≥ 226,282 条，转换跳过 1 条。
 
 统计仅包含本轮构建产物；不同规则集之间未全局去重。
 
@@ -45,11 +45,14 @@ RULES 按 JSON 中各匹配字段的值计数，递归统计逻辑子规则；�
 | [manual-source/Bahamut](manual-source/Bahamut.json) | 任务 bahamut | 5 | 0 | 0 | [JSON](manual-source/Bahamut.json) / [SRS](manual-source/Bahamut.srs) |
 | [manual-source/Cloudflare](manual-source/Cloudflare.json) | 任务 cloudflare | 17 | 0 | 0 | [JSON](manual-source/Cloudflare.json) / [SRS](manual-source/Cloudflare.srs) |
 | [manual-source/Discord](manual-source/Discord.json) | 任务 discord | 14 | 0 | 0 | [JSON](manual-source/Discord.json) / [SRS](manual-source/Discord.srs) |
+| [manual-source/Epic](manual-source/Epic.json) | 任务 epic | 9 | 0 | 0 | [JSON](manual-source/Epic.json) / [SRS](manual-source/Epic.srs) |
 | [manual-source/GitHub](manual-source/GitHub.json) | 任务 github | 17 | 0 | 0 | [JSON](manual-source/GitHub.json) / [SRS](manual-source/GitHub.srs) |
 | [manual-source/Google](manual-source/Google.json) | 任务 google | 30 | 0 | 0 | [JSON](manual-source/Google.json) / [SRS](manual-source/Google.srs) |
 | [manual-source/Meta](manual-source/Meta.json) | 任务 meta | 27 | 0 | 0 | [JSON](manual-source/Meta.json) / [SRS](manual-source/Meta.srs) |
 | [manual-source/Reddit](manual-source/Reddit.json) | 任务 reddit | 8 | 0 | 0 | [JSON](manual-source/Reddit.json) / [SRS](manual-source/Reddit.srs) |
-| [manual-source/Twitter](manual-source/Twitter.json) | 任务 x | 5 | 0 | 0 | [JSON](manual-source/Twitter.json) / [SRS](manual-source/Twitter.srs) |
+| [manual-source/Spotify](manual-source/Spotify.json) | 任务 spotify | 14 | 0 | 0 | [JSON](manual-source/Spotify.json) / [SRS](manual-source/Spotify.srs) |
+| [manual-source/Steam](manual-source/Steam.json) | 任务 steam | 21 | 0 | 0 | [JSON](manual-source/Steam.json) / [SRS](manual-source/Steam.srs) |
+| [manual-source/X](manual-source/X.json) | 任务 x | 5 | 0 | 0 | [JSON](manual-source/X.json) / [SRS](manual-source/X.srs) |
 | [manual-source/YouTube](manual-source/YouTube.json) | 任务 youtube | 13 | 0 | 0 | [JSON](manual-source/YouTube.json) / [SRS](manual-source/YouTube.srs) |
 | [manual/test](manual/test.json) | 手写原生规则 | 2 | 0 | 0 | [JSON](manual/test.json) / [SRS](manual/test.srs) |
 | [sukka/domainset/apple_cdn](sukka/domainset/apple_cdn.json) | Sukka 原生导入 | 159 | 0 | 0 | [JSON](sukka/domainset/apple_cdn.json) / [SRS](sukka/domainset/apple_cdn.srs) |
