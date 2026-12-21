@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Mainland China IPv6 CIDR
-# Last Updated: 2026-12-20T10:52:08.485Z
-# Size: 1302
+# Last Updated: 2026-12-21T13:02:28.825Z
+# Size: 1310
 # License: CC BY-SA 2.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -9,7 +9,7 @@
 # This file contains data from:
 #   - https://github.com/gaoyifan/china-operator-ip
 #
-# $content-hash-v1$:Sojhbd47mRyX-JTq5hkuhVA70IXBbCsqf0fx6JXDt5w$
+# $content-hash-v1$:IxGBSCQ9F1MSQTol9lzBSr40WzblMFsbqmrjjz3I1UQ$
 #########################################
 2001:250::/30
 2001:254::/33
@@ -1174,16 +1174,24 @@
 240a:a080::/25
 240a:a100::/24
 240a:a200::/23
-240a:a400::/27
-240a:a420::/28
-240a:a430::/29
-240a:a438::/31
-240a:a43a::/32
-240a:a43c::/30
-240a:a440::/26
-240a:a480::/25
-240a:a500::/24
-240a:a600::/23
+240a:a400::/24
+240a:a500::/25
+240a:a580::/27
+240a:a5a0::/28
+240a:a5b0::/29
+240a:a5b8::/30
+240a:a5bc::/31
+240a:a5be::/32
+240a:a5c0::/26
+240a:a600::/24
+240a:a700::/25
+240a:a780::/27
+240a:a7a0::/28
+240a:a7b0::/29
+240a:a7b8::/30
+240a:a7bd::/32
+240a:a7be::/31
+240a:a7c0::/26
 240a:a800::/31
 240a:a804::/31
 240a:a807::/32
