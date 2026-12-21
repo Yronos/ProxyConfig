@@ -571,6 +571,7 @@ add:
   rules:
   - DOMAIN-SUFFIX,threads.com
   - DOMAIN-SUFFIX,threads.net
+  - DOMAIN-SUFFIX,metaaivm.com
   # false 使追加项接受普通排除判断；regional 和 suffix_to_domain 不对追加重新运行。 默认：true。
   overrides_exclude: true
 
