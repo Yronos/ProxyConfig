@@ -1,6 +1,6 @@
 # mihomo Routing Rule Sets
 
-共 107 个规则集，754,993 条规则，主动剔除 ≥ 226,623 条，转换跳过 2 条。
+共 107 个规则集，754,994 条规则，主动剔除 ≥ 226,623 条，转换跳过 2 条。
 
 统计仅包含本轮构建产物；不同规则集之间未全局去重。
 
@@ -41,7 +41,7 @@ RULES 按完整 YAML 的 payload 条目计数；YAML/MRS 以及 domain/ipcidr �
 | [lite/Global](lite/Global.full.yaml) | 任务 global；classical；含子集，规则数按完整 YAML | 1,147 | 134 | 0 | [YAML classical 完整](lite/Global.full.yaml) / [YAML domain 子集 1,145](lite/Global.yaml) / [MRS domain 子集 1,145](lite/Global.mrs) |
 | [lite/Google](lite/Google.full.yaml) | 任务 google；classical；含子集，规则数按完整 YAML | 314 | 127 | 0 | [YAML classical 完整](lite/Google.full.yaml) / [YAML domain 子集 313](lite/Google.yaml) / [MRS domain 子集 313](lite/Google.mrs) |
 | [lite/Lan](lite/Lan.yaml) | 任务 lan；domain | 31 | 18 | 0 | [YAML domain](lite/Lan.yaml) / [MRS domain](lite/Lan.mrs) |
-| [lite/Meta](lite/Meta.yaml) | 任务 facebook；domain | 43 | 522 | 0 | [YAML domain](lite/Meta.yaml) / [MRS domain](lite/Meta.mrs) |
+| [lite/Meta](lite/Meta.yaml) | 任务 facebook；domain | 44 | 522 | 0 | [YAML domain](lite/Meta.yaml) / [MRS domain](lite/Meta.mrs) |
 | [lite/Microsoft](lite/Microsoft.yaml) | 任务 microsoft；domain | 87 | 3 | 0 | [YAML domain](lite/Microsoft.yaml) / [MRS domain](lite/Microsoft.mrs) |
 | [lite/Reddit](lite/Reddit.yaml) | 任务 reddit；domain | 5 | 3 | 0 | [YAML domain](lite/Reddit.yaml) / [MRS domain](lite/Reddit.mrs) |
 | [lite/Streaming](lite/Streaming.full.yaml) | 任务 streaming；classical；含子集，规则数按完整 YAML | 230 | 108 | 0 | [YAML classical 完整](lite/Streaming.full.yaml) / [YAML domain 子集 218](lite/Streaming.yaml) / [MRS domain 子集 218](lite/Streaming.mrs) |

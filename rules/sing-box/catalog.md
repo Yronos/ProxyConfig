@@ -1,6 +1,6 @@
 # sing-box Routing Rule Sets
 
-共 108 个规则集，755,607 条匹配值，主动剔除 ≥ 227,027 条，转换跳过 2 条。
+共 108 个规则集，755,608 条匹配值，主动剔除 ≥ 227,027 条，转换跳过 2 条。
 
 统计仅包含本轮构建产物；不同规则集之间未全局去重。
 
@@ -43,7 +43,7 @@ RULES 按 JSON 中各匹配字段的值计数，递归统计逻辑子规则；�
 | [lite/Global](lite/Global.json) | 任务 global | 1,147 | 134 | 0 | [JSON](lite/Global.json) / [SRS](lite/Global.srs) |
 | [lite/Google](lite/Google.json) | 任务 google | 314 | 127 | 0 | [JSON](lite/Google.json) / [SRS](lite/Google.srs) |
 | [lite/Lan](lite/Lan.json) | 任务 lan | 31 | 18 | 0 | [JSON](lite/Lan.json) / [SRS](lite/Lan.srs) |
-| [lite/Meta](lite/Meta.json) | 任务 facebook | 43 | 522 | 0 | [JSON](lite/Meta.json) / [SRS](lite/Meta.srs) |
+| [lite/Meta](lite/Meta.json) | 任务 facebook | 44 | 522 | 0 | [JSON](lite/Meta.json) / [SRS](lite/Meta.srs) |
 | [lite/Microsoft](lite/Microsoft.json) | 任务 microsoft | 87 | 3 | 0 | [JSON](lite/Microsoft.json) / [SRS](lite/Microsoft.srs) |
 | [lite/Reddit](lite/Reddit.json) | 任务 reddit | 5 | 3 | 0 | [JSON](lite/Reddit.json) / [SRS](lite/Reddit.srs) |
 | [lite/Streaming](lite/Streaming.json) | 任务 streaming | 230 | 108 | 0 | [JSON](lite/Streaming.json) / [SRS](lite/Streaming.srs) |

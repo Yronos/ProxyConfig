@@ -6,12 +6,12 @@
 
 | NAME | DESCRIPTION | RULES | REMOVED | SKIPPED |
 | --- | --- | ---: | ---: | ---: |
-| [mihomo](mihomo/catalog.md) | 107 个规则集，按规则计数 | 754,993 | ≥ 226,623 | 2 |
-| [sing-box](sing-box/catalog.md) | 108 个规则集，按匹配值计数 | 755,607 | ≥ 227,027 | 2 |
+| [mihomo](mihomo/catalog.md) | 107 个规则集，按规则计数 | 754,994 | ≥ 226,623 | 2 |
+| [sing-box](sing-box/catalog.md) | 108 个规则集，按匹配值计数 | 755,608 | ≥ 227,027 | 2 |
 
 ## 文本规则
 
-共 61 个文本规则文件，100,424 条规则，主动剔除 ≥ 228,026 条。
+共 61 个文本规则文件，100,425 条规则，主动剔除 ≥ 228,026 条。
 
 同一内容的不同客户端版本、依赖中间文件会分别列出，数量不代表全局去重后的规则数。原始上游快照不计入此表；REMOVED 仅统计当前任务的主动筛选，不含去重、覆盖合并及依赖任务筛选，文本 SKIPPED 为 —。
 
@@ -45,7 +45,7 @@ CIDR 集合运算无法按网段条数计算剔除数量，REMOVED 显示 —；
 | [lite/Global.list](lite/Global.list) | 任务 global | 1,147 | 134 | — | [LIST](lite/Global.list) |
 | [lite/Google.list](lite/Google.list) | 任务 google | 314 | 127 | — | [LIST](lite/Google.list) |
 | [lite/Lan.list](lite/Lan.list) | 任务 lan | 31 | 18 | — | [LIST](lite/Lan.list) |
-| [lite/Meta.list](lite/Meta.list) | 任务 facebook | 43 | 522 | — | [LIST](lite/Meta.list) |
+| [lite/Meta.list](lite/Meta.list) | 任务 facebook | 44 | 522 | — | [LIST](lite/Meta.list) |
 | [lite/Microsoft.list](lite/Microsoft.list) | 任务 microsoft | 87 | 3 | — | [LIST](lite/Microsoft.list) |
 | [lite/Reddit.list](lite/Reddit.list) | 任务 reddit | 5 | 3 | — | [LIST](lite/Reddit.list) |
 | [lite/Streaming.list](lite/Streaming.list) | 任务 streaming | 230 | 108 | — | [LIST](lite/Streaming.list) |

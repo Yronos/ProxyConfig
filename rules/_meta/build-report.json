@@ -617,16 +617,16 @@
       }
     },
     "domestic": {
-      "input": 878,
-      "duplicates": 0,
-      "removed": 10,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 878,
       "merged": 0,
       "output": 868,
+      "removed": 10,
       "type_removed": {
         "USER-AGENT": 3
       },
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 28,
         "DOMAIN-SUFFIX": 839,
@@ -634,30 +634,30 @@
       }
     },
     "facebook": {
-      "add_type_removed": {},
-      "added": 2,
-      "duplicates": 0,
       "input": 563,
-      "merged": 0,
-      "output": 43,
+      "duplicates": 0,
       "removed": 522,
+      "added": 3,
+      "merged": 0,
+      "output": 44,
       "type_removed": {
         "IP-ASN": 1,
         "IP-CIDR": 23
       },
+      "add_type_removed": {},
       "types": {
-        "DOMAIN-SUFFIX": 43
+        "DOMAIN-SUFFIX": 44
       }
     },
     "forcedirect": {
-      "input": 22,
-      "duplicates": 0,
-      "removed": 0,
+      "add_type_removed": {},
       "added": 0,
+      "duplicates": 0,
+      "input": 22,
       "merged": 0,
       "output": 22,
+      "removed": 0,
       "type_removed": {},
-      "add_type_removed": {},
       "types": {
         "DOMAIN": 1,
         "DOMAIN-SUFFIX": 21
@@ -730,16 +730,16 @@
       }
     },
     "global": {
-      "add_type_removed": {},
-      "added": 3,
-      "duplicates": 0,
       "input": 1278,
+      "duplicates": 0,
+      "removed": 134,
+      "added": 3,
       "merged": 0,
       "output": 1147,
-      "removed": 134,
       "type_removed": {
         "USER-AGENT": 1
       },
+      "add_type_removed": {},
       "types": {
         "DOMAIN": 7,
         "DOMAIN-KEYWORD": 2,
@@ -1520,8 +1520,8 @@
     },
     {
       "behavior": "domain",
-      "rule_count": 43,
       "subset": false,
+      "rule_count": 44,
       "path": "rules/mihomo/lite/Meta.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/lite/Meta",
@@ -1530,8 +1530,8 @@
       "binary": "rules/mihomo/lite/Meta.mrs"
     },
     {
-      "rule_count": 43,
       "subset": false,
+      "rule_count": 44,
       "path": "rules/sing-box/lite/Meta.json",
       "app": "sing-box",
       "base": "rules/sing-box/lite/Meta",
@@ -1541,8 +1541,8 @@
     },
     {
       "behavior": "domain",
-      "subset": false,
       "rule_count": 22,
+      "subset": false,
       "path": "rules/mihomo/ForceDirect.yaml",
       "app": "mihomo",
       "base": "rules/mihomo/ForceDirect",
@@ -1551,8 +1551,8 @@
       "binary": "rules/mihomo/ForceDirect.mrs"
     },
     {
-      "subset": false,
       "rule_count": 22,
+      "subset": false,
       "path": "rules/sing-box/ForceDirect.json",
       "app": "sing-box",
       "base": "rules/sing-box/ForceDirect",
@@ -4015,7 +4015,7 @@
     "sing-box": "sing-box version 1.14.10\n\nEnvironment: go1.26.12 linux/amd64\nTags: with_gvisor,with_quic,with_dhcp,with_wireguard,with_utls,with_acme,with_clash_api,with_tailscale,with_cloudflared,with_naive_outbound,with_usbip,with_openvpn,with_openconnect,http2legacy,badlinkname,tfogo_checklinkname0,with_purego\nRevision: b6687472371b340a3eb800beeba34d899c5df659\nCGO: disabled",
     "mihomo": "Mihomo Meta v1.19.35 linux amd64 with go1.26.12 Sat Dec 12 09:31:06 UTC 2026\nUse tags: with_gvisor"
   },
-  "config_sha256": "5fc25a91fcf9835425da37d8d7ee1fcce7480aa8cde118005b0a111cf7df68b2",
+  "config_sha256": "507ae5a30567709993d9d8d7db0b839233f0c1a91b232d26ec8ab4ffbdad9f2e",
   "compile_requested": true,
   "allowed_unsupported": {
     "rules/mihomo/lite/AI": {
@@ -5901,9 +5901,9 @@
     }
   },
   "provenance": {
-    "source_commit": "4a5389af4dc050c5225ce0879de794f15b0aad81",
+    "source_commit": "cf39c8f837a636640013d7632a82e44ca8ea989f",
     "upstream_commit": "24e7dcdbb941b09ec8af1282e5d760456b463f6f",
-    "github_run_id": "50682513236",
+    "github_run_id": "50744769327",
     "github_run_attempt": "1"
   },
   "complete": true,
@@ -5985,21 +5985,21 @@
   "catalogs": {
     "rules/mihomo/catalog.md": {
       "rule_sets": 107,
-      "rules": 754993,
+      "rules": 754994,
       "skipped": 2,
       "removed": 226623,
       "removed_unknown": 5
     },
     "rules/sing-box/catalog.md": {
       "rule_sets": 108,
-      "rules": 755607,
+      "rules": 755608,
       "skipped": 2,
       "removed": 227027,
       "removed_unknown": 5
     },
     "rules/catalog.md": {
       "rule_sets": 61,
-      "rules": 100424,
+      "rules": 100425,
       "skipped": 0,
       "removed": 228026,
       "removed_unknown": 10
@@ -6018,7 +6018,7 @@
     "rules/RejectIP/sukka_reject_ip_contain_china.txt": "40fecbbafbb6ad297dc487f3f61fb4964a968b3ee77976662c91d7049e4e9c06",
     "rules/RejectIP/sukka_reject_ip_contain_china_ipv6.txt": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
     "rules/RejectSupplements.list": "b83e04d43fc5db628b0693d7e4ae4119006b301352b17c7eb9839e118a7ecfe8",
-    "rules/catalog.md": "9d8f54b89b0f2471b1068b54fc569f83ceea439a9cd63343dc6bcee8ce1bb251",
+    "rules/catalog.md": "541518b98733378b76db4fc50d77541dfd779ee0d9745a68cfe2707a13a1acdc",
     "rules/domainset/Apple_CDN.list": "4d9c105b8b65b6aef8d7e7dd61ab5b1e4bc4320fd6d6b539767ae6369e6b694d",
     "rules/domainset/CDN.list": "2bc6fd0a348c78b1d435c13c99f7c0d74234e99c5f37af02d19f34f6ef592b5b",
     "rules/domainset/Download.list": "dcf59e8a428a210e7551e0f7e60a6cfd1cdecdf542a36b080880db32fde470ee",
@@ -6033,7 +6033,7 @@
     "rules/lite/Global.list": "d472a3c4944d6a7db9724ae5db22ce1a6d33b4e2b78c7728f987824492389bab",
     "rules/lite/Google.list": "0cfb0bb30815970e15951a054ec5896626f2d4e7b9a2ec8e537c9c8f1be964d3",
     "rules/lite/Lan.list": "34b627a864baefbf7979d953f10eabba0eda199499f9f9ce146bd0bd62136ee5",
-    "rules/lite/Meta.list": "32a561524d0e1efe39e59e735bcc981800a4937ad1387050ddf2739a3ff70a1f",
+    "rules/lite/Meta.list": "0b384e87af612ced3f0f75409b6b157188cb5c513b68dd80306fc4358982938a",
     "rules/lite/Microsoft.list": "8fe46bfefc135084b0d4eabbc60ebfdee5aab4fb8194f7c7b669927c91c0cc41",
     "rules/lite/Reddit.list": "c235c27a61f0cf137abfffa8566c4708fc04962eb5c162b3e315ff95c0ce420a",
     "rules/lite/Streaming.list": "76e0157e5b164e43900fe00e90f17f83bc739d7f5bbcdad277be05d6b6d0df9e",
@@ -6095,7 +6095,7 @@
     "rules/mihomo/RejectSupplements.ipcidr.yaml": "3eaacae86cb69343bfc908ae18cecee301db67927883bad65d2c3ebb3780d131",
     "rules/mihomo/RejectSupplements.yaml": "89ca615293ca6b3cf65250dc7c6a5be3c92c28dcaab9675c4b4a4bd2d1976fd5",
     "rules/mihomo/YouTube.list": "5168cec08d2f3817f317103b1faf2108218466d315fad2ea7416ba9469f101ed",
-    "rules/mihomo/catalog.md": "e8561a35bfce551c04bce87a42dcf5fdab8d69bf22cbdfbe1ea663bb6f93058b",
+    "rules/mihomo/catalog.md": "95a048dca3062f38374e26f9370a511b1c61744ee3425b5db2472390da53dd5c",
     "rules/mihomo/cf_preferred.mrs": "d31c72bfd93da913ffb43755d27d8ac6066b07f3d9402cdcea7192c115acb213",
     "rules/mihomo/cf_preferred.yaml": "350df7d7e383b2038790820bb594780f006bd1db7c85c1db273b2f6f11cad260",
     "rules/mihomo/lite/AI.mrs": "acddbd3768127a67c1e021709e5bdcf93908f24ad11bc1e814c0e925bcca0bcc",
@@ -6123,8 +6123,8 @@
     "rules/mihomo/lite/Google.yaml": "e489e2d0380cbc7c0432601f0329cd9d2c9a89a096e4998bba3b33321e788bb8",
     "rules/mihomo/lite/Lan.mrs": "34cf03b9e113c9bfc56037ebef8f9b1fc2cd8165ee1e6762faadc85b840d2b49",
     "rules/mihomo/lite/Lan.yaml": "706c21282c1186144c5550c1d13c3ffcb28a1dd4a1300646671604fd6d7bcfda",
-    "rules/mihomo/lite/Meta.mrs": "145d1e905b1e36dcc4e9695a04fe5f066c0cd607293e286cc93f568c6a17cc79",
-    "rules/mihomo/lite/Meta.yaml": "ca829a355e20531779540684dc7722ae119cab7887114752f3b37c7c3c6b61fd",
+    "rules/mihomo/lite/Meta.mrs": "443ca1811bc42253faf43dfcd8038743ab6a5808ee46ef2ed6090621faaaa287",
+    "rules/mihomo/lite/Meta.yaml": "c3d45f12eae6dad9fce774b0ce42de9095b0ea9e5330c9532ec36d3742a45820",
     "rules/mihomo/lite/Microsoft.mrs": "ac1e57ce707231b0ef307a4cb095a77c633baad90f163b0236d2eb73df5618f8",
     "rules/mihomo/lite/Microsoft.yaml": "26c51d2994e8d2fd03439ffa4a471b026ab794ad87bce76db2fa827aead81d22",
     "rules/mihomo/lite/Reddit.mrs": "192a097e999097c84a3fdfde656cc1f82ad67f4a0d7253bd3e0ee856d187e18c",
@@ -6422,7 +6422,7 @@
     "rules/sing-box/RejectSupplements.srs": "19b18980ffc708d72eda7822f746bef59b353244fd369da9ed0857f16c67c07f",
     "rules/sing-box/YouTube.json": "5feff25b2d478e4a98bc3892c7ef7dd8ef0363d876a157b1a7fabb4a1da84f4c",
     "rules/sing-box/YouTube.srs": "615718914b4cce051498e039bc3045ed4f225c328673aed51d40c95eaec6b87f",
-    "rules/sing-box/catalog.md": "2e12c81d126b599c0e901586ae45482aae90086427e6a7dde95f146b6481f276",
+    "rules/sing-box/catalog.md": "da4424a82daf4fbd66c01f353a4e22b98210c98c3f755d1ea3deecfff5182ada",
     "rules/sing-box/cf_preferred.json": "b7c17840091c07e36f02231e029643d4c0dd25f9014d2e2ed01a1ceb5e48a60c",
     "rules/sing-box/cf_preferred.srs": "970d1eea764b400ebdc713b7314ec1cdb116b03de22d7016e97669cb6f8fb6a2",
     "rules/sing-box/lite/AI.json": "8847ed98b622c8d2fa1104d297f2451f9887685653e1a4a855cee19105e1c4b0",
@@ -6447,8 +6447,8 @@
     "rules/sing-box/lite/Google.srs": "d864afc00ccf7234c2e88a7371c92aeeb30a73e43da183cdcca675d69c4b3af6",
     "rules/sing-box/lite/Lan.json": "860fab23a52c2a42da045646b8bbf54a8d0d21e5cb10fe949098bf1d2c30bd17",
     "rules/sing-box/lite/Lan.srs": "f27406be16bba9e59c9dede2ec624193372adf5364c9fb1802727e89bc1b6f66",
-    "rules/sing-box/lite/Meta.json": "b9c936e40f54552cfa8378051392c4ccf3bf1ad8825e80106e739009db2372b4",
-    "rules/sing-box/lite/Meta.srs": "cbabf1c6e9913021b9b614f892d5b96c2b6ea884e6a8e989612eea1cd3454f9a",
+    "rules/sing-box/lite/Meta.json": "3f0791907a45a037c9861601bb615bd46917c0fc37194bc0d9ec238305d33501",
+    "rules/sing-box/lite/Meta.srs": "20b8e081bad0f57fe40271d065dde5c87deaa28baf76f44d0f4b661856962aeb",
     "rules/sing-box/lite/Microsoft.json": "bac9d2c27eefff80d67a0714266e40bf1ba68020ad728181d4f8511fdf2f5654",
     "rules/sing-box/lite/Microsoft.srs": "67e2597a79ce83b65caef18654f6cc9067be257636304599643d1f1448d23820",
     "rules/sing-box/lite/Reddit.json": "c903481fc97185abfbcdd3810eafa58a2c2f59c4db211183bd6704806ce6c89c",
@@ -6612,5 +6612,5 @@
     "rules/surge/original/Google.list": "4b08fd3ef47e2668d2a4bb79777773e2408394fdda60ac36014e1a4d3456ba6f",
     "rules/surge/original/YouTube.list": "42274e143447066e26e1ebbf21ae03ce6efb40827f41e2775a84fb16d390713d"
   },
-  "elapsed_seconds": 27.249
+  "elapsed_seconds": 23.794
 }
