@@ -6,12 +6,12 @@
 
 | NAME | DESCRIPTION | RULES | REMOVED | SKIPPED |
 | --- | --- | ---: | ---: | ---: |
-| [mihomo](mihomo/catalog.md) | 107 个规则集，按规则计数 | 754,994 | ≥ 226,623 | 2 |
-| [sing-box](sing-box/catalog.md) | 108 个规则集，按匹配值计数 | 755,608 | ≥ 227,027 | 2 |
+| [mihomo](mihomo/catalog.md) | 107 个规则集，按规则计数 | 754,539 | ≥ 225,878 | 1 |
+| [sing-box](sing-box/catalog.md) | 108 个规则集，按匹配值计数 | 755,153 | ≥ 226,282 | 1 |
 
 ## 文本规则
 
-共 61 个文本规则文件，100,425 条规则，主动剔除 ≥ 228,026 条。
+共 53 个文本规则文件，99,837 条规则，主动剔除 ≥ 227,281 条。
 
 同一内容的不同客户端版本、依赖中间文件会分别列出，数量不代表全局去重后的规则数。原始上游快照不计入此表；REMOVED 仅统计当前任务的主动筛选，不含去重、覆盖合并及依赖任务筛选，文本 SKIPPED 为 —。
 
@@ -36,21 +36,13 @@ CIDR 集合运算无法按网段条数计算剔除数量，REMOVED 显示 —；
 | [domainset/Download.list](domainset/Download.list) | 任务 domainset-download | 1,971 | 0 | — | [LIST](domainset/Download.list) |
 | [ip/Telegram_IP.list](ip/Telegram_IP.list) | 任务 telegram-ip | 13 | 0 | — | [LIST](ip/Telegram_IP.list) |
 | [lite/AI.list](lite/AI.list) | 任务 ai | 59 | 2 | — | [LIST](lite/AI.list) |
-| [lite/Amazon.list](lite/Amazon.list) | 任务 amazon | 119 | 35 | — | [LIST](lite/Amazon.list) |
 | [lite/CDN.list](lite/CDN.list) | 任务 cdn | 358 | 4,345 | — | [LIST](lite/CDN.list) |
-| [lite/Cloudflare.list](lite/Cloudflare.list) | 任务 cloudflare | 39 | 5 | — | [LIST](lite/Cloudflare.list) |
-| [lite/Discord.list](lite/Discord.list) | 任务 discord | 25 | 4 | — | [LIST](lite/Discord.list) |
 | [lite/Domestic.list](lite/Domestic.list) | 任务 domestic | 868 | 10 | — | [LIST](lite/Domestic.list) |
-| [lite/GitHub.list](lite/GitHub.list) | 任务 github | 25 | 6 | — | [LIST](lite/GitHub.list) |
-| [lite/Global.list](lite/Global.list) | 任务 global | 1,147 | 134 | — | [LIST](lite/Global.list) |
-| [lite/Google.list](lite/Google.list) | 任务 google | 314 | 127 | — | [LIST](lite/Google.list) |
+| [lite/GitHub.list](lite/GitHub.list) | 任务 github | 17 | 0 | — | [LIST](lite/GitHub.list) |
+| [lite/Global.list](lite/Global.list) | 任务 global | 1,152 | 129 | — | [LIST](lite/Global.list) |
 | [lite/Lan.list](lite/Lan.list) | 任务 lan | 31 | 18 | — | [LIST](lite/Lan.list) |
-| [lite/Meta.list](lite/Meta.list) | 任务 facebook | 44 | 522 | — | [LIST](lite/Meta.list) |
 | [lite/Microsoft.list](lite/Microsoft.list) | 任务 microsoft | 87 | 3 | — | [LIST](lite/Microsoft.list) |
-| [lite/Reddit.list](lite/Reddit.list) | 任务 reddit | 5 | 3 | — | [LIST](lite/Reddit.list) |
 | [lite/Streaming.list](lite/Streaming.list) | 任务 streaming | 230 | 108 | — | [LIST](lite/Streaming.list) |
-| [lite/Twitter.list](lite/Twitter.list) | 任务 twitter | 24 | 9 | — | [LIST](lite/Twitter.list) |
-| [lite/YouTube.list](lite/YouTube.list) | 任务 youtube | 15 | 29 | — | [LIST](lite/YouTube.list) |
 | [lite/connectivity_check.list](lite/connectivity_check.list) | 任务 connectivity-check | 20 | 8 | — | [LIST](lite/connectivity_check.list) |
 | [lite/reject.list](lite/reject.list) | 任务 reject-white | 81,387 | 70,802 | — | [LIST](lite/reject.list) |
 | [loon/Amazon.list](loon/Amazon.list) | 任务 regional-loon-amazon | 167 | 38 | — | [LIST](loon/Amazon.list) |

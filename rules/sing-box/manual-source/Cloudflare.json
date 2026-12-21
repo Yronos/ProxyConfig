@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "cloudflare.com",
+        "cloudflareinsights.com",
+        "cloudflarestatus.com",
+        "cloudflareclient.com",
+        "workers.dev",
+        "pages.dev",
+        "r2.dev",
+        "cloudflarestorage.com",
+        "cloudflarestream.com",
+        "trycloudflare.com",
+        "cfargotunnel.com",
+        "cloudflareaccess.com",
+        "cloudflare-dns.com"
+      ]
+    },
+    {
+      "domain": [
+        "imagedelivery.net",
+        "videodelivery.net",
+        "one.one.one.one",
+        "cfl.re"
+      ]
+    }
+  ]
+}

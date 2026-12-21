@@ -1,0 +1,43 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "google.com",
+        "gmail.com",
+        "googlemail.com",
+        "googleapis.com",
+        "gstatic.com",
+        "googleusercontent.com",
+        "googlesyndication.com",
+        "googleadservices.com",
+        "doubleclick.net",
+        "google-analytics.com",
+        "googletagmanager.com",
+        "recaptcha.net",
+        "android.com",
+        "chrome.com",
+        "blogger.com",
+        "blogspot.com",
+        "gvt1.com",
+        "gvt2.com",
+        "gvt3.com",
+        "firebase.com"
+      ]
+    },
+    {
+      "domain": [
+        "g.co",
+        "blog.google",
+        "about.google",
+        "ai.google",
+        "share.google",
+        "google.dev",
+        "notebooklm.google",
+        "notebook.google",
+        "deepmind.google",
+        "domains.google"
+      ]
+    }
+  ]
+}

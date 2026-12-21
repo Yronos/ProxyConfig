@@ -1,6 +1,6 @@
 # sing-box Routing Rule Sets
 
-共 108 个规则集，755,608 条匹配值，主动剔除 ≥ 227,027 条，转换跳过 2 条。
+共 108 个规则集，755,153 条匹配值，主动剔除 ≥ 226,282 条，转换跳过 1 条。
 
 统计仅包含本轮构建产物；不同规则集之间未全局去重。
 
@@ -12,7 +12,6 @@ RULES 按 JSON 中各匹配字段的值计数，递归统计逻辑子规则；�
 
 | NAME | DESCRIPTION | RULES | REMOVED | SKIPPED | FILES |
 | --- | --- | ---: | ---: | ---: | --- |
-| [Bahamut](Bahamut.json) | 任务 bahamut | 5 | 0 | 0 | [JSON](Bahamut.json) / [SRS](Bahamut.srs) |
 | [Biliintl](Biliintl.json) | 任务 biliintl | 12 | 0 | 0 | [JSON](Biliintl.json) / [SRS](Biliintl.srs) |
 | [CloudIP/aliyun_non_china](CloudIP/aliyun_non_china.json) | 任务 cloudip-aliyun | 150 | — | 0 | [JSON](CloudIP/aliyun_non_china.json) / [SRS](CloudIP/aliyun_non_china.srs) |
 | [CloudIP/bytedance_non_china](CloudIP/bytedance_non_china.json) | 任务 cloudip-bytedance | 91 | — | 0 | [JSON](CloudIP/bytedance_non_china.json) / [SRS](CloudIP/bytedance_non_china.srs) |
@@ -33,24 +32,25 @@ RULES 按 JSON 中各匹配字段的值计数，递归统计逻辑子规则；�
 | [YouTube](YouTube.json) | 任务 regional-mihomo-youtube | 37 | 146 | 0 | [JSON](YouTube.json) / [SRS](YouTube.srs) |
 | [cf_preferred](cf_preferred.json) | 任务 cf-preferred | 9 | 0 | 0 | [JSON](cf_preferred.json) / [SRS](cf_preferred.srs) |
 | [lite/AI](lite/AI.json) | 任务 ai | 58 | 2 | 1 | [JSON](lite/AI.json) / [SRS](lite/AI.srs) |
-| [lite/Amazon](lite/Amazon.json) | 任务 amazon | 118 | 35 | 1 | [JSON](lite/Amazon.json) / [SRS](lite/Amazon.srs) |
 | [lite/Bilibili](lite/Bilibili.json) | 任务 bilibili | 6 | 0 | 0 | [JSON](lite/Bilibili.json) / [SRS](lite/Bilibili.srs) |
 | [lite/CDN](lite/CDN.json) | 任务 cdn | 358 | 4,345 | 0 | [JSON](lite/CDN.json) / [SRS](lite/CDN.srs) |
-| [lite/Cloudflare](lite/Cloudflare.json) | 任务 cloudflare | 39 | 5 | 0 | [JSON](lite/Cloudflare.json) / [SRS](lite/Cloudflare.srs) |
-| [lite/Discord](lite/Discord.json) | 任务 discord | 25 | 4 | 0 | [JSON](lite/Discord.json) / [SRS](lite/Discord.srs) |
 | [lite/Domestic](lite/Domestic.json) | 任务 domestic | 868 | 10 | 0 | [JSON](lite/Domestic.json) / [SRS](lite/Domestic.srs) |
-| [lite/GitHub](lite/GitHub.json) | 任务 github | 25 | 6 | 0 | [JSON](lite/GitHub.json) / [SRS](lite/GitHub.srs) |
-| [lite/Global](lite/Global.json) | 任务 global | 1,147 | 134 | 0 | [JSON](lite/Global.json) / [SRS](lite/Global.srs) |
-| [lite/Google](lite/Google.json) | 任务 google | 314 | 127 | 0 | [JSON](lite/Google.json) / [SRS](lite/Google.srs) |
+| [lite/Global](lite/Global.json) | 任务 global | 1,152 | 129 | 0 | [JSON](lite/Global.json) / [SRS](lite/Global.srs) |
 | [lite/Lan](lite/Lan.json) | 任务 lan | 31 | 18 | 0 | [JSON](lite/Lan.json) / [SRS](lite/Lan.srs) |
-| [lite/Meta](lite/Meta.json) | 任务 facebook | 44 | 522 | 0 | [JSON](lite/Meta.json) / [SRS](lite/Meta.srs) |
 | [lite/Microsoft](lite/Microsoft.json) | 任务 microsoft | 87 | 3 | 0 | [JSON](lite/Microsoft.json) / [SRS](lite/Microsoft.srs) |
-| [lite/Reddit](lite/Reddit.json) | 任务 reddit | 5 | 3 | 0 | [JSON](lite/Reddit.json) / [SRS](lite/Reddit.srs) |
 | [lite/Streaming](lite/Streaming.json) | 任务 streaming | 230 | 108 | 0 | [JSON](lite/Streaming.json) / [SRS](lite/Streaming.srs) |
-| [lite/Twitter](lite/Twitter.json) | 任务 twitter | 24 | 9 | 0 | [JSON](lite/Twitter.json) / [SRS](lite/Twitter.srs) |
-| [lite/YouTube](lite/YouTube.json) | 任务 youtube | 15 | 29 | 0 | [JSON](lite/YouTube.json) / [SRS](lite/YouTube.srs) |
 | [lite/connectivity_check](lite/connectivity_check.json) | 任务 connectivity-check | 20 | 8 | 0 | [JSON](lite/connectivity_check.json) / [SRS](lite/connectivity_check.srs) |
 | [lite/reject](lite/reject.json) | 任务 reject-white | 81,387 | 70,802 | 0 | [JSON](lite/reject.json) / [SRS](lite/reject.srs) |
+| [manual-source/Amazon](manual-source/Amazon.json) | 任务 amazon | 18 | 0 | 0 | [JSON](manual-source/Amazon.json) / [SRS](manual-source/Amazon.srs) |
+| [manual-source/Bahamut](manual-source/Bahamut.json) | 任务 bahamut | 5 | 0 | 0 | [JSON](manual-source/Bahamut.json) / [SRS](manual-source/Bahamut.srs) |
+| [manual-source/Cloudflare](manual-source/Cloudflare.json) | 任务 cloudflare | 17 | 0 | 0 | [JSON](manual-source/Cloudflare.json) / [SRS](manual-source/Cloudflare.srs) |
+| [manual-source/Discord](manual-source/Discord.json) | 任务 discord | 14 | 0 | 0 | [JSON](manual-source/Discord.json) / [SRS](manual-source/Discord.srs) |
+| [manual-source/GitHub](manual-source/GitHub.json) | 任务 github | 17 | 0 | 0 | [JSON](manual-source/GitHub.json) / [SRS](manual-source/GitHub.srs) |
+| [manual-source/Google](manual-source/Google.json) | 任务 google | 30 | 0 | 0 | [JSON](manual-source/Google.json) / [SRS](manual-source/Google.srs) |
+| [manual-source/Meta](manual-source/Meta.json) | 任务 meta | 27 | 0 | 0 | [JSON](manual-source/Meta.json) / [SRS](manual-source/Meta.srs) |
+| [manual-source/Reddit](manual-source/Reddit.json) | 任务 reddit | 8 | 0 | 0 | [JSON](manual-source/Reddit.json) / [SRS](manual-source/Reddit.srs) |
+| [manual-source/Twitter](manual-source/Twitter.json) | 任务 x | 5 | 0 | 0 | [JSON](manual-source/Twitter.json) / [SRS](manual-source/Twitter.srs) |
+| [manual-source/YouTube](manual-source/YouTube.json) | 任务 youtube | 13 | 0 | 0 | [JSON](manual-source/YouTube.json) / [SRS](manual-source/YouTube.srs) |
 | [manual/test](manual/test.json) | 手写原生规则 | 2 | 0 | 0 | [JSON](manual/test.json) / [SRS](manual/test.srs) |
 | [sukka/domainset/apple_cdn](sukka/domainset/apple_cdn.json) | Sukka 原生导入 | 159 | 0 | 0 | [JSON](sukka/domainset/apple_cdn.json) / [SRS](sukka/domainset/apple_cdn.srs) |
 | [sukka/domainset/cdn](sukka/domainset/cdn.json) | Sukka 原生导入 | 4,703 | 0 | 0 | [JSON](sukka/domainset/cdn.json) / [SRS](sukka/domainset/cdn.srs) |

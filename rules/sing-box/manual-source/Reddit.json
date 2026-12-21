@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "reddit.com",
+        "redd.it",
+        "redditmedia.com",
+        "redditstatic.com",
+        "reddituploads.com",
+        "reddithelp.com",
+        "redditstatus.com"
+      ]
+    },
+    {
+      "domain": [
+        "reddit.app.link"
+      ]
+    }
+  ]
+}

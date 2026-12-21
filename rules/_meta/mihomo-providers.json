@@ -19,22 +19,15 @@
     "mrs_subset": false,
     "binary": "rules/mihomo/lite/AI.mrs"
   },
-  "rules/mihomo/lite/Amazon.full.yaml": {
-    "behavior": "classical",
-    "mrs_subset": false,
-    "binary": null
-  },
-  "rules/mihomo/lite/Amazon.yaml": {
-    "behavior": "domain",
-    "mrs_subset": true,
-    "binary": "rules/mihomo/lite/Amazon.mrs",
-    "complete": "rules/mihomo/lite/Amazon.full.yaml",
-    "compatibility": true
-  },
-  "rules/mihomo/Bahamut.yaml": {
+  "rules/mihomo/manual-source/Amazon.yaml": {
     "behavior": "domain",
     "mrs_subset": false,
-    "binary": "rules/mihomo/Bahamut.mrs"
+    "binary": "rules/mihomo/manual-source/Amazon.mrs"
+  },
+  "rules/mihomo/manual-source/Bahamut.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/manual-source/Bahamut.mrs"
   },
   "rules/mihomo/lite/Bilibili.yaml": {
     "behavior": "domain",
@@ -56,10 +49,10 @@
     "mrs_subset": false,
     "binary": "rules/mihomo/cf_preferred.mrs"
   },
-  "rules/mihomo/lite/Cloudflare.yaml": {
+  "rules/mihomo/manual-source/Cloudflare.yaml": {
     "behavior": "domain",
     "mrs_subset": false,
-    "binary": "rules/mihomo/lite/Cloudflare.mrs"
+    "binary": "rules/mihomo/manual-source/Cloudflare.mrs"
   },
   "rules/mihomo/CloudIP/aliyun_non_china.yaml": {
     "behavior": "ipcidr",
@@ -98,30 +91,25 @@
     "complete": "rules/mihomo/DirectSupplements.full.yaml",
     "compatibility": true
   },
-  "rules/mihomo/lite/Discord.yaml": {
+  "rules/mihomo/manual-source/Discord.yaml": {
     "behavior": "domain",
     "mrs_subset": false,
-    "binary": "rules/mihomo/lite/Discord.mrs"
+    "binary": "rules/mihomo/manual-source/Discord.mrs"
   },
   "rules/mihomo/lite/Domestic.yaml": {
     "behavior": "domain",
     "mrs_subset": false,
     "binary": "rules/mihomo/lite/Domestic.mrs"
   },
-  "rules/mihomo/lite/Meta.yaml": {
-    "behavior": "domain",
-    "mrs_subset": false,
-    "binary": "rules/mihomo/lite/Meta.mrs"
-  },
   "rules/mihomo/ForceDirect.yaml": {
     "behavior": "domain",
     "mrs_subset": false,
     "binary": "rules/mihomo/ForceDirect.mrs"
   },
-  "rules/mihomo/lite/GitHub.yaml": {
+  "rules/mihomo/manual-source/GitHub.yaml": {
     "behavior": "domain",
     "mrs_subset": false,
-    "binary": "rules/mihomo/lite/GitHub.mrs"
+    "binary": "rules/mihomo/manual-source/GitHub.mrs"
   },
   "rules/mihomo/lite/Global.full.yaml": {
     "behavior": "classical",
@@ -135,22 +123,20 @@
     "complete": "rules/mihomo/lite/Global.full.yaml",
     "compatibility": true
   },
-  "rules/mihomo/lite/Google.full.yaml": {
-    "behavior": "classical",
-    "mrs_subset": false,
-    "binary": null
-  },
-  "rules/mihomo/lite/Google.yaml": {
+  "rules/mihomo/manual-source/Google.yaml": {
     "behavior": "domain",
-    "mrs_subset": true,
-    "binary": "rules/mihomo/lite/Google.mrs",
-    "complete": "rules/mihomo/lite/Google.full.yaml",
-    "compatibility": true
+    "mrs_subset": false,
+    "binary": "rules/mihomo/manual-source/Google.mrs"
   },
   "rules/mihomo/lite/Lan.yaml": {
     "behavior": "domain",
     "mrs_subset": false,
     "binary": "rules/mihomo/lite/Lan.mrs"
+  },
+  "rules/mihomo/manual-source/Meta.yaml": {
+    "behavior": "domain",
+    "mrs_subset": false,
+    "binary": "rules/mihomo/manual-source/Meta.mrs"
   },
   "rules/mihomo/lite/Microsoft.yaml": {
     "behavior": "domain",
@@ -194,10 +180,10 @@
     "mrs_subset": false,
     "binary": "rules/mihomo/ProxyUS.mrs"
   },
-  "rules/mihomo/lite/Reddit.yaml": {
+  "rules/mihomo/manual-source/Reddit.yaml": {
     "behavior": "domain",
     "mrs_subset": false,
-    "binary": "rules/mihomo/lite/Reddit.mrs"
+    "binary": "rules/mihomo/manual-source/Reddit.mrs"
   },
   "rules/mihomo/RejectDesktop.yaml": {
     "behavior": "domain",
@@ -226,15 +212,15 @@
     "complete": "rules/mihomo/lite/Streaming.full.yaml",
     "compatibility": true
   },
-  "rules/mihomo/lite/Twitter.yaml": {
+  "rules/mihomo/manual-source/Twitter.yaml": {
     "behavior": "domain",
     "mrs_subset": false,
-    "binary": "rules/mihomo/lite/Twitter.mrs"
+    "binary": "rules/mihomo/manual-source/Twitter.mrs"
   },
-  "rules/mihomo/lite/YouTube.yaml": {
+  "rules/mihomo/manual-source/YouTube.yaml": {
     "behavior": "domain",
     "mrs_subset": false,
-    "binary": "rules/mihomo/lite/YouTube.mrs"
+    "binary": "rules/mihomo/manual-source/YouTube.mrs"
   },
   "rules/mihomo/sukka/domainset/apple_cdn.yaml": {
     "behavior": "domain",

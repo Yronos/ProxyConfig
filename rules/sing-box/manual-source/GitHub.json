@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "github.com",
+        "github.io",
+        "github.dev",
+        "githubpreview.dev",
+        "ghe.com",
+        "githubnext.com",
+        "githubsupport.com",
+        "githubusercontent.com",
+        "githubassets.com",
+        "githubcopilot.com",
+        "githubstatus.com"
+      ]
+    },
+    {
+      "domain": [
+        "github-cloud.s3.amazonaws.com",
+        "ghcr.io",
+        "gh.io",
+        "git.io",
+        "repo.new",
+        "github.blog"
+      ]
+    }
+  ]
+}

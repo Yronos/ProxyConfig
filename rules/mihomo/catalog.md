@@ -1,6 +1,6 @@
 # mihomo Routing Rule Sets
 
-共 107 个规则集，754,994 条规则，主动剔除 ≥ 226,623 条，转换跳过 2 条。
+共 107 个规则集，754,539 条规则，主动剔除 ≥ 225,878 条，转换跳过 1 条。
 
 统计仅包含本轮构建产物；不同规则集之间未全局去重。
 
@@ -12,7 +12,6 @@ RULES 按完整 YAML 的 payload 条目计数；YAML/MRS 以及 domain/ipcidr �
 
 | NAME | DESCRIPTION | RULES | REMOVED | SKIPPED | FILES |
 | --- | --- | ---: | ---: | ---: | --- |
-| [Bahamut](Bahamut.yaml) | 任务 bahamut；domain | 5 | 0 | 0 | [YAML domain](Bahamut.yaml) / [MRS domain](Bahamut.mrs) |
 | [Biliintl](Biliintl.yaml) | 任务 biliintl；domain | 12 | 0 | 0 | [YAML domain](Biliintl.yaml) / [MRS domain](Biliintl.mrs) |
 | [CloudIP/aliyun_non_china](CloudIP/aliyun_non_china.yaml) | 任务 cloudip-aliyun；ipcidr | 150 | — | 0 | [YAML ipcidr](CloudIP/aliyun_non_china.yaml) / [MRS ipcidr](CloudIP/aliyun_non_china.mrs) |
 | [CloudIP/bytedance_non_china](CloudIP/bytedance_non_china.yaml) | 任务 cloudip-bytedance；ipcidr | 91 | — | 0 | [YAML ipcidr](CloudIP/bytedance_non_china.yaml) / [MRS ipcidr](CloudIP/bytedance_non_china.mrs) |
@@ -31,24 +30,25 @@ RULES 按完整 YAML 的 payload 条目计数；YAML/MRS 以及 domain/ipcidr �
 | [RejectSupplements](RejectSupplements.yaml) | 任务 adavenue；classical；含子集，规则数按完整 YAML | 762 | 235 | 0 | [YAML classical 完整](RejectSupplements.yaml) / [YAML domain 子集 745](RejectSupplements.domain.yaml) / [MRS domain 子集 745](RejectSupplements.domain.mrs) / [YAML ipcidr 子集 13](RejectSupplements.ipcidr.yaml) / [MRS ipcidr 子集 13](RejectSupplements.ipcidr.mrs) |
 | [cf_preferred](cf_preferred.yaml) | 任务 cf-preferred；domain | 9 | 0 | 0 | [YAML domain](cf_preferred.yaml) / [MRS domain](cf_preferred.mrs) |
 | [lite/AI](lite/AI.yaml) | 任务 ai；domain | 58 | 2 | 1 | [YAML domain](lite/AI.yaml) / [MRS domain](lite/AI.mrs) |
-| [lite/Amazon](lite/Amazon.full.yaml) | 任务 amazon；classical；含子集，规则数按完整 YAML | 118 | 35 | 1 | [YAML classical 完整](lite/Amazon.full.yaml) / [YAML domain 子集 117](lite/Amazon.yaml) / [MRS domain 子集 117](lite/Amazon.mrs) |
 | [lite/Bilibili](lite/Bilibili.yaml) | 任务 bilibili；domain | 6 | 0 | 0 | [YAML domain](lite/Bilibili.yaml) / [MRS domain](lite/Bilibili.mrs) |
 | [lite/CDN](lite/CDN.yaml) | 任务 cdn；domain | 358 | 4,345 | 0 | [YAML domain](lite/CDN.yaml) / [MRS domain](lite/CDN.mrs) |
-| [lite/Cloudflare](lite/Cloudflare.yaml) | 任务 cloudflare；domain | 39 | 5 | 0 | [YAML domain](lite/Cloudflare.yaml) / [MRS domain](lite/Cloudflare.mrs) |
-| [lite/Discord](lite/Discord.yaml) | 任务 discord；domain | 25 | 4 | 0 | [YAML domain](lite/Discord.yaml) / [MRS domain](lite/Discord.mrs) |
 | [lite/Domestic](lite/Domestic.yaml) | 任务 domestic；domain | 868 | 10 | 0 | [YAML domain](lite/Domestic.yaml) / [MRS domain](lite/Domestic.mrs) |
-| [lite/GitHub](lite/GitHub.yaml) | 任务 github；domain | 25 | 6 | 0 | [YAML domain](lite/GitHub.yaml) / [MRS domain](lite/GitHub.mrs) |
-| [lite/Global](lite/Global.full.yaml) | 任务 global；classical；含子集，规则数按完整 YAML | 1,147 | 134 | 0 | [YAML classical 完整](lite/Global.full.yaml) / [YAML domain 子集 1,145](lite/Global.yaml) / [MRS domain 子集 1,145](lite/Global.mrs) |
-| [lite/Google](lite/Google.full.yaml) | 任务 google；classical；含子集，规则数按完整 YAML | 314 | 127 | 0 | [YAML classical 完整](lite/Google.full.yaml) / [YAML domain 子集 313](lite/Google.yaml) / [MRS domain 子集 313](lite/Google.mrs) |
+| [lite/Global](lite/Global.full.yaml) | 任务 global；classical；含子集，规则数按完整 YAML | 1,152 | 129 | 0 | [YAML classical 完整](lite/Global.full.yaml) / [YAML domain 子集 1,150](lite/Global.yaml) / [MRS domain 子集 1,150](lite/Global.mrs) |
 | [lite/Lan](lite/Lan.yaml) | 任务 lan；domain | 31 | 18 | 0 | [YAML domain](lite/Lan.yaml) / [MRS domain](lite/Lan.mrs) |
-| [lite/Meta](lite/Meta.yaml) | 任务 facebook；domain | 44 | 522 | 0 | [YAML domain](lite/Meta.yaml) / [MRS domain](lite/Meta.mrs) |
 | [lite/Microsoft](lite/Microsoft.yaml) | 任务 microsoft；domain | 87 | 3 | 0 | [YAML domain](lite/Microsoft.yaml) / [MRS domain](lite/Microsoft.mrs) |
-| [lite/Reddit](lite/Reddit.yaml) | 任务 reddit；domain | 5 | 3 | 0 | [YAML domain](lite/Reddit.yaml) / [MRS domain](lite/Reddit.mrs) |
 | [lite/Streaming](lite/Streaming.full.yaml) | 任务 streaming；classical；含子集，规则数按完整 YAML | 230 | 108 | 0 | [YAML classical 完整](lite/Streaming.full.yaml) / [YAML domain 子集 218](lite/Streaming.yaml) / [MRS domain 子集 218](lite/Streaming.mrs) |
-| [lite/Twitter](lite/Twitter.yaml) | 任务 twitter；domain | 24 | 9 | 0 | [YAML domain](lite/Twitter.yaml) / [MRS domain](lite/Twitter.mrs) |
-| [lite/YouTube](lite/YouTube.yaml) | 任务 youtube；domain | 15 | 29 | 0 | [YAML domain](lite/YouTube.yaml) / [MRS domain](lite/YouTube.mrs) |
 | [lite/connectivity_check](lite/connectivity_check.yaml) | 任务 connectivity-check；domain | 20 | 8 | 0 | [YAML domain](lite/connectivity_check.yaml) / [MRS domain](lite/connectivity_check.mrs) |
 | [lite/reject](lite/reject.yaml) | 任务 reject-white；domain | 81,387 | 70,802 | 0 | [YAML domain](lite/reject.yaml) / [MRS domain](lite/reject.mrs) |
+| [manual-source/Amazon](manual-source/Amazon.yaml) | 任务 amazon；domain | 18 | 0 | 0 | [YAML domain](manual-source/Amazon.yaml) / [MRS domain](manual-source/Amazon.mrs) |
+| [manual-source/Bahamut](manual-source/Bahamut.yaml) | 任务 bahamut；domain | 5 | 0 | 0 | [YAML domain](manual-source/Bahamut.yaml) / [MRS domain](manual-source/Bahamut.mrs) |
+| [manual-source/Cloudflare](manual-source/Cloudflare.yaml) | 任务 cloudflare；domain | 17 | 0 | 0 | [YAML domain](manual-source/Cloudflare.yaml) / [MRS domain](manual-source/Cloudflare.mrs) |
+| [manual-source/Discord](manual-source/Discord.yaml) | 任务 discord；domain | 14 | 0 | 0 | [YAML domain](manual-source/Discord.yaml) / [MRS domain](manual-source/Discord.mrs) |
+| [manual-source/GitHub](manual-source/GitHub.yaml) | 任务 github；domain | 17 | 0 | 0 | [YAML domain](manual-source/GitHub.yaml) / [MRS domain](manual-source/GitHub.mrs) |
+| [manual-source/Google](manual-source/Google.yaml) | 任务 google；domain | 30 | 0 | 0 | [YAML domain](manual-source/Google.yaml) / [MRS domain](manual-source/Google.mrs) |
+| [manual-source/Meta](manual-source/Meta.yaml) | 任务 meta；domain | 27 | 0 | 0 | [YAML domain](manual-source/Meta.yaml) / [MRS domain](manual-source/Meta.mrs) |
+| [manual-source/Reddit](manual-source/Reddit.yaml) | 任务 reddit；domain | 8 | 0 | 0 | [YAML domain](manual-source/Reddit.yaml) / [MRS domain](manual-source/Reddit.mrs) |
+| [manual-source/Twitter](manual-source/Twitter.yaml) | 任务 x；domain | 5 | 0 | 0 | [YAML domain](manual-source/Twitter.yaml) / [MRS domain](manual-source/Twitter.mrs) |
+| [manual-source/YouTube](manual-source/YouTube.yaml) | 任务 youtube；domain | 13 | 0 | 0 | [YAML domain](manual-source/YouTube.yaml) / [MRS domain](manual-source/YouTube.mrs) |
 | [sukka/domainset/apple_cdn](sukka/domainset/apple_cdn.yaml) | Sukka 上游转换；domain | 159 | 0 | 0 | [YAML domain](sukka/domainset/apple_cdn.yaml) / [MRS domain](sukka/domainset/apple_cdn.mrs) / [原始 TXT](sukka/domainset/apple_cdn.txt) |
 | [sukka/domainset/cdn](sukka/domainset/cdn.yaml) | Sukka 上游转换；domain | 4,703 | 0 | 0 | [YAML domain](sukka/domainset/cdn.yaml) / [MRS domain](sukka/domainset/cdn.mrs) / [原始 TXT](sukka/domainset/cdn.txt) |
 | [sukka/domainset/download](sukka/domainset/download.yaml) | Sukka 上游转换；domain | 1,971 | 0 | 0 | [YAML domain](sukka/domainset/download.yaml) / [MRS domain](sukka/domainset/download.mrs) / [原始 TXT](sukka/domainset/download.txt) |
