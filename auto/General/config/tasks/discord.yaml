@@ -15,7 +15,7 @@ sources:
     # HTTP(S) 输入 URL；与 path、job 互斥。 默认：三选一。
     url:
     # 仓库内路径；full 中若有任务生成该路径，自动引用本轮结果。 默认：三选一。
-    path: rules/manual/discord.list
+    path: rules/manual/Discord.list
     # 引用任务 ID，自动先执行依赖；不能构成环。 默认：三选一。
     job:
     # rules / domainset / cidr / auto；job 结果已解析，不再次解析。 默认：rules。
