@@ -1,0 +1,26 @@
+# Main / Dashboard / API
+DOMAIN-SUFFIX,cloudflare.com
+DOMAIN-SUFFIX,cloudflareinsights.com
+DOMAIN-SUFFIX,cloudflarestatus.com
+DOMAIN-SUFFIX,cloudflareclient.com
+
+# Developer Platform
+DOMAIN-SUFFIX,workers.dev
+DOMAIN-SUFFIX,pages.dev
+DOMAIN-SUFFIX,r2.dev
+DOMAIN-SUFFIX,cloudflarestorage.com
+
+# Media Delivery
+DOMAIN,imagedelivery.net
+DOMAIN,videodelivery.net
+DOMAIN-SUFFIX,cloudflarestream.com
+
+# Tunnel / Access
+DOMAIN-SUFFIX,trycloudflare.com
+DOMAIN-SUFFIX,cfargotunnel.com
+DOMAIN-SUFFIX,cloudflareaccess.com
+
+# DNS / Short Link
+DOMAIN-SUFFIX,cloudflare-dns.com
+DOMAIN,one.one.one.one
+DOMAIN,cfl.re

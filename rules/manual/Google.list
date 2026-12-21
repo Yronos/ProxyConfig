@@ -1,0 +1,39 @@
+# Main / Mail / Short Link
+DOMAIN-SUFFIX,google.com
+DOMAIN-SUFFIX,gmail.com
+DOMAIN-SUFFIX,googlemail.com
+DOMAIN,g.co
+
+# API / Static / User Content
+DOMAIN-SUFFIX,googleapis.com
+DOMAIN-SUFFIX,gstatic.com
+DOMAIN-SUFFIX,googleusercontent.com
+
+# Ads / Analytics / reCAPTCHA
+DOMAIN-SUFFIX,googlesyndication.com
+DOMAIN-SUFFIX,googleadservices.com
+DOMAIN-SUFFIX,doubleclick.net
+DOMAIN-SUFFIX,google-analytics.com
+DOMAIN-SUFFIX,googletagmanager.com
+DOMAIN-SUFFIX,recaptcha.net
+
+# Android / Chrome / Blogger / Updates
+DOMAIN-SUFFIX,android.com
+DOMAIN-SUFFIX,chrome.com
+DOMAIN-SUFFIX,blogger.com
+DOMAIN-SUFFIX,blogspot.com
+DOMAIN-SUFFIX,gvt1.com
+DOMAIN-SUFFIX,gvt2.com
+DOMAIN-SUFFIX,gvt3.com
+
+# Brand Sites
+DOMAIN,blog.google
+DOMAIN,about.google
+DOMAIN,ai.google
+DOMAIN,share.google
+DOMAIN,google.dev
+DOMAIN,notebooklm.google
+DOMAIN,notebook.google
+DOMAIN,deepmind.google
+DOMAIN,domains.google
+DOMAIN-SUFFIX,firebase.com
