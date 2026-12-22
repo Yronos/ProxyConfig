@@ -1,6 +1,6 @@
 # sing-box Routing Rule Sets
 
-共 111 个规则集，755,197 条匹配值，主动剔除 ≥ 226,556 条，转换跳过 1 条。
+共 111 个规则集，756,003 条匹配值，主动剔除 ≥ 226,389 条，转换跳过 1 条。
 
 统计仅包含本轮构建产物；不同规则集之间未全局去重。
 
@@ -26,7 +26,7 @@ RULES 按 JSON 中各匹配字段的值计数，递归统计逻辑子规则；�
 | [ProxyJP](ProxyJP.json) | 任务 proxyjp | 17 | 0 | 0 | [JSON](ProxyJP.json) / [SRS](ProxyJP.srs) |
 | [ProxyMusic](ProxyMusic.json) | 任务 proxymusic | 41 | 0 | 0 | [JSON](ProxyMusic.json) / [SRS](ProxyMusic.srs) |
 | [ProxyUS](ProxyUS.json) | 任务 proxyus | 70 | 0 | 0 | [JSON](ProxyUS.json) / [SRS](ProxyUS.srs) |
-| [RejectDesktop](RejectDesktop.json) | 任务 reject-desktop | 1,981 | 150,370 | 0 | [JSON](RejectDesktop.json) / [SRS](RejectDesktop.srs) |
+| [RejectDesktop](RejectDesktop.json) | 任务 reject-desktop | 1,981 | 150,290 | 0 | [JSON](RejectDesktop.json) / [SRS](RejectDesktop.srs) |
 | [RejectIP/sukka_reject_ip_contain_china](RejectIP/sukka_reject_ip_contain_china.json) | 任务 rejectip | 147 | — | 0 | [JSON](RejectIP/sukka_reject_ip_contain_china.json) / [SRS](RejectIP/sukka_reject_ip_contain_china.srs) |
 | [RejectSupplements](RejectSupplements.json) | 任务 adavenue | 762 | 235 | 0 | [JSON](RejectSupplements.json) / [SRS](RejectSupplements.srs) |
 | [YouTube](YouTube.json) | 任务 regional-mihomo-youtube | 37 | 146 | 0 | [JSON](YouTube.json) / [SRS](YouTube.srs) |
@@ -40,7 +40,7 @@ RULES 按 JSON 中各匹配字段的值计数，递归统计逻辑子规则；�
 | [lite/Microsoft](lite/Microsoft.json) | 任务 microsoft | 87 | 3 | 0 | [JSON](lite/Microsoft.json) / [SRS](lite/Microsoft.srs) |
 | [lite/Streaming](lite/Streaming.json) | 任务 streaming | 230 | 108 | 0 | [JSON](lite/Streaming.json) / [SRS](lite/Streaming.srs) |
 | [lite/connectivity_check](lite/connectivity_check.json) | 任务 connectivity-check | 20 | 8 | 0 | [JSON](lite/connectivity_check.json) / [SRS](lite/connectivity_check.srs) |
-| [lite/reject](lite/reject.json) | 任务 reject-white | 81,437 | 70,914 | 0 | [JSON](lite/reject.json) / [SRS](lite/reject.srs) |
+| [lite/reject](lite/reject.json) | 任务 reject-white | 81,444 | 70,827 | 0 | [JSON](lite/reject.json) / [SRS](lite/reject.srs) |
 | [manual-source/Amazon](manual-source/Amazon.json) | 任务 amazon | 18 | 0 | 0 | [JSON](manual-source/Amazon.json) / [SRS](manual-source/Amazon.srs) |
 | [manual-source/Bahamut](manual-source/Bahamut.json) | 任务 bahamut | 5 | 0 | 0 | [JSON](manual-source/Bahamut.json) / [SRS](manual-source/Bahamut.srs) |
 | [manual-source/Cloudflare](manual-source/Cloudflare.json) | 任务 cloudflare | 17 | 0 | 0 | [JSON](manual-source/Cloudflare.json) / [SRS](manual-source/Cloudflare.srs) |
@@ -50,7 +50,7 @@ RULES 按 JSON 中各匹配字段的值计数，递归统计逻辑子规则；�
 | [manual-source/Google](manual-source/Google.json) | 任务 google | 30 | 0 | 0 | [JSON](manual-source/Google.json) / [SRS](manual-source/Google.srs) |
 | [manual-source/Meta](manual-source/Meta.json) | 任务 meta | 27 | 0 | 0 | [JSON](manual-source/Meta.json) / [SRS](manual-source/Meta.srs) |
 | [manual-source/Reddit](manual-source/Reddit.json) | 任务 reddit | 8 | 0 | 0 | [JSON](manual-source/Reddit.json) / [SRS](manual-source/Reddit.srs) |
-| [manual-source/Spotify](manual-source/Spotify.json) | 任务 spotify | 14 | 0 | 0 | [JSON](manual-source/Spotify.json) / [SRS](manual-source/Spotify.srs) |
+| [manual-source/Spotify](manual-source/Spotify.json) | 任务 spotify | 15 | 0 | 0 | [JSON](manual-source/Spotify.json) / [SRS](manual-source/Spotify.srs) |
 | [manual-source/Steam](manual-source/Steam.json) | 任务 steam | 22 | 0 | 0 | [JSON](manual-source/Steam.json) / [SRS](manual-source/Steam.srs) |
 | [manual-source/X](manual-source/X.json) | 任务 x | 6 | 0 | 0 | [JSON](manual-source/X.json) / [SRS](manual-source/X.srs) |
 | [manual-source/YouTube](manual-source/YouTube.json) | 任务 youtube | 13 | 0 | 0 | [JSON](manual-source/YouTube.json) / [SRS](manual-source/YouTube.srs) |
@@ -60,14 +60,14 @@ RULES 按 JSON 中各匹配字段的值计数，递归统计逻辑子规则；�
 | [sukka/domainset/download](sukka/domainset/download.json) | Sukka 原生导入 | 1,971 | 0 | 0 | [JSON](sukka/domainset/download.json) / [SRS](sukka/domainset/download.srs) |
 | [sukka/domainset/game-download](sukka/domainset/game-download.json) | Sukka 原生导入 | 52 | 0 | 0 | [JSON](sukka/domainset/game-download.json) / [SRS](sukka/domainset/game-download.srs) |
 | [sukka/domainset/icloud_private_relay](sukka/domainset/icloud_private_relay.json) | Sukka 原生导入 | 6 | 0 | 0 | [JSON](sukka/domainset/icloud_private_relay.json) / [SRS](sukka/domainset/icloud_private_relay.srs) |
-| [sukka/domainset/reject](sukka/domainset/reject.json) | Sukka 原生导入 | 152,402 | 0 | 0 | [JSON](sukka/domainset/reject.json) / [SRS](sukka/domainset/reject.srs) |
-| [sukka/domainset/reject_extra](sukka/domainset/reject_extra.json) | Sukka 原生导入 | 364,395 | 0 | 0 | [JSON](sukka/domainset/reject_extra.json) / [SRS](sukka/domainset/reject_extra.srs) |
-| [sukka/domainset/reject_phishing](sukka/domainset/reject_phishing.json) | Sukka 原生导入 | 128,437 | 0 | 0 | [JSON](sukka/domainset/reject_phishing.json) / [SRS](sukka/domainset/reject_phishing.srs) |
+| [sukka/domainset/reject](sukka/domainset/reject.json) | Sukka 原生导入 | 152,322 | 0 | 0 | [JSON](sukka/domainset/reject.json) / [SRS](sukka/domainset/reject.srs) |
+| [sukka/domainset/reject_extra](sukka/domainset/reject_extra.json) | Sukka 原生导入 | 364,995 | 0 | 0 | [JSON](sukka/domainset/reject_extra.json) / [SRS](sukka/domainset/reject_extra.srs) |
+| [sukka/domainset/reject_phishing](sukka/domainset/reject_phishing.json) | Sukka 原生导入 | 128,709 | 0 | 0 | [JSON](sukka/domainset/reject_phishing.json) / [SRS](sukka/domainset/reject_phishing.srs) |
 | [sukka/domainset/speedtest](sukka/domainset/speedtest.json) | Sukka 原生导入 | 3,571 | 6 | 0 | [JSON](sukka/domainset/speedtest.json) / [SRS](sukka/domainset/speedtest.srs) |
 | [sukka/ip/ai](sukka/ip/ai.json) | Sukka 原生导入 | 853 | 0 | 0 | [JSON](sukka/ip/ai.json) / [SRS](sukka/ip/ai.srs) |
 | [sukka/ip/apple_services](sukka/ip/apple_services.json) | Sukka 原生导入 | 10 | 0 | 0 | [JSON](sukka/ip/apple_services.json) / [SRS](sukka/ip/apple_services.srs) |
 | [sukka/ip/cdn](sukka/ip/cdn.json) | Sukka 原生导入 | 3 | 0 | 0 | [JSON](sukka/ip/cdn.json) / [SRS](sukka/ip/cdn.srs) |
-| [sukka/ip/china_ip](sukka/ip/china_ip.json) | Sukka 原生导入 | 3,859 | 0 | 0 | [JSON](sukka/ip/china_ip.json) / [SRS](sukka/ip/china_ip.srs) |
+| [sukka/ip/china_ip](sukka/ip/china_ip.json) | Sukka 原生导入 | 3,865 | 0 | 0 | [JSON](sukka/ip/china_ip.json) / [SRS](sukka/ip/china_ip.srs) |
 | [sukka/ip/china_ip_ipv6](sukka/ip/china_ip_ipv6.json) | Sukka 原生导入 | 1,310 | 0 | 0 | [JSON](sukka/ip/china_ip_ipv6.json) / [SRS](sukka/ip/china_ip_ipv6.srs) |
 | [sukka/ip/domestic](sukka/ip/domestic.json) | Sukka 原生导入 | 2 | 0 | 0 | [JSON](sukka/ip/domestic.json) / [SRS](sukka/ip/domestic.srs) |
 | [sukka/ip/download](sukka/ip/download.json) | Sukka 原生导入 | 11 | 0 | 0 | [JSON](sukka/ip/download.json) / [SRS](sukka/ip/download.srs) |

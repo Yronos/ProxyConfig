@@ -1,6 +1,6 @@
 #########################################
 # Sukka's Ruleset - Mainland China IPv6 CIDR
-# Last Updated: 2026-12-21T13:02:28.825Z
+# Last Updated: 2026-12-22T12:44:21.657Z
 # Size: 1310
 # License: CC BY-SA 2.0
 # Homepage: https://ruleset.skk.moe
@@ -9,7 +9,7 @@
 # This file contains data from:
 #   - https://github.com/gaoyifan/china-operator-ip
 #
-# $content-hash-v1$:IxGBSCQ9F1MSQTol9lzBSr40WzblMFsbqmrjjz3I1UQ$
+# $content-hash-v1$:ZiiDDbHK5DbI32R_Xr7XWB7dmE-KBwqXAM29_JcTckY$
 #########################################
 2001:250::/30
 2001:254::/33
@@ -1174,24 +1174,16 @@
 240a:a080::/25
 240a:a100::/24
 240a:a200::/23
-240a:a400::/24
-240a:a500::/25
-240a:a580::/27
-240a:a5a0::/28
-240a:a5b0::/29
-240a:a5b8::/30
-240a:a5bc::/31
-240a:a5be::/32
-240a:a5c0::/26
-240a:a600::/24
-240a:a700::/25
-240a:a780::/27
-240a:a7a0::/28
-240a:a7b0::/29
-240a:a7b8::/30
-240a:a7bd::/32
-240a:a7be::/31
-240a:a7c0::/26
+240a:a400::/23
+240a:a600::/25
+240a:a680::/26
+240a:a6c0::/28
+240a:a6d1::/32
+240a:a6d2::/31
+240a:a6d4::/30
+240a:a6d8::/29
+240a:a6e0::/27
+240a:a700::/24
 240a:a800::/31
 240a:a804::/31
 240a:a807::/32
@@ -1206,7 +1198,15 @@
 240a:a840::/26
 240a:a880::/25
 240a:a900::/24
-240a:aa00::/23
+240a:aa00::/26
+240a:aa40::/27
+240a:aa60::/29
+240a:aa68::/32
+240a:aa6a::/31
+240a:aa6c::/30
+240a:aa70::/28
+240a:aa80::/25
+240a:ab00::/24
 240a:ac00::/22
 240a:c000::/20
 240b:e001::/32

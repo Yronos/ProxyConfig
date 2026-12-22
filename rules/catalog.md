@@ -6,12 +6,12 @@
 
 | NAME | DESCRIPTION | RULES | REMOVED | SKIPPED |
 | --- | --- | ---: | ---: | ---: |
-| [mihomo](mihomo/catalog.md) | 110 个规则集，按规则计数 | 754,583 | ≥ 226,152 | 1 |
-| [sing-box](sing-box/catalog.md) | 111 个规则集，按匹配值计数 | 755,197 | ≥ 226,556 | 1 |
+| [mihomo](mihomo/catalog.md) | 110 个规则集，按规则计数 | 755,389 | ≥ 225,985 | 1 |
+| [sing-box](sing-box/catalog.md) | 111 个规则集，按匹配值计数 | 756,003 | ≥ 226,389 | 1 |
 
 ## 文本规则
 
-共 53 个文本规则文件，99,887 条规则，主动剔除 ≥ 227,555 条。
+共 53 个文本规则文件，99,894 条规则，主动剔除 ≥ 227,388 条。
 
 同一内容的不同客户端版本、依赖中间文件会分别列出，数量不代表全局去重后的规则数。原始上游快照不计入此表；REMOVED 仅统计当前任务的主动筛选，不含去重、覆盖合并及依赖任务筛选，文本 SKIPPED 为 —。
 
@@ -27,7 +27,7 @@ CIDR 集合运算无法按网段条数计算剔除数量，REMOVED 显示 —；
 | [CloudIP/huawei_non_china_ipv6.txt](CloudIP/huawei_non_china_ipv6.txt) | 任务 cloudip-huawei | 0 | — | — | [TXT](CloudIP/huawei_non_china_ipv6.txt) |
 | [CloudIP/tencent_non_china.txt](CloudIP/tencent_non_china.txt) | 任务 cloudip-tencent | 305 | — | — | [TXT](CloudIP/tencent_non_china.txt) |
 | [CloudIP/tencent_non_china_ipv6.txt](CloudIP/tencent_non_china_ipv6.txt) | 任务 cloudip-tencent | 0 | — | — | [TXT](CloudIP/tencent_non_china_ipv6.txt) |
-| [RejectDesktop.list](RejectDesktop.list) | 任务 reject-desktop | 1,981 | 150,370 | — | [LIST](RejectDesktop.list) |
+| [RejectDesktop.list](RejectDesktop.list) | 任务 reject-desktop | 1,981 | 150,290 | — | [LIST](RejectDesktop.list) |
 | [RejectIP/sukka_reject_ip_contain_china.txt](RejectIP/sukka_reject_ip_contain_china.txt) | 任务 rejectip | 147 | — | — | [TXT](RejectIP/sukka_reject_ip_contain_china.txt) |
 | [RejectIP/sukka_reject_ip_contain_china_ipv6.txt](RejectIP/sukka_reject_ip_contain_china_ipv6.txt) | 任务 rejectip | 0 | — | — | [TXT](RejectIP/sukka_reject_ip_contain_china_ipv6.txt) |
 | [RejectSupplements.list](RejectSupplements.list) | 任务 adavenue | 762 | 235 | — | [LIST](RejectSupplements.list) |
@@ -44,7 +44,7 @@ CIDR 集合运算无法按网段条数计算剔除数量，REMOVED 显示 —；
 | [lite/Microsoft.list](lite/Microsoft.list) | 任务 microsoft | 87 | 3 | — | [LIST](lite/Microsoft.list) |
 | [lite/Streaming.list](lite/Streaming.list) | 任务 streaming | 230 | 108 | — | [LIST](lite/Streaming.list) |
 | [lite/connectivity_check.list](lite/connectivity_check.list) | 任务 connectivity-check | 20 | 8 | — | [LIST](lite/connectivity_check.list) |
-| [lite/reject.list](lite/reject.list) | 任务 reject-white | 81,437 | 70,914 | — | [LIST](lite/reject.list) |
+| [lite/reject.list](lite/reject.list) | 任务 reject-white | 81,444 | 70,827 | — | [LIST](lite/reject.list) |
 | [loon/Amazon.list](loon/Amazon.list) | 任务 regional-loon-amazon | 167 | 38 | — | [LIST](loon/Amazon.list) |
 | [loon/Cloudflare.list](loon/Cloudflare.list) | 任务 regional-loon-cloudflare | 65 | 0 | — | [LIST](loon/Cloudflare.list) |
 | [loon/Facebook.list](loon/Facebook.list) | 任务 regional-loon-facebook | 563 | 7 | — | [LIST](loon/Facebook.list) |
