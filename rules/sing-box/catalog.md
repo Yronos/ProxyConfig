@@ -1,6 +1,6 @@
 # sing-box Routing Rule Sets
 
-共 111 个规则集，755,196 条匹配值，主动剔除 ≥ 226,556 条，转换跳过 1 条。
+共 111 个规则集，755,197 条匹配值，主动剔除 ≥ 226,556 条，转换跳过 1 条。
 
 统计仅包含本轮构建产物；不同规则集之间未全局去重。
 
@@ -52,7 +52,7 @@ RULES 按 JSON 中各匹配字段的值计数，递归统计逻辑子规则；�
 | [manual-source/Reddit](manual-source/Reddit.json) | 任务 reddit | 8 | 0 | 0 | [JSON](manual-source/Reddit.json) / [SRS](manual-source/Reddit.srs) |
 | [manual-source/Spotify](manual-source/Spotify.json) | 任务 spotify | 14 | 0 | 0 | [JSON](manual-source/Spotify.json) / [SRS](manual-source/Spotify.srs) |
 | [manual-source/Steam](manual-source/Steam.json) | 任务 steam | 22 | 0 | 0 | [JSON](manual-source/Steam.json) / [SRS](manual-source/Steam.srs) |
-| [manual-source/X](manual-source/X.json) | 任务 x | 5 | 0 | 0 | [JSON](manual-source/X.json) / [SRS](manual-source/X.srs) |
+| [manual-source/X](manual-source/X.json) | 任务 x | 6 | 0 | 0 | [JSON](manual-source/X.json) / [SRS](manual-source/X.srs) |
 | [manual-source/YouTube](manual-source/YouTube.json) | 任务 youtube | 13 | 0 | 0 | [JSON](manual-source/YouTube.json) / [SRS](manual-source/YouTube.srs) |
 | [manual/test](manual/test.json) | 手写原生规则 | 2 | 0 | 0 | [JSON](manual/test.json) / [SRS](manual/test.srs) |
 | [sukka/domainset/apple_cdn](sukka/domainset/apple_cdn.json) | Sukka 原生导入 | 159 | 0 | 0 | [JSON](sukka/domainset/apple_cdn.json) / [SRS](sukka/domainset/apple_cdn.srs) |

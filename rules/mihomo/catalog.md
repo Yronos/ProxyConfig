@@ -1,6 +1,6 @@
 # mihomo Routing Rule Sets
 
-共 110 个规则集，754,582 条规则，主动剔除 ≥ 226,152 条，转换跳过 1 条。
+共 110 个规则集，754,583 条规则，主动剔除 ≥ 226,152 条，转换跳过 1 条。
 
 统计仅包含本轮构建产物；不同规则集之间未全局去重。
 
@@ -50,7 +50,7 @@ RULES 按完整 YAML 的 payload 条目计数；YAML/MRS 以及 domain/ipcidr �
 | [manual-source/Reddit](manual-source/Reddit.yaml) | 任务 reddit；domain | 8 | 0 | 0 | [YAML domain](manual-source/Reddit.yaml) / [MRS domain](manual-source/Reddit.mrs) |
 | [manual-source/Spotify](manual-source/Spotify.yaml) | 任务 spotify；domain | 14 | 0 | 0 | [YAML domain](manual-source/Spotify.yaml) / [MRS domain](manual-source/Spotify.mrs) |
 | [manual-source/Steam](manual-source/Steam.yaml) | 任务 steam；domain | 22 | 0 | 0 | [YAML domain](manual-source/Steam.yaml) / [MRS domain](manual-source/Steam.mrs) |
-| [manual-source/X](manual-source/X.yaml) | 任务 x；domain | 5 | 0 | 0 | [YAML domain](manual-source/X.yaml) / [MRS domain](manual-source/X.mrs) |
+| [manual-source/X](manual-source/X.yaml) | 任务 x；domain | 6 | 0 | 0 | [YAML domain](manual-source/X.yaml) / [MRS domain](manual-source/X.mrs) |
 | [manual-source/YouTube](manual-source/YouTube.yaml) | 任务 youtube；domain | 13 | 0 | 0 | [YAML domain](manual-source/YouTube.yaml) / [MRS domain](manual-source/YouTube.mrs) |
 | [sukka/domainset/apple_cdn](sukka/domainset/apple_cdn.yaml) | Sukka 上游转换；domain | 159 | 0 | 0 | [YAML domain](sukka/domainset/apple_cdn.yaml) / [MRS domain](sukka/domainset/apple_cdn.mrs) / [原始 TXT](sukka/domainset/apple_cdn.txt) |
 | [sukka/domainset/cdn](sukka/domainset/cdn.yaml) | Sukka 上游转换；domain | 4,703 | 0 | 0 | [YAML domain](sukka/domainset/cdn.yaml) / [MRS domain](sukka/domainset/cdn.mrs) / [原始 TXT](sukka/domainset/cdn.txt) |
