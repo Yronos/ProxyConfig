@@ -1,6 +1,6 @@
 # sing-box Routing Rule Sets
 
-共 111 个规则集，755,656 条匹配值，主动剔除 ≥ 226,675 条，转换跳过 1 条。
+共 111 个规则集，755,657 条匹配值，主动剔除 ≥ 226,675 条，转换跳过 1 条。
 
 统计仅包含本轮构建产物；不同规则集之间未全局去重。
 
@@ -22,7 +22,7 @@ RULES 按 JSON 中各匹配字段的值计数，递归统计逻辑子规则；�
 | [Google](Google.json) | 任务 regional-mihomo-google | 444 | 257 | 0 | [JSON](Google.json) / [SRS](Google.srs) |
 | [ProxyDownload](ProxyDownload.json) | 任务 proxydownload | 27 | 0 | 0 | [JSON](ProxyDownload.json) / [SRS](ProxyDownload.srs) |
 | [ProxyForum](ProxyForum.json) | 任务 proxyforum | 28 | 0 | 0 | [JSON](ProxyForum.json) / [SRS](ProxyForum.srs) |
-| [ProxyHK](ProxyHK.json) | 任务 proxyhk | 56 | 0 | 0 | [JSON](ProxyHK.json) / [SRS](ProxyHK.srs) |
+| [ProxyHK](ProxyHK.json) | 任务 proxyhk | 57 | 0 | 0 | [JSON](ProxyHK.json) / [SRS](ProxyHK.srs) |
 | [ProxyJP](ProxyJP.json) | 任务 proxyjp | 17 | 0 | 0 | [JSON](ProxyJP.json) / [SRS](ProxyJP.srs) |
 | [ProxyMusic](ProxyMusic.json) | 任务 proxymusic | 41 | 0 | 0 | [JSON](ProxyMusic.json) / [SRS](ProxyMusic.srs) |
 | [ProxyUS](ProxyUS.json) | 任务 proxyus | 70 | 0 | 0 | [JSON](ProxyUS.json) / [SRS](ProxyUS.srs) |
