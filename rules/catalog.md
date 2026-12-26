@@ -6,12 +6,12 @@
 
 | NAME | DESCRIPTION | RULES | REMOVED | SKIPPED |
 | --- | --- | ---: | ---: | ---: |
-| [mihomo](mihomo/catalog.md) | 110 个规则集，按规则计数 | 750,240 | ≥ 226,360 | 1 |
-| [sing-box](sing-box/catalog.md) | 111 个规则集，按匹配值计数 | 750,854 | ≥ 226,764 | 1 |
+| [mihomo](mihomo/catalog.md) | 110 个规则集，按规则计数 | 750,441 | ≥ 226,598 | 1 |
+| [sing-box](sing-box/catalog.md) | 111 个规则集，按匹配值计数 | 751,055 | ≥ 227,002 | 1 |
 
 ## 文本规则
 
-共 53 个文本规则文件，100,011 条规则，主动剔除 ≥ 227,763 条。
+共 53 个文本规则文件，100,050 条规则，主动剔除 ≥ 228,001 条。
 
 同一内容的不同客户端版本、依赖中间文件会分别列出，数量不代表全局去重后的规则数。原始上游快照不计入此表；REMOVED 仅统计当前任务的主动筛选，不含去重、覆盖合并及依赖任务筛选，文本 SKIPPED 为 —。
 
@@ -27,24 +27,24 @@ CIDR 集合运算无法按网段条数计算剔除数量，REMOVED 显示 —；
 | [CloudIP/huawei_non_china_ipv6.txt](CloudIP/huawei_non_china_ipv6.txt) | 任务 cloudip-huawei | 0 | — | — | [TXT](CloudIP/huawei_non_china_ipv6.txt) |
 | [CloudIP/tencent_non_china.txt](CloudIP/tencent_non_china.txt) | 任务 cloudip-tencent | 305 | — | — | [TXT](CloudIP/tencent_non_china.txt) |
 | [CloudIP/tencent_non_china_ipv6.txt](CloudIP/tencent_non_china_ipv6.txt) | 任务 cloudip-tencent | 0 | — | — | [TXT](CloudIP/tencent_non_china_ipv6.txt) |
-| [RejectDesktop.list](RejectDesktop.list) | 任务 reject-desktop | 1,986 | 150,520 | — | [LIST](RejectDesktop.list) |
+| [RejectDesktop.list](RejectDesktop.list) | 任务 reject-desktop | 1,987 | 150,654 | — | [LIST](RejectDesktop.list) |
 | [RejectIP/sukka_reject_ip_contain_china.txt](RejectIP/sukka_reject_ip_contain_china.txt) | 任务 rejectip | 147 | — | — | [TXT](RejectIP/sukka_reject_ip_contain_china.txt) |
 | [RejectIP/sukka_reject_ip_contain_china_ipv6.txt](RejectIP/sukka_reject_ip_contain_china_ipv6.txt) | 任务 rejectip | 0 | — | — | [TXT](RejectIP/sukka_reject_ip_contain_china_ipv6.txt) |
 | [RejectSupplements.list](RejectSupplements.list) | 任务 adavenue | 766 | 247 | — | [LIST](RejectSupplements.list) |
 | [domainset/Apple_CDN.list](domainset/Apple_CDN.list) | 任务 domainset-apple-cdn | 159 | 0 | — | [LIST](domainset/Apple_CDN.list) |
-| [domainset/CDN.list](domainset/CDN.list) | 任务 domainset-cdn | 4,704 | 0 | — | [LIST](domainset/CDN.list) |
-| [domainset/Download.list](domainset/Download.list) | 任务 domainset-download | 1,971 | 0 | — | [LIST](domainset/Download.list) |
+| [domainset/CDN.list](domainset/CDN.list) | 任务 domainset-cdn | 4,707 | 0 | — | [LIST](domainset/CDN.list) |
+| [domainset/Download.list](domainset/Download.list) | 任务 domainset-download | 1,970 | 0 | — | [LIST](domainset/Download.list) |
 | [ip/Telegram_IP.list](ip/Telegram_IP.list) | 任务 telegram-ip | 13 | 0 | — | [LIST](ip/Telegram_IP.list) |
 | [lite/AI.list](lite/AI.list) | 任务 ai | 60 | 2 | — | [LIST](lite/AI.list) |
-| [lite/CDN.list](lite/CDN.list) | 任务 cdn | 358 | 4,346 | — | [LIST](lite/CDN.list) |
-| [lite/Domestic.list](lite/Domestic.list) | 任务 domestic | 871 | 10 | — | [LIST](lite/Domestic.list) |
+| [lite/CDN.list](lite/CDN.list) | 任务 cdn | 358 | 4,349 | — | [LIST](lite/CDN.list) |
+| [lite/Domestic.list](lite/Domestic.list) | 任务 domestic | 873 | 10 | — | [LIST](lite/Domestic.list) |
 | [lite/GitHub.list](lite/GitHub.list) | 任务 github | 17 | 0 | — | [LIST](lite/GitHub.list) |
 | [lite/Global.list](lite/Global.list) | 任务 global | 1,152 | 129 | — | [LIST](lite/Global.list) |
 | [lite/Lan.list](lite/Lan.list) | 任务 lan | 31 | 18 | — | [LIST](lite/Lan.list) |
 | [lite/Microsoft.list](lite/Microsoft.list) | 任务 microsoft | 87 | 3 | — | [LIST](lite/Microsoft.list) |
 | [lite/Streaming.list](lite/Streaming.list) | 任务 streaming | 230 | 108 | — | [LIST](lite/Streaming.list) |
 | [lite/connectivity_check.list](lite/connectivity_check.list) | 任务 connectivity-check | 20 | 8 | — | [LIST](lite/connectivity_check.list) |
-| [lite/reject.list](lite/reject.list) | 任务 reject-white | 81,547 | 70,959 | — | [LIST](lite/reject.list) |
+| [lite/reject.list](lite/reject.list) | 任务 reject-white | 81,581 | 71,060 | — | [LIST](lite/reject.list) |
 | [loon/Amazon.list](loon/Amazon.list) | 任务 regional-loon-amazon | 167 | 38 | — | [LIST](loon/Amazon.list) |
 | [loon/Cloudflare.list](loon/Cloudflare.list) | 任务 regional-loon-cloudflare | 65 | 0 | — | [LIST](loon/Cloudflare.list) |
 | [loon/Facebook.list](loon/Facebook.list) | 任务 regional-loon-facebook | 563 | 7 | — | [LIST](loon/Facebook.list) |
