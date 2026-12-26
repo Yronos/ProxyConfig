@@ -2,31 +2,31 @@
   "version": 2,
   "rules": [
     {
-      "domain": [
-        "ping.archlinux.org",
-        "redirect.archlinux.org",
-        "connectivitycheck.gstatic.com",
-        "networkcheck.kde.org",
-        "edge-http.microsoft.com",
-        "www.qualcomm.com",
-        "connectivitycheck.platform.hihonorcloud.com",
-        "connectivitycheck.platform.hicloud.com",
-        "www.qualcomm.cn",
-        "connectivity.samsung.com.cn",
-        "wifi.vivo.com.cn"
+      "domain_suffix": [
+        "captive.apple.com",
+        "cp.cloudflare.com",
+        "detectportal.firefox.com",
+        "firefox-portal-detection.com",
+        "ipv6check-http.steamserver.net",
+        "ipv6check-udp.steamserver.net",
+        "msftconnecttest.com",
+        "msftncsi.com",
+        "test.steampowered.com"
       ]
     },
     {
-      "domain_suffix": [
-        "firefox-portal-detection.com",
-        "msftconnecttest.com",
-        "msftncsi.com",
-        "cp.cloudflare.com",
-        "detectportal.firefox.com",
-        "ipv6check-http.steamserver.net",
-        "ipv6check-udp.steamserver.net",
-        "test.steampowered.com",
-        "captive.apple.com"
+      "domain": [
+        "connectivity.samsung.com.cn",
+        "connectivitycheck.gstatic.com",
+        "connectivitycheck.platform.hicloud.com",
+        "connectivitycheck.platform.hihonorcloud.com",
+        "edge-http.microsoft.com",
+        "networkcheck.kde.org",
+        "ping.archlinux.org",
+        "redirect.archlinux.org",
+        "wifi.vivo.com.cn",
+        "www.qualcomm.cn",
+        "www.qualcomm.com"
       ]
     }
   ]
