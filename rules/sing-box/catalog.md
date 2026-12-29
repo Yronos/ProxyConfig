@@ -1,6 +1,6 @@
 # sing-box Routing Rule Sets
 
-共 111 个规则集，757,631 条匹配值，主动剔除 ≥ 231,495 条，转换跳过 1 条。
+共 111 个规则集，757,560 条匹配值，主动剔除 ≥ 231,495 条，转换跳过 1 条。
 
 统计仅包含本轮构建产物；不同规则集之间未全局去重。
 
@@ -17,7 +17,7 @@ RULES 按 JSON 中各匹配字段的值计数，递归统计逻辑子规则；�
 | [CloudIP/bytedance_non_china](CloudIP/bytedance_non_china.json) | 任务 cloudip-bytedance | 91 | — | 0 | [JSON](CloudIP/bytedance_non_china.json) / [SRS](CloudIP/bytedance_non_china.srs) |
 | [CloudIP/huawei_non_china](CloudIP/huawei_non_china.json) | 任务 cloudip-huawei | 46 | — | 0 | [JSON](CloudIP/huawei_non_china.json) / [SRS](CloudIP/huawei_non_china.srs) |
 | [CloudIP/tencent_non_china](CloudIP/tencent_non_china.json) | 任务 cloudip-tencent | 305 | — | 0 | [JSON](CloudIP/tencent_non_china.json) / [SRS](CloudIP/tencent_non_china.srs) |
-| [DirectSupplements](DirectSupplements.json) | 任务 directsupplements | 101 | 0 | 0 | [JSON](DirectSupplements.json) / [SRS](DirectSupplements.srs) |
+| [DirectSupplements](DirectSupplements.json) | 任务 directsupplements | 30 | 0 | 0 | [JSON](DirectSupplements.json) / [SRS](DirectSupplements.srs) |
 | [ForceDirect](ForceDirect.json) | 任务 forcedirect | 22 | 0 | 0 | [JSON](ForceDirect.json) / [SRS](ForceDirect.srs) |
 | [Google](Google.json) | 任务 regional-mihomo-google | 444 | 257 | 0 | [JSON](Google.json) / [SRS](Google.srs) |
 | [ProxyDownload](ProxyDownload.json) | 任务 proxydownload | 27 | 0 | 0 | [JSON](ProxyDownload.json) / [SRS](ProxyDownload.srs) |
