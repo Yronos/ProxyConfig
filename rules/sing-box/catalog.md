@@ -1,6 +1,6 @@
 # sing-box Routing Rule Sets
 
-共 111 个规则集，758,548 条匹配值，主动剔除 ≥ 232,322 条，转换跳过 1 条。
+共 111 个规则集，758,549 条匹配值，主动剔除 ≥ 232,322 条，转换跳过 1 条。
 
 统计仅包含本轮构建产物；不同规则集之间未全局去重。
 
@@ -18,7 +18,7 @@ RULES 按 JSON 中各匹配字段的值计数，递归统计逻辑子规则；�
 | [CloudIP/huawei_non_china](CloudIP/huawei_non_china.json) | 任务 cloudip-huawei | 46 | — | 0 | [JSON](CloudIP/huawei_non_china.json) / [SRS](CloudIP/huawei_non_china.srs) |
 | [CloudIP/tencent_non_china](CloudIP/tencent_non_china.json) | 任务 cloudip-tencent | 305 | — | 0 | [JSON](CloudIP/tencent_non_china.json) / [SRS](CloudIP/tencent_non_china.srs) |
 | [DirectSupplements](DirectSupplements.json) | 任务 directsupplements | 30 | 0 | 0 | [JSON](DirectSupplements.json) / [SRS](DirectSupplements.srs) |
-| [ForceDirect](ForceDirect.json) | 任务 forcedirect | 22 | 0 | 0 | [JSON](ForceDirect.json) / [SRS](ForceDirect.srs) |
+| [ForceDirect](ForceDirect.json) | 任务 forcedirect | 23 | 0 | 0 | [JSON](ForceDirect.json) / [SRS](ForceDirect.srs) |
 | [Google](Google.json) | 任务 regional-mihomo-google | 444 | 257 | 0 | [JSON](Google.json) / [SRS](Google.srs) |
 | [ProxyDownload](ProxyDownload.json) | 任务 proxydownload | 27 | 0 | 0 | [JSON](ProxyDownload.json) / [SRS](ProxyDownload.srs) |
 | [ProxyForum](ProxyForum.json) | 任务 proxyforum | 28 | 0 | 0 | [JSON](ProxyForum.json) / [SRS](ProxyForum.srs) |

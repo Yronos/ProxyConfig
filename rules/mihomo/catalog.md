@@ -1,6 +1,6 @@
 # mihomo Routing Rule Sets
 
-共 110 个规则集，757,934 条规则，主动剔除 ≥ 231,918 条，转换跳过 1 条。
+共 110 个规则集，757,935 条规则，主动剔除 ≥ 231,918 条，转换跳过 1 条。
 
 统计仅包含本轮构建产物；不同规则集之间未全局去重。
 
@@ -18,7 +18,7 @@ RULES 按完整 YAML 的 payload 条目计数；YAML/MRS 以及 domain/ipcidr �
 | [CloudIP/huawei_non_china](CloudIP/huawei_non_china.yaml) | 任务 cloudip-huawei；ipcidr | 46 | — | 0 | [YAML ipcidr](CloudIP/huawei_non_china.yaml) / [MRS ipcidr](CloudIP/huawei_non_china.mrs) |
 | [CloudIP/tencent_non_china](CloudIP/tencent_non_china.yaml) | 任务 cloudip-tencent；ipcidr | 305 | — | 0 | [YAML ipcidr](CloudIP/tencent_non_china.yaml) / [MRS ipcidr](CloudIP/tencent_non_china.mrs) |
 | [DirectSupplements](DirectSupplements.yaml) | 任务 directsupplements；domain | 30 | 0 | 0 | [YAML domain](DirectSupplements.yaml) / [MRS domain](DirectSupplements.mrs) |
-| [ForceDirect](ForceDirect.yaml) | 任务 forcedirect；domain | 22 | 0 | 0 | [YAML domain](ForceDirect.yaml) / [MRS domain](ForceDirect.mrs) |
+| [ForceDirect](ForceDirect.yaml) | 任务 forcedirect；domain | 23 | 0 | 0 | [YAML domain](ForceDirect.yaml) / [MRS domain](ForceDirect.mrs) |
 | [ProxyDownload](ProxyDownload.yaml) | 任务 proxydownload；domain | 27 | 0 | 0 | [YAML domain](ProxyDownload.yaml) / [MRS domain](ProxyDownload.mrs) |
 | [ProxyForum](ProxyForum.yaml) | 任务 proxyforum；domain | 28 | 0 | 0 | [YAML domain](ProxyForum.yaml) / [MRS domain](ProxyForum.mrs) |
 | [ProxyHK](ProxyHK.full.yaml) | 任务 proxyhk；classical；含子集，规则数按完整 YAML | 57 | 0 | 0 | [YAML classical 完整](ProxyHK.full.yaml) / [YAML domain 子集 56](ProxyHK.yaml) / [MRS domain 子集 56](ProxyHK.mrs) |
