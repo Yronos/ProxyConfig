@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Mainland China IPv6 CIDR
-# Last Updated: 2026-12-28T14:22:55.945Z
-# Size: 1289
+# Last Updated: 2026-12-29T13:35:06.795Z
+# Size: 1290
 # License: CC BY-SA 2.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -9,7 +9,7 @@
 # This file contains data from:
 #   - https://github.com/gaoyifan/china-operator-ip
 #
-# $content-hash-v1$:Q0GIOZ48Ge9ZEIjoqaez6p-MG-rX6jVm4YDBI_wpRSs$
+# $content-hash-v1$:hKdtjVUVCJbBQ8uR3_jAZD2XYwt5x3Pn5qNdkazCGQc$
 #########################################
 2001:250::/30
 2001:254::/33
@@ -1030,6 +1030,7 @@
 2408:8a00:d000::/37
 2408:8a00:e000::/35
 2408:8a01::/36
+2408:8a01:a0ff::/48
 2408:8a02:b110::/44
 2408:8a02:b120::/44
 2408:8a03:ef00::/40

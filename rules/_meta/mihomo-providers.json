@@ -79,17 +79,10 @@
     "mrs_subset": false,
     "binary": "rules/mihomo/lite/connectivity_check.mrs"
   },
-  "rules/mihomo/DirectSupplements.full.yaml": {
-    "behavior": "classical",
-    "mrs_subset": false,
-    "binary": null
-  },
   "rules/mihomo/DirectSupplements.yaml": {
     "behavior": "domain",
-    "mrs_subset": true,
-    "binary": "rules/mihomo/DirectSupplements.mrs",
-    "complete": "rules/mihomo/DirectSupplements.full.yaml",
-    "compatibility": true
+    "mrs_subset": false,
+    "binary": "rules/mihomo/DirectSupplements.mrs"
   },
   "rules/mihomo/manual-source/Discord.yaml": {
     "behavior": "domain",
