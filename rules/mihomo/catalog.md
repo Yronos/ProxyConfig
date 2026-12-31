@@ -1,6 +1,6 @@
 # mihomo Routing Rule Sets
 
-共 110 个规则集，760,687 条规则，主动剔除 ≥ 232,540 条，转换跳过 1 条。
+共 110 个规则集，760,754 条规则，主动剔除 ≥ 232,473 条，转换跳过 1 条。
 
 统计仅包含本轮构建产物；不同规则集之间未全局去重。
 
@@ -33,7 +33,7 @@ RULES 按完整 YAML 的 payload 条目计数；YAML/MRS 以及 domain/ipcidr �
 | [lite/Bilibili](lite/Bilibili.yaml) | 任务 bilibili；domain | 6 | 0 | 0 | [YAML domain](lite/Bilibili.yaml) / [MRS domain](lite/Bilibili.mrs) |
 | [lite/CDN](lite/CDN.yaml) | 任务 cdn；domain | 358 | 4,354 | 0 | [YAML domain](lite/CDN.yaml) / [MRS domain](lite/CDN.mrs) |
 | [lite/Domestic](lite/Domestic.yaml) | 任务 domestic；domain | 923 | 10 | 0 | [YAML domain](lite/Domestic.yaml) / [MRS domain](lite/Domestic.mrs) |
-| [lite/Global](lite/Global.full.yaml) | 任务 global；classical；含子集，规则数按完整 YAML | 1,152 | 129 | 0 | [YAML classical 完整](lite/Global.full.yaml) / [YAML domain 子集 1,150](lite/Global.yaml) / [MRS domain 子集 1,150](lite/Global.mrs) |
+| [lite/Global](lite/Global.full.yaml) | 任务 global；classical；含子集，规则数按完整 YAML | 1,219 | 62 | 0 | [YAML classical 完整](lite/Global.full.yaml) / [YAML domain 子集 1,217](lite/Global.yaml) / [MRS domain 子集 1,217](lite/Global.mrs) |
 | [lite/Lan](lite/Lan.yaml) | 任务 lan；domain | 31 | 18 | 0 | [YAML domain](lite/Lan.yaml) / [MRS domain](lite/Lan.mrs) |
 | [lite/Microsoft](lite/Microsoft.yaml) | 任务 microsoft；domain | 87 | 3 | 0 | [YAML domain](lite/Microsoft.yaml) / [MRS domain](lite/Microsoft.mrs) |
 | [lite/Streaming](lite/Streaming.full.yaml) | 任务 streaming；classical；含子集，规则数按完整 YAML | 230 | 108 | 0 | [YAML classical 完整](lite/Streaming.full.yaml) / [YAML domain 子集 218](lite/Streaming.yaml) / [MRS domain 子集 218](lite/Streaming.mrs) |

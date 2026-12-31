@@ -1,6 +1,6 @@
 # sing-box Routing Rule Sets
 
-共 111 个规则集，761,301 条匹配值，主动剔除 ≥ 232,944 条，转换跳过 1 条。
+共 111 个规则集，761,368 条匹配值，主动剔除 ≥ 232,877 条，转换跳过 1 条。
 
 统计仅包含本轮构建产物；不同规则集之间未全局去重。
 
@@ -35,7 +35,7 @@ RULES 按 JSON 中各匹配字段的值计数，递归统计逻辑子规则；�
 | [lite/Bilibili](lite/Bilibili.json) | 任务 bilibili | 6 | 0 | 0 | [JSON](lite/Bilibili.json) / [SRS](lite/Bilibili.srs) |
 | [lite/CDN](lite/CDN.json) | 任务 cdn | 358 | 4,354 | 0 | [JSON](lite/CDN.json) / [SRS](lite/CDN.srs) |
 | [lite/Domestic](lite/Domestic.json) | 任务 domestic | 923 | 10 | 0 | [JSON](lite/Domestic.json) / [SRS](lite/Domestic.srs) |
-| [lite/Global](lite/Global.json) | 任务 global | 1,152 | 129 | 0 | [JSON](lite/Global.json) / [SRS](lite/Global.srs) |
+| [lite/Global](lite/Global.json) | 任务 global | 1,219 | 62 | 0 | [JSON](lite/Global.json) / [SRS](lite/Global.srs) |
 | [lite/Lan](lite/Lan.json) | 任务 lan | 31 | 18 | 0 | [JSON](lite/Lan.json) / [SRS](lite/Lan.srs) |
 | [lite/Microsoft](lite/Microsoft.json) | 任务 microsoft | 87 | 3 | 0 | [JSON](lite/Microsoft.json) / [SRS](lite/Microsoft.srs) |
 | [lite/Streaming](lite/Streaming.json) | 任务 streaming | 230 | 108 | 0 | [JSON](lite/Streaming.json) / [SRS](lite/Streaming.srs) |

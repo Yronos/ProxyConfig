@@ -6,12 +6,12 @@
 
 | NAME | DESCRIPTION | RULES | REMOVED | SKIPPED |
 | --- | --- | ---: | ---: | ---: |
-| [mihomo](mihomo/catalog.md) | 110 个规则集，按规则计数 | 760,687 | ≥ 232,540 | 1 |
-| [sing-box](sing-box/catalog.md) | 111 个规则集，按匹配值计数 | 761,301 | ≥ 232,944 | 1 |
+| [mihomo](mihomo/catalog.md) | 110 个规则集，按规则计数 | 760,754 | ≥ 232,473 | 1 |
+| [sing-box](sing-box/catalog.md) | 111 个规则集，按匹配值计数 | 761,368 | ≥ 232,877 | 1 |
 
 ## 文本规则
 
-共 53 个文本规则文件，102,307 条规则，主动剔除 ≥ 233,943 条。
+共 53 个文本规则文件，102,374 条规则，主动剔除 ≥ 233,876 条。
 
 同一内容的不同客户端版本、依赖中间文件会分别列出，数量不代表全局去重后的规则数。原始上游快照不计入此表；REMOVED 仅统计当前任务的主动筛选，不含去重、覆盖合并及依赖任务筛选，文本 SKIPPED 为 —。
 
@@ -39,7 +39,7 @@ CIDR 集合运算无法按网段条数计算剔除数量，REMOVED 显示 —；
 | [lite/CDN.list](lite/CDN.list) | 任务 cdn | 358 | 4,354 | — | [LIST](lite/CDN.list) |
 | [lite/Domestic.list](lite/Domestic.list) | 任务 domestic | 923 | 10 | — | [LIST](lite/Domestic.list) |
 | [lite/GitHub.list](lite/GitHub.list) | 任务 github | 17 | 0 | — | [LIST](lite/GitHub.list) |
-| [lite/Global.list](lite/Global.list) | 任务 global | 1,152 | 129 | — | [LIST](lite/Global.list) |
+| [lite/Global.list](lite/Global.list) | 任务 global | 1,219 | 62 | — | [LIST](lite/Global.list) |
 | [lite/Lan.list](lite/Lan.list) | 任务 lan | 31 | 18 | — | [LIST](lite/Lan.list) |
 | [lite/Microsoft.list](lite/Microsoft.list) | 任务 microsoft | 87 | 3 | — | [LIST](lite/Microsoft.list) |
 | [lite/Streaming.list](lite/Streaming.list) | 任务 streaming | 230 | 108 | — | [LIST](lite/Streaming.list) |
