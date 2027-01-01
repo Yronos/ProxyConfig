@@ -1,14 +1,14 @@
 #########################################
 # Sukka's Ruleset - Apple Domains
-# Last Updated: 2026-12-17T15:29:00.421Z
-# Size: 25
+# Last Updated: 2027-01-01T12:19:27.341Z
+# Size: 29
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
 #
 # This file contains domains of Apple, Inc.
 #
-# $content-hash-v1$:zZXufpKjGKf_ZK72WDunPzYVWBuwJcNP5SOwxVZb14I$
+# $content-hash-v1$:qkwBI046tqrsXEpz65ebq3jeKqFFT8Kt4FC3EYU6Gdg$
 #########################################
 DOMAIN-SUFFIX,me.com
 DOMAIN-SUFFIX,apple.co
@@ -35,4 +35,8 @@ PROCESS-NAME,findmydevice-user-agent
 PROCESS-NAME,fmfd
 PROCESS-NAME,mapspushd
 IP-CIDR,17.0.0.0/8,no-resolve
+IP-CIDR6,2403:300:a42::/48,no-resolve
+IP-CIDR6,2403:300:a51::/48,no-resolve
+IP-CIDR6,2620:149:a44::/48,no-resolve
+IP-CIDR6,2a01:b740:a42::/48,no-resolve
 ################## EOF ##################
